@@ -251,7 +251,7 @@ const TraceDetailsActionsPanel: React.FunctionComponent<
             onClick={() => setActiveSection(DetailsActionSection.AIAssistants)}
           >
             <Sparkles className="size-3.5 shrink-0" />
-            <span className="ml-1.5">Improve with Ollie</span>
+            <span className="ml-1.5">Improve with 但问智测</span>
           </Button>
         </TooltipWrapper>
       )}

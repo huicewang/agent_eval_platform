@@ -205,11 +205,11 @@ const useAnnotatorViewEditor = ({
     (reason: ArtifactRejection) => {
       stopDrafting();
       toast({
-        title: "Ollie's view was not applied",
+        title: "但问智测's view was not applied",
         description:
           reason === "target_mismatch"
-            ? "It was written for a different queue or scope. Ask Ollie again from this queue."
-            : "It was not a valid view. Ask Ollie to try again.",
+            ? "It was written for a different queue or scope. Ask 但问智测 again from this queue."
+            : "It was not a valid view. Ask 但问智测 to try again.",
         variant: "destructive",
       });
     },

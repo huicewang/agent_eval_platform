@@ -28,7 +28,7 @@ def my_agent(question):
     return "It shows what my app does."
 
 
-my_agent("What is Opik?")
+my_agent("What is 但问智测?")
 opik.flush_tracker()`;
 
 const FirstTraceExampleDialog: React.FC = () => {

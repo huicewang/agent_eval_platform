@@ -287,7 +287,7 @@ describe("parseLiteLlmUpload", () => {
       },
     ]);
     expect(upload.notes).toEqual([
-      "Left out 3 cache prices of 0. Opik reads a cache price of 0 as no cache price, so those cached tokens use the built-in cache price, or the input price when there is none.",
+      "Left out 3 cache prices of 0. 但问智测 reads a cache price of 0 as no cache price, so those cached tokens use the built-in cache price, or the input price when there is none.",
     ]);
   });
 

@@ -112,7 +112,7 @@ export function useProviderOptions({
   return useMemo(() => {
     const options: ProviderGridOption[] = [];
 
-    // Filter standard providers based on feature flags (excludes Custom, Bedrock, Ollama, Opik Free)
+    // Filter standard providers based on feature flags (excludes Custom, Bedrock, Ollama, 但问智测 Free)
     const standardProviders = PROVIDERS_OPTIONS.filter((option) => {
       if (
         option.value === PROVIDER_TYPE.CUSTOM ||

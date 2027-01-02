@@ -219,7 +219,7 @@ describe("mapOpenAIMessages", () => {
     });
 
     it("should map only the reply of a conversation logged as output", () => {
-      // The Open WebUI Opik filter logs the whole chat as output; the earlier
+      // The Open WebUI 但问智测 filter logs the whole chat as output; the earlier
       // turns are already in the input, so only the reply is mapped
       const data = {
         model: "gpt-4o-mini",

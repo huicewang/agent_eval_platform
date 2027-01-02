@@ -54,7 +54,7 @@ const ImpactCard: React.FC<ImpactCardProps> = ({ level, title, boldPart }) => {
       <div className="flex items-center gap-1 rounded py-px pl-0.5">
         <CornerDownRight className="size-2.5 shrink-0 text-light-slate" />
         <p className="text-xs leading-[14px] text-muted-slate">
-          Opik suggests <span className="font-medium">{boldPart}</span>
+          但问智测 suggests <span className="font-medium">{boldPart}</span>
         </p>
       </div>
     </div>
@@ -72,8 +72,8 @@ const IssuesStep: React.FC = () => (
         We find issues and suggest fixes
       </h1>
       <p className="slide-fade-right pb-2 text-sm text-muted-slate [animation-delay:150ms]">
-        Opik detects retries, cache misses, and other issues, then recommends
-        concrete fixes.
+        但问智测 detects retries, cache misses, and other issues, then
+        recommends concrete fixes.
       </p>
     </div>
 

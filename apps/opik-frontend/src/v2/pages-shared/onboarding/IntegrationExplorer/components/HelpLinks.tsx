@@ -3,14 +3,13 @@ import { Button } from "@/ui/button";
 import { cn } from "@/lib/utils";
 import { Blocks, MonitorPlay, MousePointerClick } from "lucide-react";
 import useAppStore, { useActiveProjectId } from "@/store/AppStore";
-import Slack from "@/icons/slack.svg?react";
+import { LifeBuoy } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import usePluginsStore from "@/store/PluginsStore";
 import useDemoProject from "@/api/projects/useDemoProject";
 
-export const VIDEO_TUTORIAL_LINK =
-  "https://www.youtube.com/watch?v=h1XK-dMtUJI";
-export const SLACK_LINK = "http://chat.comet.com";
+export const VIDEO_TUTORIAL_LINK = "https://huice.chat";
+export const SLACK_LINK = "https://huice.chat";
 
 type HelpLinksContextValue = {
   onCloseParentDialog?: () => void;
@@ -109,8 +108,8 @@ const SlackButton: React.FC = () => {
       data-fs-element="HelpLinksSlack"
     >
       <a href={SLACK_LINK} target="_blank" rel="noopener noreferrer">
-        <Slack className="mr-2 size-4" />
-        <span>Get help in Slack</span>
+        <LifeBuoy className="mr-2 size-4" />
+        <span>Get help</span>
       </a>
     </Button>
   );

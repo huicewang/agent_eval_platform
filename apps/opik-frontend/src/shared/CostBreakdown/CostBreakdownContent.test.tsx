@@ -100,7 +100,7 @@ const TARGETS: Record<CostBreakdownTarget["kind"], CostBreakdownTarget> = {
 };
 
 const ADMIN_TEXT =
-  "An organization admin can manage prices in Admin → Organization → Opik cost center.";
+  "An organization admin can manage prices in Admin → Organization → 但问智测 cost center.";
 const DOCS_LINK_NAME = "How costs are computed";
 
 const renderCost = (
@@ -171,7 +171,7 @@ describe("CostBreakdownContent Cost center footer", () => {
     expect(screen.queryByTestId("link")).toBeNull();
   });
 
-  it("links an admin inside Comet straight to EM's model prices page, with no Opik link", async () => {
+  it("links an admin inside Comet straight to EM's model prices page, with no 但问智测 link", async () => {
     plugin.CollaboratorsTab = () => null;
     plugin.OpikCostCenterLink = OpikCostCenterLink;
     renderCost();
@@ -209,9 +209,7 @@ describe("CostBreakdownContent Cost center footer", () => {
     hoverCost();
 
     const docsLink = await screen.findByRole("link", { name: DOCS_LINK_NAME });
-    expect(docsLink.getAttribute("href")).toBe(
-      "https://www.comet.com/docs/opik/tracing/advanced/cost-center?from=llm#how-costs-are-computed",
-    );
+    expect(docsLink.getAttribute("href")).toBe("https://huice.chat");
     expect(docsLink.getAttribute("target")).toBe("_blank");
   });
 

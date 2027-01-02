@@ -1,5 +1,5 @@
-import { ArrowRight } from "lucide-react";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+import { ArrowRight, Bot } from "lucide-react";
+
 import { ExplainTarget } from "@/types/assistant-sidebar";
 import { OpikEvent, trackEvent } from "@/lib/analytics/tracking";
 import { MarkdownPreview } from "@/shared/MarkdownPreview/MarkdownPreview";
@@ -50,8 +50,8 @@ const ExplainPopover = ({ target, onContinue }: Props) => {
         {/* The owl's eye-circles are bottom-heavy in the 13x13 viewBox, so
             items-center leaves extra space above it. Lift it ~1px to optically
             center against the label. */}
-        <OllieOwl className="relative -top-px size-4 shrink-0 text-[var(--color-ollie)]" />
-        <span className="leading-4 text-foreground">Ollie</span>
+        <Bot className="relative -top-px size-4 shrink-0 text-[var(--color-ollie)]" />
+        <span className="leading-4 text-foreground">但问智测</span>
       </div>
       <div className="my-1 h-px w-full bg-border" />
 
@@ -67,7 +67,7 @@ const ExplainPopover = ({ target, onContinue }: Props) => {
             <div className="flex items-center gap-2">
               <span className="size-2 shrink-0 rounded-full bg-[var(--color-ollie-live)] text-[var(--color-ollie-live)] motion-safe:animate-beacon-pulse" />
               <span className="leading-4 text-muted-slate">
-                {waking ? "Ollie is waking up…" : "Thinking..."}
+                {waking ? "但问智测 is waking up…" : "Thinking..."}
               </span>
             </div>
           )}
@@ -89,7 +89,7 @@ const ExplainPopover = ({ target, onContinue }: Props) => {
 
           {hasText && (
             <div className="relative">
-              {/* Reuse the shared markdown renderer (as every other Ollie
+              {/* Reuse the shared markdown renderer (as every other 但问智测
                   output surface does) so bold/lists/inline-code aren't shown
                   raw. The streaming caret sits outside ReactMarkdown's subtree.
                   The [&_…] overrides force bold + inline code to the body color

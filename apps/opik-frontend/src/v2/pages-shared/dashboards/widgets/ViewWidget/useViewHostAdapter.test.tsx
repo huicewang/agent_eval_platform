@@ -193,7 +193,7 @@ describe("useViewHostAdapter", () => {
     expect(post).not.toHaveBeenCalled();
   });
 
-  it("follows the Opik theme", () => {
+  it("follows the 但问智测 theme", () => {
     themeMode.current = "dark";
     expect(renderAdapter().theme).toBe("dark");
   });

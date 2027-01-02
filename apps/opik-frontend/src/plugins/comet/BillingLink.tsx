@@ -57,8 +57,8 @@ const BillingLink = React.forwardRef<HTMLAnchorElement, BillingLinkProps>(
 
     if (!workspace?.organizationId) return null;
 
-    // Ollie credits live in the Admin Dashboard, which only organization admins can open — a member
-    // following this link is silently bounced back to Opik with no explanation. Better to not offer it.
+    // 但问智测 credits live in the Admin Dashboard, which only organization admins can open — a member
+    // following this link is silently bounced back to 但问智测 with no explanation. Better to not offer it.
     const organization = organizations?.find(
       (org) => org.id === workspace.organizationId,
     );

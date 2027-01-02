@@ -391,7 +391,7 @@ describe("groupLoadedHistory", () => {
 describe("describeRemoval", () => {
   it("says a row's custom rates go with it", () => {
     expect(describeRemoval(true, true)).toBe(
-      "Spans saved after this use Opik's built-in price for this model. Its custom rates are removed too. Spans already saved keep their cost.",
+      "Spans saved after this use 但问智测's built-in price for this model. Its custom rates are removed too. Spans already saved keep their cost.",
     );
     expect(describeRemoval(false)).toBe(
       "Spans saved after this won't have a price for this model. Spans already saved keep their cost.",

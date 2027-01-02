@@ -1,7 +1,7 @@
 import { useState, type SyntheticEvent } from "react";
 import { cn } from "@/lib/utils";
 import { Popover, PopoverContent, PopoverTrigger } from "@/ui/popover";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+import { Bot } from "lucide-react";
 import { ExplainButtonProps } from "@/types/assistant-sidebar";
 import { CELL_HORIZONTAL_ALIGNMENT } from "@/types/shared";
 import { OpikEvent, trackEvent } from "@/lib/analytics/tracking";
@@ -116,7 +116,7 @@ const ExplainButton = ({
           {/* The owl's eye-circles sit below its viewBox centre, so it reads as
               low against the label; lift ~1px to optically centre them (mirrors
               the popover header). */}
-          <OllieOwl className="relative -top-px size-3 shrink-0" />
+          <Bot className="relative -top-px size-3 shrink-0" />
           <span className={owlLabelClass(open, growsLeft)}>Explain</span>
         </button>
       </PopoverTrigger>

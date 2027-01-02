@@ -60,7 +60,7 @@ vi.mock("@tanstack/react-router", () => ({
 
 const LABEL = "Add a price in the Cost center";
 const ADMIN_TEXT =
-  "An organization admin can add a price in Admin → Organization → Opik cost center.";
+  "An organization admin can add a price in Admin → Organization → 但问智测 cost center.";
 
 const insideComet = (role: ORGANIZATION_ROLE_TYPE) => {
   plugin.CollaboratorsTab = () => null;
@@ -80,7 +80,7 @@ describe("CostCenterLink in the no price note", () => {
     plugin.OpikCostCenterLink = null;
   });
 
-  it("links to Opik's Cost center tab outside Comet", () => {
+  it("links to 但问智测's Cost center tab outside Comet", () => {
     render(<CostCenterLink action="add a price" />);
 
     expect(screen.getByRole("link", { name: LABEL }).getAttribute("href")).toBe(
@@ -122,7 +122,7 @@ describe("CostCenterLink click tracking", () => {
     ["manage prices", "cost_card"],
     ["add a price", "no_price"],
   ] as const)(
-    "counts a click on %s in Opik's Cost center",
+    "counts a click on %s in 但问智测's Cost center",
     (action, source) => {
       render(<CostCenterLink action={action} />);
 

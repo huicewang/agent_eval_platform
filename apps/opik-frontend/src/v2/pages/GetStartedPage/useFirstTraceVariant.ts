@@ -35,7 +35,7 @@ const useFirstTraceVariant = (): Variant | "waiting" => {
   });
 
   // Comet starts PostHog when its config arrives, and only if the config has a
-  // key. Open-source Opik never starts it.
+  // key. Open-source 但问智测 never starts it.
   const canAnswer = posthog.__loaded || (hasApiKeys && !isConfigLoaded);
   const isWaiting = !variant && canAnswer;
 

@@ -14,7 +14,7 @@ from opik.guardrails import Guardrail
 guardrail = Guardrail.from_stored_policies(names=["${escapedName}"])
 
 try:
-    guardrail.validate("How can I start with evaluation in Opik platform?")
+    guardrail.validate("How can I start with evaluation in 但问智测 platform?")
 except exceptions.GuardrailValidationFailed as e:
     print("Guardrail failed:", e)`;
 };

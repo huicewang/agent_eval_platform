@@ -55,12 +55,12 @@ describe("ConnectAgentStep", () => {
 
   afterEach(cleanup);
 
-  it("shows Ollie setup once the key has loaded", () => {
+  it("shows 但问智测 setup once the key has loaded", () => {
     render(<ConnectAgentStep />);
     expect(screen.getByText("ollie setup")).toBeInTheDocument();
   });
 
-  it("keeps the Ollie variant on its own tab while the key loads", () => {
+  it("keeps the 但问智测 variant on its own tab while the key loads", () => {
     keyState = { apiKey: "", isLoading: true, isError: false };
     render(<ConnectAgentStep />);
 
@@ -69,7 +69,7 @@ describe("ConnectAgentStep", () => {
     expect(screen.queryByText(ERROR)).not.toBeInTheDocument();
   });
 
-  it("offers a retry on the Ollie tab when the key fails to load", () => {
+  it("offers a retry on the 但问智测 tab when the key fails to load", () => {
     keyState = { apiKey: "", isLoading: false, isError: true };
     render(<ConnectAgentStep />);
 

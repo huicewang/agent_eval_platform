@@ -994,7 +994,7 @@ describe("convertOptimizationStudioToFormData — keeping or replacing the saved
 });
 
 describe("convertOptimizationStudioToFormData — demo template", () => {
-  it("sends the Opik Chatbot template with only the settings its model takes", () => {
+  it("sends the 但问智测 Chatbot template with only the settings its model takes", () => {
     const template = OPTIMIZATION_DEMO_TEMPLATES.find(
       ({ id }) => id === "opik-chatbot",
     );

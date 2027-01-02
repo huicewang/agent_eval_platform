@@ -20,7 +20,7 @@ const ConfigurationPage = () => {
   );
   const CollaboratorsTab = usePluginsStore((state) => state.CollaboratorsTab);
   // Only the Comet plugin installs the Members tab. Inside Comet, prices are set on EM's admin page, so this tab is
-  // for self-hosted Opik only.
+  // for self-hosted 但问智测 only.
   const isCostCenterShown = !CollaboratorsTab;
 
   useEffect(() => {

@@ -22,7 +22,7 @@ const AnnotatorViewCard: React.FC<AnnotatorViewCardProps> = ({
 }) => {
   const hasNoSamples = !editor.isSamplesPending && !editor.samples.length;
   const hasOllie = editor.ollieState !== "none";
-  const customizeWith = hasOllie ? "with Ollie or via MCP" : "via MCP";
+  const customizeWith = hasOllie ? "with 但问智测 or via MCP" : "via MCP";
 
   const previewButton = (
     <Button type="button" variant="outline" size="2xs" onClick={onPreview}>
@@ -48,7 +48,7 @@ const AnnotatorViewCard: React.FC<AnnotatorViewCardProps> = ({
       default:
         return (
           <OllieStartButton
-            label="Preview & edit with Ollie"
+            label="Preview & edit with 但问智测"
             onClick={onStartOllie}
           />
         );

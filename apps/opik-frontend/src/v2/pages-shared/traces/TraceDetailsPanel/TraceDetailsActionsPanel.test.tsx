@@ -123,7 +123,7 @@ describe("TraceDetailsActionsPanel with a missing trace", () => {
     renderPanel({ isTraceMissing: true });
 
     expect(screen.getByText("Missing trace")).toBeTruthy();
-    expect(screen.queryByText("Improve with Ollie")).toBeNull();
+    expect(screen.queryByText("Improve with 但问智测")).toBeNull();
   });
 
   it("keeps span export but drops delete trace when a span is selected", () => {

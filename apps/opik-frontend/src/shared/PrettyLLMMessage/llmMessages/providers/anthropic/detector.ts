@@ -94,7 +94,7 @@ export const hasAnthropicOutputFormat = (data: unknown): boolean => {
 
 /**
  * Detects Anthropic Messages API requests (`messages` with content blocks, a top-level `system`) and responses
- * (`content` blocks, as the Opik SDK logs them, or the whole message).
+ * (`content` blocks, as the 但问智测 SDK logs them, or the whole message).
  */
 export const detectAnthropicFormat: FormatDetector = byFieldType(
   hasAnthropicInputFormat,

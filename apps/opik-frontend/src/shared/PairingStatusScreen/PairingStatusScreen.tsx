@@ -1,8 +1,5 @@
 import React from "react";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
-import opikLogoUrl from "/images/opik-logo.png";
-import opikLogoInvertedUrl from "/images/opik-logo-inverted.png";
+import LogoLockup from "@/shared/Logo/LogoLockup";
 
 export type PairingStatus = "loading" | "success" | "error";
 export type RunnerVariant = "connect" | "endpoint";
@@ -23,7 +20,7 @@ export interface PairingStatusScreenProps {
   expectedWorkspace?: string | null;
   // Project name the CLI was pairing into (from `?project=`).
   expectedProject?: string | null;
-  // Opik API base URL the CLI was talking to (from `?url=`). Used for
+  // 但问智测 API base URL the CLI was talking to (from `?url=`). Used for
   // diagnostic display only — does not affect activation.
   expectedBaseUrl?: string | null;
 }
@@ -48,8 +45,8 @@ function getCopy(props: PairingStatusScreenProps): {
   if (props.status === "success") {
     const headline =
       props.runnerVariant === "endpoint"
-        ? "Your agent is connected to Opik"
-        : "Opik is connected to your codebase";
+        ? "Your agent is connected to 但问智测"
+        : "但问智测 is connected to your codebase";
     return {
       headline,
       subtitle: "Pairing successful — you can safely close this tab.",
@@ -76,7 +73,7 @@ function getCopy(props: PairingStatusScreenProps): {
       };
     case "unreachable":
       return {
-        headline: "Couldn't reach Opik",
+        headline: "Couldn't reach 但问智测",
         subtitle: "Check your connection and try again.",
       };
     case "insecure_context":
@@ -88,7 +85,7 @@ function getCopy(props: PairingStatusScreenProps): {
       return {
         headline: "Workspace upgrade required",
         subtitle:
-          "Opik Connect requires Opik 2.0. Please upgrade your workspace to continue.",
+          "但问智测 Connect requires 但问智测 2.0. Please upgrade your workspace to continue.",
       };
     default:
       return {
@@ -117,7 +114,6 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
   props,
 ) => {
   const { headline, subtitle } = getCopy(props);
-  const { themeMode } = useTheme();
 
   const showWorkspaceContext =
     props.status === "error" &&
@@ -133,10 +129,10 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
       aria-label="Pairing status"
       className="flex min-h-screen flex-col items-center justify-center p-6"
     >
-      <img
-        src={themeMode === THEME_MODE.DARK ? opikLogoInvertedUrl : opikLogoUrl}
-        alt="Opik"
-        className="mb-10 h-10"
+      <LogoLockup
+        className="mb-10"
+        logoClassName="size-10"
+        textClassName="comet-title-m"
       />
       <div className="flex flex-col items-center gap-2">
         <h1 className="comet-title-s text-center">{headline}</h1>
@@ -144,7 +140,7 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
         {showWorkspaceContext && (
           <div className="mt-6 flex flex-col items-center gap-2">
             <p className="comet-body-s text-muted-slate">
-              The CLI tried to pair using these Opik settings:
+              The CLI tried to pair using these 但问智测 settings:
             </p>
             <dl
               aria-label="Pairing context"
@@ -152,7 +148,7 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
             >
               {props.expectedBaseUrl ? (
                 <>
-                  <dt className="text-muted-slate">Opik URL</dt>
+                  <dt className="text-muted-slate">但问智测 URL</dt>
                   <dd className="break-all font-medium">
                     {safeBaseUrlHref ? (
                       <a

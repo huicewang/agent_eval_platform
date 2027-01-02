@@ -9,7 +9,7 @@ type WaitForDataPanelProps = {
 
 const WaitForDataPanel: React.FC<WaitForDataPanelProps> = ({
   status,
-  description = "If everything is set up correctly, your data should start flowing into the Opik platform.",
+  description = "If everything is set up correctly, your data should start flowing into the 但问智测 platform.",
   onExplore,
 }) => {
   return (

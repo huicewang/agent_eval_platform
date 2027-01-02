@@ -18,9 +18,6 @@ vi.mock(
     default: ({ item }: { item: MenuItem }) => <li>{item.label}</li>,
   }),
 );
-vi.mock("@/v2/layout/SideBar/GitHubStarListItem/GitHubStarListItem", () => ({
-  default: () => null,
-}));
 vi.mock("@/v2/layout/SideBar/BackToProjectButton", () => ({
   default: () => null,
 }));

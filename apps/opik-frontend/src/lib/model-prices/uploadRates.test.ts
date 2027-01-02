@@ -93,17 +93,17 @@ describe("readUploadedUnits", () => {
     expect(readUploadedUnits(undefined)).toEqual({ units: [], errors: [] });
   });
 
-  it("refuses a unit Opik doesn't know, a part without a unit, and a key given two units", () => {
+  it("refuses a unit 但问智测 doesn't know, a part without a unit, and a key given two units", () => {
     expect(
       readUploadedUnits("a=secs; b; =second; c=second; c=minute").errors,
     ).toEqual([
-      "a: 'secs' isn't a unit Opik knows. Use second, millisecond, minute, character, image, frame, request, token or unit",
+      "a: 'secs' isn't a unit 但问智测 knows. Use second, millisecond, minute, character, image, frame, request, token or unit",
       '"b" isn\'t a unit, like clip_seconds=second',
       "a unit has no usage key",
       '"c" has more than one unit',
     ]);
     expect(readUploadedUnits({ a: 3 }).errors).toEqual([
-      "a: '3' isn't a unit Opik knows. Use second, millisecond, minute, character, image, frame, request, token or unit",
+      "a: '3' isn't a unit 但问智测 knows. Use second, millisecond, minute, character, image, frame, request, token or unit",
     ]);
     expect(readUploadedUnits(["second"]).errors).toEqual([
       'custom_rate_units must be an object of units, like { "clip_seconds": "second" }',
@@ -230,7 +230,7 @@ describe("units in an upload", () => {
     ]);
   });
 
-  it("refuses a unit Opik doesn't know, a unit for a key with no rate, and a new unit for a saved field", () => {
+  it("refuses a unit 但问智测 doesn't know, a unit for a key with no rate, and a new unit for a saved field", () => {
     const upload = parsePriceUpload(
       [
         UNITS_HEADER,
@@ -244,7 +244,7 @@ describe("units in an upload", () => {
     );
 
     expect(upload.errors).toEqual([
-      "Line 2 (a): crqa_clip: 'secs' isn't a unit Opik knows. Use second, millisecond, minute, character, image, frame, request, token or unit.",
+      "Line 2 (a): crqa_clip: 'secs' isn't a unit 但问智测 knows. Use second, millisecond, minute, character, image, frame, request, token or unit.",
       "Line 3 (b): other_key has a unit but no rate.",
       "Line 4 (c): web_search_requests is quoted per request, so a file can't change its unit.",
       "Line 4 (c): video_duration_seconds is quoted per second, so a file can't change its unit.",
@@ -362,7 +362,7 @@ describe("units in an upload", () => {
     );
 
     expect(upload.errors).toEqual([
-      "bad-unit: crqa_tts: 'chars' isn't a unit Opik knows. Use second, millisecond, minute, character, image, frame, request, token or unit.",
+      "bad-unit: crqa_tts: 'chars' isn't a unit 但问智测 knows. Use second, millisecond, minute, character, image, frame, request, token or unit.",
       "no-rates: crqa_tts has a unit but no rate.",
     ]);
     expect(upload.newFields).toEqual([
@@ -440,7 +440,7 @@ describe("custom rates in an upload", () => {
     );
 
     expect(upload.errors).toEqual([
-      "Line 2 (a): prompt_tokens: Opik already bills this key as tokens, so a field on it would bill them twice",
+      "Line 2 (a): prompt_tokens: 但问智测 already bills this key as tokens, so a field on it would bill them twice",
       'Line 3 (b): "web_search_requests" is listed twice.',
     ]);
     expect(upload.newFields).toEqual([]);
@@ -667,7 +667,7 @@ describe("LiteLLM's own keys for non-token prices", () => {
     ]);
     expect(upload.newFields).toEqual([]);
     expect(upload.warnings).toEqual([
-      "crqa-vendor-search: search_context_cost_per_query isn't imported; Opik can't price it from a LiteLLM file.",
+      "crqa-vendor-search: search_context_cost_per_query isn't imported; 但问智测 can't price it from a LiteLLM file.",
     ]);
   });
 
@@ -697,7 +697,7 @@ describe("LiteLLM's own keys for non-token prices", () => {
     ]);
   });
 
-  it("leaves out LiteLLM's rates of 0, which Opik refuses, and says so", () => {
+  it("leaves out LiteLLM's rates of 0, which 但问智测 refuses, and says so", () => {
     const upload = parsePriceUpload(
       JSON.stringify({
         "gpt-4o": {
@@ -721,7 +721,7 @@ describe("LiteLLM's own keys for non-token prices", () => {
       ["gpt-audio", [{ field_key: "audio_input_tokens", rate: "40" }]],
     ]);
     expect(upload.notes).toEqual([
-      "Left out 3 rates of 0 (input_cost_per_audio_token, output_cost_per_reasoning_token, output_cost_per_audio_token). Opik saves no rate of 0, so that usage bills as if the file had no rate for it.",
+      "Left out 3 rates of 0 (input_cost_per_audio_token, output_cost_per_reasoning_token, output_cost_per_audio_token). 但问智测 saves no rate of 0, so that usage bills as if the file had no rate for it.",
     ]);
   });
 
@@ -790,10 +790,10 @@ describe("LiteLLM's own keys for non-token prices", () => {
     );
 
     expect(upload.errors).toEqual([
-      "whisper-1: Opik can't price input_cost_per_second and output_cost_per_second from a LiteLLM file, and the model has no other price.",
+      "whisper-1: 但问智测 can't price input_cost_per_second and output_cost_per_second from a LiteLLM file, and the model has no other price.",
     ]);
     expect(upload.warnings).toEqual([
-      "chat-by-char: input_cost_per_character isn't imported; Opik can't price it from a LiteLLM file.",
+      "chat-by-char: input_cost_per_character isn't imported; 但问智测 can't price it from a LiteLLM file.",
     ]);
     expect(upload.rows.map((row) => [row.model, row.custom_rates])).toEqual([
       ["chat-by-char", undefined],
@@ -873,10 +873,10 @@ describe("LiteLLM's own keys for non-token prices", () => {
     );
 
     expect(upload.errors).toEqual([
-      "per-query: Opik can't price input_cost_per_second and search_context_cost_per_query from a LiteLLM file, and the model has no other price.",
+      "per-query: 但问智测 can't price input_cost_per_second and search_context_cost_per_query from a LiteLLM file, and the model has no other price.",
     ]);
     expect(upload.warnings).toEqual([
-      "tiered: cache_creation_input_token_cost_above_1hr isn't imported; Opik can't price it from a LiteLLM file.",
+      "tiered: cache_creation_input_token_cost_above_1hr isn't imported; 但问智测 can't price it from a LiteLLM file.",
     ]);
   });
 

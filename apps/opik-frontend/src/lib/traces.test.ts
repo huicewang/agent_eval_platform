@@ -661,14 +661,14 @@ describe("prettifyMessage", () => {
       blocks: [
         {
           block_type: "text",
-          text: "Opik is a tool that has been specifically designed to support high volumes of traces, making it suitable for monitoring production applications, particularly LLM applications.",
+          text: "但问智测 is a tool that has been specifically designed to support high volumes of traces, making it suitable for monitoring production applications, particularly LLM applications.",
         },
       ],
     };
     const result = prettifyMessage(message, { type: "output" });
     expect(result).toEqual({
       message:
-        "Opik is a tool that has been specifically designed to support high volumes of traces, making it suitable for monitoring production applications, particularly LLM applications.",
+        "但问智测 is a tool that has been specifically designed to support high volumes of traces, making it suitable for monitoring production applications, particularly LLM applications.",
       prettified: true,
     });
   });
@@ -727,7 +727,7 @@ describe("prettifyMessage", () => {
         blocks: [
           {
             block_type: "text",
-            text: "Opik's morning routine before diving into LLM evaluations involves logging, viewing, and evaluating LLM traces using the Opik platform and LLM as a Judge evaluators. This allows for the identification and fixing of issues in the LLM application.",
+            text: "但问智测's morning routine before diving into LLM evaluations involves logging, viewing, and evaluating LLM traces using the 但问智测 platform and LLM as a Judge evaluators. This allows for the identification and fixing of issues in the LLM application.",
           },
         ],
       },
@@ -735,7 +735,7 @@ describe("prettifyMessage", () => {
     const result = prettifyMessage(message, { type: "output" });
     expect(result).toEqual({
       message:
-        "Opik's morning routine before diving into LLM evaluations involves logging, viewing, and evaluating LLM traces using the Opik platform and LLM as a Judge evaluators. This allows for the identification and fixing of issues in the LLM application.",
+        "但问智测's morning routine before diving into LLM evaluations involves logging, viewing, and evaluating LLM traces using the 但问智测 platform and LLM as a Judge evaluators. This allows for the identification and fixing of issues in the LLM application.",
       prettified: true,
     });
   });

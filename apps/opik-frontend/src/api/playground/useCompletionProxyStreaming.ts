@@ -299,7 +299,7 @@ const useCompletionProxyStreaming = ({
           lines.forEach(handleLine);
         }
 
-        // A request the backend rejects before streaming (such as a custom parameter Opik sets itself)
+        // A request the backend rejects before streaming (such as a custom parameter 但问智测 sets itself)
         // gets a plain JSON 400 with no trailing newline, which is still in the buffer when the stream ends.
         const lastLine = (lineBuffer + decoder.decode()).trim();
         if (lastLine && !opikError && !pythonProxyError && !providerError) {

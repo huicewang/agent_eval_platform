@@ -487,7 +487,7 @@ describe("the error status a failed run reports", () => {
 
   it("reads an error the backend answers with plain JSON and no trailing newline", async () => {
     const message =
-      "custom_parameters.stream is set by Opik from the request and cannot be replaced";
+      "custom_parameters.stream is set by 但问智测 from the request and cannot be replaced";
     const run = await runAgainst(
       new Response(JSON.stringify({ code: 400, message }), {
         status: 400,

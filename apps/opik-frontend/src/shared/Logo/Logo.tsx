@@ -1,26 +1,23 @@
 import React from "react";
 import { cn } from "@/lib/utils";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
-import imageLogoUrl from "/images/opik-logo.png";
-import imageLogoInvertedUrl from "/images/opik-logo-inverted.png";
+import imageLogoUrl from "/images/logo-danwen.png";
 
 type LogoProps = {
   expanded: boolean;
 };
 
 const Logo: React.FunctionComponent<LogoProps> = ({ expanded }) => {
-  const { themeMode } = useTheme();
-
   return (
-    <img
-      className={cn(
-        "object-cover object-left",
-        expanded ? "h-[18px]" : "h-[18px] w-[18px]",
+    <span className="flex items-center gap-1.5">
+      <img
+        className="size-[18px] rounded-[4px] object-cover"
+        src={imageLogoUrl}
+        alt="但问智测 logo"
+      />
+      {expanded && (
+        <span className={cn("comet-body-s-accented truncate")}>但问智测</span>
       )}
-      src={themeMode === THEME_MODE.DARK ? imageLogoInvertedUrl : imageLogoUrl}
-      alt="opik logo"
-    />
+    </span>
   );
 };
 

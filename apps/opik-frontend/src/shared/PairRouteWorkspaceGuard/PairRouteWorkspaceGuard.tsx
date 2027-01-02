@@ -10,7 +10,7 @@ import Loader from "@/shared/Loader/Loader";
  * active workspace on these routes, so this guard lifts it out of the URL.
  *
  * The `v1` in the path is the SDK pairing protocol version, unrelated to the
- * removed Opik V1 UI.
+ * removed 但问智测 V1 UI.
  */
 const PairRouteWorkspaceGuard: React.FC<{ children: React.ReactNode }> = ({
   children,

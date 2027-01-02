@@ -98,7 +98,7 @@ describe("treemapLayout", () => {
     expect(treemapLayout([1], { width: 0, height: HEIGHT })).toEqual([]);
   });
 
-  // At 1440 px the map is about 559 px wide; it narrows with the Ollie panel open and widens in one column.
+  // At 1440 px the map is about 559 px wide; it narrows with the 但问智测 panel open and widens in one column.
   it.each([400, 559, 1392])(
     "shows every one of 10 topics with its metrics on a %ipx map",
     (width) => {

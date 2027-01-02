@@ -3,7 +3,7 @@ import { ExplainKind, ExplainTarget } from "@/types/assistant-sidebar";
 type ExplainKindConfig = {
   /** Button aria-label / popover affordance text. */
   label: string;
-  /** The verbatim question seeded into the chat on "Continue with Ollie". */
+  /** The verbatim question seeded into the chat on "Continue with 但问智测". */
   question: (target: ExplainTarget) => string;
 };
 

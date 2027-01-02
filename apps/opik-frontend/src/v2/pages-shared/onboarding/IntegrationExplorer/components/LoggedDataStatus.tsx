@@ -19,7 +19,7 @@ const LoggedDataStatus: React.FC<LoggedDataStatusProps> = ({
         className="comet-body-s-accented inline-flex h-8 shrink-0 cursor-pointer items-center rounded-md border border-chart-green px-3 text-chart-green hover:opacity-80"
       >
         <CustomSuccess className="mr-1.5 size-3.5 [&_path]:fill-chart-green" />
-        Traces received, explore Opik
+        Traces received, explore 但问智测
         <ArrowRight className="ml-1.5 size-3.5" />
       </button>
     );

@@ -29,9 +29,9 @@ export const providerIconOf = (provider: string) => {
 };
 
 export const TYPE_DESCRIPTIONS: Record<CatalogType, string> = {
-  default: "Opik's public price",
-  override: "Your price, used instead of Opik's",
-  custom: "A model Opik has no price for, priced by your organization",
+  default: "但问智测's public price",
+  override: "Your price, used instead of 但问智测's",
+  custom: "A model 但问智测 has no price for, priced by your organization",
   alias: "Uses another model's prices",
 };
 

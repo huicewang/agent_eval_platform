@@ -14,7 +14,7 @@ describe("trackEvent", () => {
     useAppStore.setState({ activeWorkspaceName: "" });
   });
 
-  // The Ollie service events key on `workspace`; without the same key here the two families cannot be
+  // The 但问智测 service events key on `workspace`; without the same key here the two families cannot be
   // joined - OPIK-7991.
   it("sends the active workspace with every event", () => {
     useAppStore.setState({ activeWorkspaceName: "acme" });

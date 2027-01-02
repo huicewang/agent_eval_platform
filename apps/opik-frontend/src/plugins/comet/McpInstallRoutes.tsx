@@ -43,7 +43,8 @@ const McpInstallRoutes: React.FunctionComponent<McpInstallRoutesProps> = (
         client: MCP_CLIENT.CURSOR,
         label: "Cursor",
         logo: cursorLogo,
-        tooltip: "Opens Cursor and asks you to approve adding the Opik server.",
+        tooltip:
+          "Opens Cursor and asks you to approve adding the 但问智测 server.",
         method: MCP_ROUTE_METHOD.DEEPLINK,
         href: cursorDeeplink(url),
         kind: "opened" as const,
@@ -53,7 +54,8 @@ const McpInstallRoutes: React.FunctionComponent<McpInstallRoutesProps> = (
         client: MCP_CLIENT.VSCODE,
         label: "VS Code",
         logo: vscodeLogo,
-        tooltip: "Opens VS Code and asks you to allow adding the Opik server.",
+        tooltip:
+          "Opens VS Code and asks you to allow adding the 但问智测 server.",
         method: MCP_ROUTE_METHOD.DEEPLINK,
         href: vscodeDeeplink(url),
         kind: "opened" as const,

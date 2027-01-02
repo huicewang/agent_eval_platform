@@ -1323,7 +1323,7 @@ export const ANTHROPIC_THINKING_EFFORT_VALUES = [
 export type AnthropicEffortLevel =
   (typeof ANTHROPIC_THINKING_EFFORT_VALUES)[number];
 
-// "off" is Opik's own choice for the models that think only when asked: it sends no effort, so the
+// "off" is 但问智测's own choice for the models that think only when asked: it sends no effort, so the
 // model answers without thinking. It never reaches Anthropic as an effort.
 export type AnthropicThinkingEffort = AnthropicEffortLevel | "off";
 
@@ -1353,7 +1353,7 @@ export interface LLMOpenRouterConfigsType {
   maxConcurrentRequests?: number;
 }
 
-// "auto" and "off" are Opik's own, not Google levels. Both describe what we send rather than a value
+// "auto" and "off" are 但问智测's own, not Google levels. Both describe what we send rather than a value
 // the API accepts:
 //   auto — send no thinkingConfig, so a thinking-by-default model applies its own dynamic budget
 //   off  — send an explicit zero budget, for a pre-Gemini-3 model that thinks unless told not to; on

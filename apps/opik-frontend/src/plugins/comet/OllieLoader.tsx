@@ -5,7 +5,7 @@ import OwlArt from "@/shared/OwlArt";
 import { AssistantSurfaceVariant } from "@/types/assistant-sidebar";
 
 const MESSAGES = [
-  "Ollie is waking up\u2026",
+  "但问智测 is waking up\u2026",
   "Loading traces\u2026",
   "Crunching evaluation data\u2026",
   "Almost ready\u2026",

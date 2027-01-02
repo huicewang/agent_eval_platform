@@ -887,7 +887,7 @@ export const mapOpenAIMessages: FormatMapper = (data, prettifyConfig) => {
     }
 
     // Conversation logged as output: [{ role, content }] or { messages: [...] }.
-    // Such outputs usually repeat the whole chat (the Open WebUI Opik filter
+    // Such outputs usually repeat the whole chat (the Open WebUI 但问智测 filter
     // logs the full history), and the input already shows the earlier turns,
     // so keep only what follows the last user message: the reply.
     if (Array.isArray(data)) {

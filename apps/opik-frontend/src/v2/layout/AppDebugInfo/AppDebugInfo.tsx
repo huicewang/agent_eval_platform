@@ -3,7 +3,6 @@ import { useHotkeys } from "react-hotkeys-hook";
 import { toast } from "@/ui/use-toast";
 import { APP_VERSION } from "@/constants/app";
 import AppNetworkStatus from "@/v2/layout/AppNetworkStatus/AppNetworkStatus";
-import OpikIcon from "@/icons/opik.svg?react";
 import copy from "clipboard-copy";
 import { Copy } from "lucide-react";
 import { modifierKey } from "@/lib/utils";
@@ -42,12 +41,11 @@ const AppDebugInfo = () => {
             className="flex items-center gap-1"
             onClick={() => {
               copy(APP_VERSION);
-              toast({ description: "Successfully copied Opik version" });
+              toast({ description: "Successfully copied 但问智测 version" });
             }}
           >
             <span className="comet-body-xs-accented flex items-center gap-1 truncate">
-              <OpikIcon className="size-4" />
-              OPIK VERSION {APP_VERSION}
+              但问智测 VERSION {APP_VERSION}
             </span>
             <Copy className="size-3 shrink-0" />
           </div>

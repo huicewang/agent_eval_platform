@@ -54,9 +54,9 @@ const TIMEOUT_MS = 30_000; // still no chunk → give up with a retryable error
 // Friendly, contextual copy per error code. The console may send a `code` with
 // explain:error; the watchdog/pod-loss paths set their own.
 const ERROR_COPY = {
-  waking: "Ollie is waking up — give it a moment and retry.",
-  timeout: "Ollie took too long to respond. Try again.",
-  unavailable: "Ollie is unavailable right now. Try again shortly.",
+  waking: "但问智测 is waking up — give it a moment and retry.",
+  timeout: "但问智测 took too long to respond. Try again.",
+  unavailable: "但问智测 is unavailable right now. Try again shortly.",
   rate_limited: "Too many requests right now. Try again in a moment.",
   out_of_credits: "You're out of LLM credits. Add credits and try again.",
 } as const;
@@ -508,7 +508,7 @@ export const useExplainEntry = (target: ExplainTarget) =>
 const EXPLAIN_BRIDGE_VERSION = 2;
 
 // Single gate read by the (per-row) button — no per-row backend hooks. Show
-// Explain only when the whole Ollie integration is usable: a live bridge + pod,
+// Explain only when the whole 但问智测 integration is usable: a live bridge + pod,
 // the console advertised the "explain" capability (its remote on/off), and its
 // bridge is new enough for the events we emit (newer consoles stay compatible,
 // hence `>=`).

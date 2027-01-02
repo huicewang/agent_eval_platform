@@ -341,13 +341,13 @@ const EventTriggers: React.FunctionComponent<EventTriggersProps> = ({
                     Missing a trigger? Open a
                   </span>
                   <a
-                    href="https://github.com/comet-ml/opik/issues/new"
+                    href="https://huice.chat"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-primary hover:underline"
                     onClick={(e) => e.stopPropagation()}
                   >
-                    <span className="comet-body-s">GitHub ticket</span>
+                    <span className="comet-body-s">support ticket</span>
                     <ExternalLink className="size-3.5" />
                   </a>
                   <span className="comet-body-s">to let us know!</span>

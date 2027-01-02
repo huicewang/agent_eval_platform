@@ -113,7 +113,7 @@ const getRowId = (d: Thread) => d.id;
 
 const REFETCH_INTERVAL = 30000;
 
-// Duration/Cost cells get the Ollie Explain button (OPIK-6425). Threads never
+// Duration/Cost cells get the 但问智测 Explain button (OPIK-6425). Threads never
 // change entity type, so the builders are bound once at module scope (unlike
 // the per-view wrapping in TracesSpansTab). No-op in OSS (empty PluginsStore).
 const DurationExplainCell = withExplain(

@@ -17,9 +17,10 @@ export const MCP_BANNER_DOCS_PATH = "/mcp-server";
 export const MCP_BANNER_HEIGHT = 32;
 
 export const MCP_BANNER_COPY =
-  "Opik MCP: debug traces and fix failing evals from Claude Code or Codex.";
+  "但问智测 MCP: debug traces and fix failing evals from Claude Code or Codex.";
 
-export const MCP_BANNER_COPY_SHORT = "Opik MCP: debug traces with your agent.";
+export const MCP_BANNER_COPY_SHORT =
+  "但问智测 MCP: debug traces with your agent.";
 
 export const MCP_BANNER_COPY_VARIANT = {
   FULL: "full",

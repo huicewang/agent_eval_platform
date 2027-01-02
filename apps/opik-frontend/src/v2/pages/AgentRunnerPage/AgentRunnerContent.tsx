@@ -199,7 +199,7 @@ const AgentRunnerContent: React.FC<AgentRunnerContentProps> = ({
         <h1 className="comet-title-xs">Agent playground</h1>
 
         {pairing.isInitialLoading ? null : isConnected ? (
-          <TooltipWrapper content="Your agent is connected to Opik">
+          <TooltipWrapper content="Your agent is connected to 但问智测">
             <span className="comet-body-xs flex items-center gap-1.5 rounded-md border border-border bg-background px-2 py-0.5 text-foreground">
               <span className="size-1.5 rounded-full bg-emerald-500" />
               Connected

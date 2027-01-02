@@ -171,7 +171,7 @@ const prettifyOpenAIMessageLogic = (
     "messages" in message &&
     isArray(message.messages)
   ) {
-    // A conversation logged as output (e.g. by the Open WebUI Opik filter):
+    // A conversation logged as output (e.g. by the Open WebUI 但问智测 filter):
     // show the last assistant reply, mirroring the input branch above
     const lastAssistantMessage = findLast(
       message.messages,

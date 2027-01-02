@@ -4,7 +4,7 @@ import usePluginsStore from "@/store/PluginsStore";
 import AppDebugInfo from "@/v2/layout/AppDebugInfo/AppDebugInfo";
 import SettingsMenu from "../SettingsMenu/SettingsMenu";
 import { Button } from "@/ui/button";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+import { Bot } from "lucide-react";
 
 type TopBarProps = {
   showOllieToggle?: boolean;
@@ -35,7 +35,7 @@ const TopBar: React.FC<TopBarProps> = ({
             className="text-[var(--color-ollie)]"
             onClick={onOpenAssistant}
           >
-            <OllieOwl />
+            <Bot />
           </Button>
         )}
       </div>

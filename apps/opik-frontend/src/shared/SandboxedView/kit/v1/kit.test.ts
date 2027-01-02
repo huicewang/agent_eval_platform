@@ -89,7 +89,7 @@ describe("view kit v1", () => {
     expect(unknown).toEqual([]);
   });
 
-  it("matches Opik theme colours, or lists the drift to sync by hand", () => {
+  it("matches 但问智测 theme colours, or lists the drift to sync by hand", () => {
     const kitLight = vars(block(TOKENS_CSS, ":root"));
     const kitDark = {
       ...kitLight,

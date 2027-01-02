@@ -74,7 +74,7 @@ const EscalatedError: React.FC<ExpandedErrorProps> = ({
         rel="noopener noreferrer"
         className="text-xs text-primary underline underline-offset-2 hover:text-primary-hover"
       >
-        get help on Slack
+        get help
       </a>
     </p>
     <button

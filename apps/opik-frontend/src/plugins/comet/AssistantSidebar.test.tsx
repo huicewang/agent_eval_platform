@@ -131,8 +131,8 @@ describe("AssistantSidebar — console listeners of a gone iframe document", () 
     expect(deadFrameListener).not.toHaveBeenCalled();
   });
 
-  // The production crash: "Edit with Ollie" reached a dead closure that slipped past the cleanup.
-  it("does not crash the page when Edit with Ollie reaches one", () => {
+  // The production crash: "Edit with 但问智测" reached a dead closure that slipped past the cleanup.
+  it("does not crash the page when Edit with 但问智测 reaches one", () => {
     vi.spyOn(console, "error").mockImplementation(() => {});
     renderSidebar();
     bridge().subscribe("visibility:changed", deadFrameListener);

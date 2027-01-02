@@ -37,7 +37,7 @@ const statusOf = (spans: PricedSpanCounts, showsPricesUsed: boolean) => {
     return `These are today's prices. ${subject} ran at different ones.`;
   }
   if (spans.unrecorded) {
-    return `These are today's prices. Opik didn't record the ones ${spansText(spans)} ran at.`;
+    return `These are today's prices. 但问智测 didn't record the ones ${spansText(spans)} ran at.`;
   }
   return undefined;
 };
@@ -96,7 +96,7 @@ const PriceDetails: React.FC<PriceDetailsProps> = ({
       )}
       {spans.unrecorded > 0 && !spans.changed && (
         <CostNote variant="warning">
-          {`Opik didn't record which prices ${spansText(
+          {`但问智测 didn't record which prices ${spansText(
             spans,
             spans.unrecorded,
           )} used. ${todayNote}`}

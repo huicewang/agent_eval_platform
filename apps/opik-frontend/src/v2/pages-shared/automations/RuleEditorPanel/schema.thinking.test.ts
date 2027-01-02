@@ -242,7 +242,7 @@ describe("LLM judge thinking level round trip", () => {
   });
 
   // Auto is stored as the absence of a thinking block, and reads back as auto because the reconciler
-  // fills in the model default — so the round trip is stable without persisting an Opik-only value.
+  // fills in the model default — so the round trip is stable without persisting a 但问智测-only value.
   it("stores auto as no thinking block and reads it back as auto", () => {
     const object = convertLLMJudgeDataToLLMJudgeObject(
       asFormData(PROVIDER_MODEL_TYPE.GEMINI_2_5_FLASH, {

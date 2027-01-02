@@ -5,11 +5,11 @@ import omit from "lodash/omit";
 import ExtraBodyParametersInput from "@/v2/pages-shared/llm/PromptModelSettings/providerConfigs/ExtraBodyParametersInput";
 import { FormErrorSkeleton } from "@/ui/form";
 
-// Opik writes the thinking level under custom_parameters.thinking, so the box leaves it to the level control.
+// 但问智测 writes the thinking level under custom_parameters.thinking, so the box leaves it to the level control.
 const THINKING_KEY = "thinking";
 
 const THINKING_TYPED_MESSAGE =
-  '"thinking" is Opik\'s thinking level, set by its own control. Not saved.';
+  '"thinking" is 但问智测\'s thinking level, set by its own control. Not saved.';
 
 const TOOLTIP =
   "Settings from Google's GenerateContentConfig, sent with each request: temperature, topP, topK, seed, frequencyPenalty, presencePenalty, maxOutputTokens, stopSequences, responseLogprobs, logprobs, mediaResolution and safetySettings. A key here replaces the same setting above.";

@@ -195,7 +195,7 @@ export const detectOpenAIFormat: FormatDetector = (data, prettifyConfig) => {
       return true;
     }
     // Conversation logged as output: { messages: [...] } or [{ role, content }]
-    // (e.g. the Open WebUI Opik filter logs the whole chat as the span output)
+    // (e.g. the Open WebUI 但问智测 filter logs the whole chat as the span output)
     if (hasOpenAIInputFormat(data) || isOpenAIMessageArray(data)) {
       return true;
     }

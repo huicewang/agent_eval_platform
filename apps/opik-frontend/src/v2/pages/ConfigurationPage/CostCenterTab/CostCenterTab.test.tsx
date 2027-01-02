@@ -469,12 +469,9 @@ describe("CostCenterTab", () => {
     });
 
     const tooltip = await screen.findByRole("tooltip", {}, { timeout: 2000 });
-    expect(tooltip).toHaveTextContent(/^The model prices Opik uses/);
+    expect(tooltip).toHaveTextContent(/^The model prices 但问智测 uses/);
     const docsLink = within(tooltip).getByRole("link", { name: "Read more" });
-    expect(docsLink).toHaveAttribute(
-      "href",
-      "https://www.comet.com/docs/opik/tracing/advanced/cost-center?from=llm",
-    );
+    expect(docsLink).toHaveAttribute("href", "https://huice.chat");
     expect(docsLink).toHaveAttribute("target", "_blank");
   });
 
@@ -569,7 +566,7 @@ describe("CostCenterTab", () => {
       const defaultRow = tableRows().find(
         (row) =>
           within(row).queryByText("gpt-4o-mini", { exact: true }) &&
-          within(row).queryByText("Opik"),
+          within(row).queryByText("但问智测"),
       )!;
       fireEvent.click(defaultRow);
 
@@ -655,7 +652,7 @@ describe("CostCenterTab", () => {
       renderTab(ADMIN);
 
       expect(rowOf("gpt-4o-mini-2024-07-18")).toHaveTextContent("Custom");
-      expect(rowOf("gpt-4o-mini-2024-07-18")).not.toHaveTextContent("Opik");
+      expect(rowOf("gpt-4o-mini-2024-07-18")).not.toHaveTextContent("但问智测");
 
       openRow("gpt-4o-mini-2024-07-18");
       expect(
@@ -745,7 +742,7 @@ describe("CostCenterTab", () => {
         expect.arrayContaining(["Custom", "$2.50", "$8.00"]),
       );
       expect(shown("o9-preview")).toEqual(
-        expect.arrayContaining(["Opik", "$30.00", "$120.00"]),
+        expect.arrayContaining(["但问智测", "$30.00", "$120.00"]),
       );
       expect(shown("acme-llama-70b")).toEqual(
         expect.arrayContaining(["Custom", "$0.600"]),
@@ -768,7 +765,7 @@ describe("CostCenterTab", () => {
       expect(
         within(rowOf("acme-llama-70b")).getAllByText("$0.600"),
       ).toHaveLength(2);
-      expect(within(rowOf("gpt-4o-mini")).getByText("Opik")).toBeVisible();
+      expect(within(rowOf("gpt-4o-mini")).getByText("但问智测")).toBeVisible();
       expect(within(rowOf("acme-llama-70b")).getByText("Custom")).toBeVisible();
       expect(
         within(rowOf("acme-llama-70b")).getByText("Any provider"),
@@ -940,7 +937,7 @@ describe("CostCenterTab", () => {
       expect(shownModels()).toEqual(["claude-sonnet-4-5", "gpt-4o-mini"]);
       expect(
         screen.getByRole("button", { name: /^Price from/ }),
-      ).toHaveTextContent("Opik");
+      ).toHaveTextContent("但问智测");
     });
 
     it("starts on Not default when the organization has its own prices", async () => {
@@ -1016,7 +1013,7 @@ describe("CostCenterTab", () => {
         (await screen.findAllByRole("menuitem")).map(
           (item) => item.textContent,
         ),
-      ).toEqual(["Opik", "Custom"]);
+      ).toEqual(["但问智测", "Custom"]);
       fireEvent.click(screen.getByRole("menuitem", { name: "Custom" }));
 
       await waitFor(() =>
@@ -1377,7 +1374,7 @@ describe("CostCenterTab", () => {
       fireEvent.click(rowAction("gpt-4o", /^Delete/)!);
 
       expect(
-        await screen.findByText(/use Opik's built-in price for this model/),
+        await screen.findByText(/use 但问智测's built-in price for this model/),
       ).toBeVisible();
       expect(screen.queryByText(/won't have a price/)).toBeNull();
     });
@@ -1453,7 +1450,7 @@ describe("CostCenterTab", () => {
 
       expect(
         await screen.findByText(
-          "Spans saved after this use Opik's built-in price for this model. Its custom rates are removed too. Spans already saved keep their cost.",
+          "Spans saved after this use 但问智测's built-in price for this model. Its custom rates are removed too. Spans already saved keep their cost.",
         ),
       ).toBeVisible();
     });
@@ -1482,7 +1479,7 @@ describe("CostCenterTab", () => {
       fireEvent.click(rowAction("gpt-4.1-mini", /^Restore all defaults/)!);
 
       expect(
-        await screen.findByText(/use Opik's built-in price for this model/),
+        await screen.findByText(/use 但问智测's built-in price for this model/),
       ).toBeVisible();
       expect(screen.queryByText(/won't have a price/)).toBeNull();
     });
@@ -2214,7 +2211,7 @@ describe("CostCenterTab", () => {
         });
       });
 
-      it("saves an edited copy as an override when Opik prices the name", async () => {
+      it("saves an edited copy as an override when 但问智测 prices the name", async () => {
         await startCopy("gpt-4o-mini", "openai");
         await pickSource("gpt-4o");
         fireEvent.change(priceInput("Input"), { target: { value: "1.5" } });
@@ -2233,7 +2230,7 @@ describe("CostCenterTab", () => {
         expect(saved).not.toHaveProperty("alias_of");
       });
 
-      it("saves an edited copy as a custom model when Opik has no price for the name", async () => {
+      it("saves an edited copy as a custom model when 但问智测 has no price for the name", async () => {
         await startCopy("acme-finetune-v3");
         await pickSource("gpt-4o");
         fireEvent.change(priceInput("Output"), { target: { value: "12" } });
@@ -2338,7 +2335,7 @@ describe("CostCenterTab", () => {
         expect(screen.queryByText(/Neither the built-in prices/)).toBeNull();
       });
 
-      it("keeps a copied cache price when the input is edited on a name Opik prices", async () => {
+      it("keeps a copied cache price when the input is edited on a name 但问智测 prices", async () => {
         catalogState.current = catalogOf(3, CATALOG.entries.slice(0, 3), [
           ...DEFAULTS,
           defaultEntry("gpt-4.1", "openai", {
@@ -4331,7 +4328,7 @@ describe("CostCenterTab", () => {
 
       fireEvent.click(screen.getByRole("button", { name: /Batch update/ }));
       fireEvent.mouseDown(
-        screen.getByRole("tab", { name: "Use the Opik skill" }),
+        screen.getByRole("tab", { name: "Use the 但问智测 skill" }),
       );
 
       expect(
@@ -4341,7 +4338,7 @@ describe("CostCenterTab", () => {
       ).toBeTruthy();
       expect(
         screen.getByText(
-          "The skill needs an Opik API key of an organization admin.",
+          "The skill needs a 但问智测 API key of an organization admin.",
         ),
       ).toBeTruthy();
       expect(screen.queryByText(/-g --all/)).toBeNull();
@@ -5460,7 +5457,7 @@ describe("CostCenterTab", () => {
       fireEvent.click(screen.getByRole("button", { name: "Save changes" }));
 
       expect(rateInput("Prompt tokens")).toHaveAccessibleDescription(
-        "Opik already bills this key as tokens, so a field on it would bill them twice",
+        "但问智测 already bills this key as tokens, so a field on it would bill them twice",
       );
       expect(mutateAsync).not.toHaveBeenCalled();
     });
@@ -6201,7 +6198,7 @@ describe("CostCenterTab", () => {
       expect(
         await screen.findByTestId("batch-preview-warnings"),
       ).toHaveTextContent(
-        "gpt-4o: search_context_cost_per_query isn't imported; Opik can't price it from a LiteLLM file.",
+        "gpt-4o: search_context_cost_per_query isn't imported; 但问智测 can't price it from a LiteLLM file.",
       );
       expect(
         mutateAsync.mock.lastCall![0].request.rows[0].custom_rates,

@@ -4,7 +4,7 @@ import { HttpStatusCode } from "axios";
 import get from "lodash/get";
 import { ArrowUpRight, Plus } from "lucide-react";
 
-import OpikIcon from "@/icons/integrations/opik.svg?react";
+import DanwenIcon from "@/icons/integrations/danwen.svg?react";
 import { Description } from "@/ui/description";
 import { Label } from "@/ui/label";
 import { ListAction } from "@/ui/list-action";
@@ -113,8 +113,8 @@ const ClassifierModelSelect: React.FunctionComponent<
                 className="h-8 justify-center"
               >
                 <div className="flex items-center gap-2">
-                  <OpikIcon className="size-4 shrink-0" />
-                  <span>Opik&apos;s model</span>
+                  <DanwenIcon className="size-4 shrink-0" />
+                  <span>但问智测&apos;s model</span>
                 </div>
               </SelectItem>
               <SelectSeparator />

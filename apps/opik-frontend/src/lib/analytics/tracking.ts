@@ -66,7 +66,7 @@ export const OpikEvent = {
   MCP_BANNER_SHOWN: "opik_mcp_banner_shown",
   MCP_BANNER_CTA_CLICKED: "opik_mcp_banner_cta_clicked",
   MCP_BANNER_DISMISSED: "opik_mcp_banner_dismissed",
-  // Ollie charts on dashboards. The adds and saves happen in Ollie, which reports them itself.
+  // 但问智测 charts on dashboards. The adds and saves happen in 但问智测, which reports them itself.
   DASHBOARD_ASK_OLLIE_CLICKED: "opik_dashboard_ask_ollie_clicked",
   DASHBOARD_EDIT_IN_OLLIE_CLICKED: "opik_dashboard_edit_in_ollie_clicked",
   DASHBOARD_OLLIE_WIDGET_REMOVED: "opik_dashboard_ollie_widget_removed",

@@ -89,8 +89,8 @@ const DiagnosticsReadyBadge: React.FC<DiagnosticsReadyBadgeProps> = ({
           </span>
         </div>
         <p className="comet-body-xs px-1 pb-1 text-muted-slate">
-          Opik automatically analyzed your recent traces to find and rank issues
-          by impact.
+          但问智测 automatically analyzed your recent traces to find and rank
+          issues by impact.
         </p>
         <Separator className="my-1" />
         <div className="flex flex-col gap-1 p-1">

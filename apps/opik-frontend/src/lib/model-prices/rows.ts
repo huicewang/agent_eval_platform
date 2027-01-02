@@ -149,7 +149,7 @@ export const isSameRow = (left: ModelPriceRow, right: ModelPriceRow) =>
 export const identityOf = (row: Pick<ModelPriceRow, "model" | "provider">) =>
   `${text(row.model).toLowerCase()}|${text(row.provider).toLowerCase()}`;
 
-// Opik prices a span by the model name after its first "/", so "azure/gpt-4.1-mini" and "gpt-4.1-mini" on
+// 但问智测 prices a span by the model name after its first "/", so "azure/gpt-4.1-mini" and "gpt-4.1-mini" on
 // azure are one price. The backend has saved either form, so a saved row is matched by this key, not its name.
 export const lookupKeyOf = (model?: string | null) => {
   const name = text(model).toLowerCase();

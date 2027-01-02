@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import {
   ArrowUpRight,
+  Bot,
   CircleCheck,
   Eye,
   EyeOff,
@@ -8,7 +9,7 @@ import {
   Undo2,
   Users,
 } from "lucide-react";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+
 import {
   AGENT_INSIGHTS_ISSUE_STATUS,
   AgentInsightsIssue,
@@ -335,8 +336,8 @@ const IssueDetail: React.FC<IssueDetailProps> = ({
           <SectionCard style={{ borderColor: "var(--color-ollie)" }}>
             <SectionCard.Title>
               <span className="flex items-center gap-1.5 text-muted-slate">
-                <OllieOwl className="size-4 text-[var(--color-ollie)]" />
-                Ollie fix
+                <Bot className="size-4 text-[var(--color-ollie)]" />
+                但问智测 fix
               </span>
             </SectionCard.Title>
             {issue.cause && (
@@ -348,7 +349,7 @@ const IssueDetail: React.FC<IssueDetailProps> = ({
               className="mt-1 self-start"
               onClick={handleContinueWithOllie}
             >
-              Continue with Ollie
+              Continue with 但问智测
               <ArrowUpRight className="ml-1.5 size-3" />
             </Button>
           </SectionCard>

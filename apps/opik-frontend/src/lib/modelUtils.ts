@@ -841,7 +841,7 @@ export const getDefaultReasoningEffort = (
     ?.defaultReasoningEffort ?? "medium";
 
 // An unknown pipeline mode (keys still loading, a surface that never reaches
-// Opik's OpenAI pipeline) is treated as Chat Completions, the backend's own
+// 但问智测's OpenAI pipeline) is treated as Chat Completions, the backend's own
 // default: offering a Responses-only value there would 400.
 export const getOpenAIReasoningEffortOptions = (
   model?: PROVIDER_MODEL_TYPE | "",
@@ -1883,7 +1883,7 @@ export const sanitizeConfigForRequest = (
     // the model: a saved Minimal on Flash Lite is sent as nothing, the same request by Google's tables.
     const level = resolveThinkingLevel(model, sanitized as ThinkingLevelParams);
 
-    // Dropped unconditionally: the field is Opik's own, and no provider accepts it at the top
+    // Dropped unconditionally: the field is 但问智测's own, and no provider accepts it at the top
     // level, so leaving it on the payload can only be dead weight.
     delete sanitized.thinkingLevel;
 

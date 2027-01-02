@@ -71,7 +71,7 @@ const HelpGuideDialog: React.FunctionComponent<HelpGuideDialogProps> = ({
               >
                 <img
                   src={imageTutorialUrl}
-                  alt="Comet tutorial"
+                  alt="但问智测 tutorial"
                   className="size-full object-cover"
                 />
                 <PlayButton className="absolute left-1/2 top-1/2 size-10 -translate-x-1/2 -translate-y-1/2 opacity-25 transition-opacity group-hover:opacity-80" />
@@ -98,7 +98,7 @@ const HelpGuideDialog: React.FunctionComponent<HelpGuideDialogProps> = ({
                   rel="noopener noreferrer"
                   className="comet-body-s flex items-center gap-1 text-primary hover:underline dark:text-primary-hover"
                 >
-                  Getting started with Opik
+                  Getting started with 但问智测
                   <ExternalLink className="size-4" />
                 </a>
                 <a
@@ -107,7 +107,7 @@ const HelpGuideDialog: React.FunctionComponent<HelpGuideDialogProps> = ({
                   rel="noopener noreferrer"
                   className="comet-body-s flex items-center gap-1 text-primary hover:underline dark:text-primary-hover"
                 >
-                  Opik&apos;s open-source collection of cookbooks
+                  但问智测&apos;s open-source collection of cookbooks
                   <ExternalLink className="size-4" />
                 </a>
                 <a
@@ -116,7 +116,7 @@ const HelpGuideDialog: React.FunctionComponent<HelpGuideDialogProps> = ({
                   rel="noopener noreferrer"
                   className="comet-body-s flex items-center gap-1 text-primary hover:underline dark:text-primary-hover"
                 >
-                  Integrate Opik with your LLM application
+                  Integrate 但问智测 with your LLM application
                   <ExternalLink className="size-4" />
                 </a>
                 <a
@@ -148,7 +148,7 @@ const HelpGuideDialog: React.FunctionComponent<HelpGuideDialogProps> = ({
           <HelpLinks
             onCloseParentDialog={() => setOpen(false)}
             title="Not ready to integrate yet?"
-            description="Explore Opik by testing things out in the playground or browsing our Demo project. No setup required."
+            description="Explore 但问智测 by testing things out in the playground or browsing our Demo project. No setup required."
           >
             <HelpLinks.Playground />
             <HelpLinks.DemoProject />

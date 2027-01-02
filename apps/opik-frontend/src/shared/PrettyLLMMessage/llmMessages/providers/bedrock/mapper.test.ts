@@ -166,7 +166,7 @@ describe("mapBedrockMessages", () => {
       });
     });
 
-    it("should map the output the Opik SDK logs, without stop reason or usage", () => {
+    it("should map the output the 但问智测 SDK logs, without stop reason or usage", () => {
       const result = mapBedrockMessages(
         {
           output: {

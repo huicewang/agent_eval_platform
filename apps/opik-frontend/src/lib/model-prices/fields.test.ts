@@ -209,7 +209,7 @@ describe("priced fields", () => {
     ).toBe("x");
   });
 
-  it("refuses keys Opik already bills as tokens, in any spelling", () => {
+  it("refuses keys 但问智测 already bills as tokens, in any spelling", () => {
     expect(normalizeFieldKey("gen_ai.usage.inputTokens")).toBe("input_tokens");
     expect(validateFieldKey("promptTokens", { forField: true })?.code).toBe(
       "reserved_key",

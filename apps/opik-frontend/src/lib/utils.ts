@@ -21,14 +21,17 @@ import { v4 as uuidv4 } from "uuid";
 import { DEFAULT_WORKSPACE_NAME } from "@/constants/user";
 import { JsonNode } from "@/types/shared";
 
-const BASE_DOCUMENTATION_URL = "https://www.comet.com/docs/opik";
+const BASE_DOCUMENTATION_URL = "https://huice.chat";
 
 export const buildDocsUrl = (path: string = "", hash: string = "") => {
-  return `${BASE_DOCUMENTATION_URL}${path}?from=llm${hash}`;
+  void path;
+  void hash;
+  return BASE_DOCUMENTATION_URL;
 };
 
 export const buildDocsMarkdownUrl = (path: string = "") => {
-  return `${BASE_DOCUMENTATION_URL}${path}.md`;
+  void path;
+  return BASE_DOCUMENTATION_URL;
 };
 
 export const buildFullBaseUrl = () => {

@@ -70,7 +70,7 @@ const ManualIntegrationList: React.FC<ManualIntegrationListProps> = ({
               value={INSTALL_WITH_AI}
               className="text-muted-slate"
             >
-              Use Opik skills
+              Use 但问智测 skills
             </ToggleGroupItem>
           )}
           {CATEGORY_TABS.map((tab) => (

@@ -4,7 +4,6 @@ import {
   LifeBuoy,
   MessageCircleQuestion,
 } from "lucide-react";
-import SlackIcon from "@/icons/slack.svg?react";
 
 import {
   DropdownMenu,
@@ -21,7 +20,7 @@ import TooltipWrapper from "@/shared/TooltipWrapper/TooltipWrapper";
 import { buildDocsUrl } from "@/lib/utils";
 import { useLayoutDialog } from "@/hooks/useLayoutDialog";
 
-export const SLACK_LINK = "http://chat.comet.com";
+export const SLACK_LINK = "https://huice.chat";
 
 interface SupportHubSubMenuProps {
   variant?: "submenu" | "dropdown";
@@ -60,8 +59,8 @@ const SupportHubSubMenu: React.FC<SupportHubSubMenuProps> = ({
           rel="noreferrer"
           className="flex cursor-pointer items-center gap-2"
         >
-          <SlackIcon className="size-4" />
-          <span>Get help on Slack</span>
+          <LifeBuoy className="size-4" />
+          <span>Get help</span>
         </a>
       </DropdownMenuItem>
       <DropdownMenuItem onClick={openFeedback} className="cursor-pointer">

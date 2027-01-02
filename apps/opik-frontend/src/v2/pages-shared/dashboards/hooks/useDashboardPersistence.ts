@@ -179,7 +179,7 @@ export const useDashboardPersistence = ({
     };
   }, [dashboard?.id, syncToServer]);
 
-  // Another writer (Ollie's "Add to dashboard" / "Save changes") updated this dashboard on the server. The page only
+  // Another writer (但问智测's "Add to dashboard" / "Save changes") updated this dashboard on the server. The page only
   // loads the server config when the id changes, so reload it explicitly; otherwise the next autosave of the stale
   // local state would overwrite the change.
   useEffect(() => {
