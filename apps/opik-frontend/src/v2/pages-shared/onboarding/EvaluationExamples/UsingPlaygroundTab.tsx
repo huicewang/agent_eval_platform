@@ -2,7 +2,6 @@ import { Button } from "@/ui/button";
 import { SheetClose } from "@/ui/sheet";
 import useAppStore, { useActiveProjectId } from "@/store/AppStore";
 import { Link } from "@tanstack/react-router";
-import evaluationGifUrl from "/images/playground_evaluation.gif";
 import { buildDocsUrl } from "@/v2/lib/utils";
 const UsingPlaygroundTab = () => {
   const workspaceName = useAppStore((state) => state.activeWorkspaceName);
@@ -17,9 +16,7 @@ const UsingPlaygroundTab = () => {
           suites available in the platform.
         </div>
 
-        <img className="my-5 block" src={evaluationGifUrl} />
-
-        <div className="pb-1">
+        <div className="pb-1 pt-3">
           You can learn more about running evaluations in the playground in the{" "}
           <Button
             size="sm"

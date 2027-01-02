@@ -180,7 +180,7 @@ const ALL_EVALUATOR_OPTIONS: MetricOption[] = [
 ];
 
 const DEFAULT_LOADED_DATASET_ITEMS = 25;
-const DEMO_DATASET_NAME = "但问智测 Demo Questions";
+const DEMO_DATASET_NAME = "Opik Demo Questions";
 
 type AddExperimentDialogProps = {
   open: boolean;

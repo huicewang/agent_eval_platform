@@ -31,9 +31,9 @@ const ConnectToOllieTab: React.FC<ConnectToOllieTabProps> = ({ connected }) => {
   return (
     <div className="flex flex-col gap-4 px-1">
       <p className="comet-body-s text-muted-slate">
-        但问智测 is 但问智测&apos;s AI coding assistant. When you connect your
-        repo, 但问智测 can inspect your code, help add 但问智测 tracing, and
-        guide you through setup.
+        但问智测&apos;s AI coding assistant works inside your repo. When you
+        connect your repo, the assistant can inspect your code, help add
+        但问智测 tracing, and guide you through setup.
       </p>
       <div className="flex flex-col">
         <TimelineStep number={1}>
@@ -61,11 +61,11 @@ const ConnectToOllieTab: React.FC<ConnectToOllieTabProps> = ({ connected }) => {
             </h4>
             <p className="comet-body-xs text-muted-slate">
               {connected ? (
-                "但问智测 can now inspect your code and help you set up tracing in 但问智测."
+                "The assistant can now inspect your code and help you set up tracing in 但问智测."
               ) : (
                 <>
-                  Run the command above in your repo. Once connected, 但问智测
-                  can inspect your code and help finish setup.{" "}
+                  Run the command above in your repo. Once connected, the
+                  assistant can inspect your code and help finish setup.{" "}
                   <a
                     href={buildDocsUrl(
                       "/agents/local-runner",

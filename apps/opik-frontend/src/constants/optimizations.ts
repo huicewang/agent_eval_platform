@@ -282,7 +282,7 @@ const OPIK_CHATBOT_DATASET_ITEMS: DemoDatasetItem[] = [
     expected_behavior: "answer",
   },
   {
-    question: "Ca 但问智测 integrate with LangChain?",
+    question: "Can 但问智测 integrate with LangChain?",
     answer:
       "Yes, 但问智测 integrates with LangChain. You can use `OpikTracer` as a callback to automatically trace all LangChain operations. Install with `pip install opik[langchain]`.",
     expected_behavior: "answer",

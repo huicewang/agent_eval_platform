@@ -7,7 +7,7 @@ import {
   ROW_HEIGHT,
 } from "@/types/shared";
 
-export const DEMO_PROJECT_NAME = "但问智测 Demo Agent Observability";
+export const DEMO_PROJECT_NAME = "Opik Demo Agent Observability";
 
 /**
  * Every project name that counts as a seeded demo project.

@@ -16,12 +16,12 @@ const AssistantDebugInfo = () => {
       className="flex items-center gap-1"
       onClick={() => {
         copy(meta.version);
-        toast({ description: "Successfully copied 但问智测 version" });
+        toast({ description: "Successfully copied assistant version" });
       }}
     >
       <span className="comet-body-xs-accented flex items-center gap-1 truncate">
         <Bot className="size-4 text-[var(--color-ollie)]" />
-        OLLIE VERSION {meta.version}
+        ASSISTANT VERSION {meta.version}
       </span>
       <Copy className="size-3 shrink-0" />
     </div>
