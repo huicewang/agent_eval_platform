@@ -15,7 +15,7 @@ import {
   PLAYGROUND_SELECTED_DATASET_VERSION_KEY,
 } from "@/constants/llm";
 
-const REPORT_ISSUE_URL = "https://github.com/comet-ml/opik/issues/new";
+const REPORT_ISSUE_URL = "https://huice.chat";
 
 const SAVED_PLAYGROUND_KEYS = [
   PLAYGROUND_SELECTED_DATASET_VERSION_KEY,
@@ -100,7 +100,7 @@ const PlaygroundCrashFallback: React.FC<PlaygroundCrashFallbackProps> = ({
         <Button size="sm" variant="outline" asChild>
           <a href={REPORT_ISSUE_URL} target="_blank" rel="noopener noreferrer">
             <ExternalLink className="mr-1.5 size-3.5" />
-            Report on GitHub
+            Report an issue
           </a>
         </Button>
       </div>

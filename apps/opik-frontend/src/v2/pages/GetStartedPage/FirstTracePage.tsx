@@ -15,13 +15,15 @@ const FirstTracePage: React.FC<FirstTracePageProps> = ({
 }) => (
   <div className="mx-auto w-full max-w-5xl pb-10">
     <div className="mb-3 mt-6 flex items-center justify-between md:mt-10">
-      <h1 className="md:comet-title-xl comet-title-l">Get started with Opik</h1>
+      <h1 className="md:comet-title-xl comet-title-l">
+        Get started with 但问智测
+      </h1>
       {banner}
     </div>
     <p className="comet-body-s mb-10 text-muted-slate">
-      Opik helps you improve your LLM features by tracking what happens behind
-      the scenes. Integrate Opik to unlock evaluations, experiments, and
-      debugging.
+      但问智测 helps you improve your LLM features by tracking what happens
+      behind the scenes. Integrate 但问智测 to unlock evaluations, experiments,
+      and debugging.
     </p>
 
     <IntegrationExplorer source={source}>

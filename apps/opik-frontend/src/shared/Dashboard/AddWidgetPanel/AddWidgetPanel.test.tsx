@@ -61,7 +61,7 @@ const renderPanel = (widgetId?: string) =>
     </TooltipProvider>,
   );
 
-const ASK_OLLIE = /Ask Ollie/;
+const ASK_OLLIE = /Ask 但问智测/;
 
 describe("AddWidgetPanel", () => {
   beforeEach(() => {
@@ -175,12 +175,12 @@ describe("AddWidgetPanel", () => {
   });
 
   it.each([
-    ["Ollie is off", FeatureToggleKeys.OLLIE_ENABLED],
+    ["但问智测 is off", FeatureToggleKeys.OLLIE_ENABLED],
     [
       "Custom Charts is disabled",
       FeatureToggleKeys.CUSTOM_CHARTS_ENABLED_FOR_WORKSPACE,
     ],
-  ])("hides Ask Ollie when %s", (_, toggle) => {
+  ])("hides Ask 但问智测 when %s", (_, toggle) => {
     enabledToggles.delete(toggle);
 
     renderPanel();
@@ -188,7 +188,7 @@ describe("AddWidgetPanel", () => {
     expect(screen.queryByRole("button", { name: ASK_OLLIE })).toBeNull();
   });
 
-  it("hides Ask Ollie without the assistant sidebar", () => {
+  it("hides Ask 但问智测 without the assistant sidebar", () => {
     usePluginsStore.setState({ AssistantSidebar: null });
 
     renderPanel();
@@ -196,7 +196,7 @@ describe("AddWidgetPanel", () => {
     expect(screen.queryByRole("button", { name: ASK_OLLIE })).toBeNull();
   });
 
-  it("hands Ollie the section and the entry id it reports", () => {
+  it("hands 但问智测 the section and the entry id it reports", () => {
     const startConversation = vi.fn();
     window.opikBridge = {
       startConversation,

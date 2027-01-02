@@ -87,7 +87,7 @@ export const useSetPreviousWorkspaceName = () =>
   useAppStore((state) => state.setPreviousWorkspaceName);
 
 // The workspace that shared navigation (logo, breadcrumbs, account settings,
-// invites, "Back to Opik") should target. Normally this is the active
+// invites, "Back to 但问智测") should target. Normally this is the active
 // workspace, but special sections can run inside a workspace the user should
 // not be sent "home" into — today the hidden AI-Spend workspace
 // (`__ai_spend_<orgId>__`), where the active workspace is the spend workspace

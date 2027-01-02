@@ -122,7 +122,7 @@ describe("detectAnthropicFormat", () => {
   });
 
   describe("Output formats", () => {
-    it("should detect the content blocks the Opik SDK logs", () => {
+    it("should detect the content blocks the 但问智测 SDK logs", () => {
       const data = {
         content: [
           { type: "thinking", thinking: "The user greets me.", signature: "x" },

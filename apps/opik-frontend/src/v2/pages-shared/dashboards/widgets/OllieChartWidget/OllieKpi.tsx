@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 type Rows = Record<string, unknown>[];
 
-// How Ollie's KPI value is formatted; the console's chart card uses the same rules, so a KPI reads the same in chat.
+// How 但问智测's KPI value is formatted; the console's chart card uses the same rules, so a KPI reads the same in chat.
 export type MetricFormat =
   | "cost_total"
   | "cost_item"

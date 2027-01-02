@@ -42,7 +42,7 @@ describe("BillingLink", () => {
     givenRole(ORGANIZATION_ROLE_TYPE.admin);
   });
 
-  it("links an organization admin to the Ollie credits page", () => {
+  it("links an organization admin to the 但问智测 credits page", () => {
     render(<BillingLink />);
 
     const link = screen.getByRole("link", { name: "View billing" });
@@ -58,8 +58,8 @@ describe("BillingLink", () => {
     expect(screen.getByRole("link", { name: "Add credits" })).toBeVisible();
   });
 
-  // Ollie credits live in the Admin Dashboard, which non-admins cannot open — offering the link
-  // sends them to a page that bounces them back to Opik with no explanation.
+  // 但问智测 credits live in the Admin Dashboard, which non-admins cannot open — offering the link
+  // sends them to a page that bounces them back to 但问智测 with no explanation.
   it.each([
     ["a member", ORGANIZATION_ROLE_TYPE.member],
     ["a view-only member", ORGANIZATION_ROLE_TYPE.viewOnly],

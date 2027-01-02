@@ -79,7 +79,7 @@ export default function useProjectOnboardingStats(
   // Memoize so consumers (e.g. the bridge context) get a stable reference
   // across refetches when values haven't changed. Without this, every 30s
   // refetch re-renders the hook, returns a new object, and cascades into a
-  // `context:changed` emit to the Ollie iframe — causing a visible blink.
+  // `context:changed` emit to the 但问智测 iframe — causing a visible blink.
   const stats = useMemo<ProjectStats>(
     () => ({
       traceCount: traceTotal ?? 0,
@@ -94,7 +94,7 @@ export default function useProjectOnboardingStats(
   // Wait for every query's first fetch to complete (success OR error).
   // Using `isFetched` instead of `isLoading` avoids a flicker back to
   // `undefined` on each refetch when a query has errored (no cached data),
-  // which would otherwise happen every 30s and cause the Ollie iframe to blink.
+  // which would otherwise happen every 30s and cause the 但问智测 iframe to blink.
   if (!tracesFetched || !experimentsFetched || !optimizationsFetched) {
     return undefined;
   }

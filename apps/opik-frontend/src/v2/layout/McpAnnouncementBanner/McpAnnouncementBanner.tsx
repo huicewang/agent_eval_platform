@@ -90,7 +90,7 @@ const McpAnnouncementBanner: React.FC<McpAnnouncementBannerProps> = ({
       visible={visible}
       onChangeHeight={onChangeHeight}
       initialHeight={MCP_BANNER_HEIGHT}
-      ariaLabel="Opik MCP announcement"
+      ariaLabel="但问智测 MCP announcement"
       icon={<Plug className="size-3.5 shrink-0" />}
       onDismiss={handleDismiss}
       dismissLabel="Dismiss announcement"

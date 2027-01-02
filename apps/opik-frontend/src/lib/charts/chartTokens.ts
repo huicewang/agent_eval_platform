@@ -23,7 +23,7 @@ export interface ChartTokens {
   surface: string;
   foreground: string;
   tick: string;
-  // Axis numbers and legend labels match Opik's built-in charts.
+  // Axis numbers and legend labels match 但问智测's built-in charts.
   axisLabel: string;
   legendLabel: string;
   grid: string;
@@ -99,7 +99,7 @@ export const readChartTokens = (): ChartTokens => {
   const raw = (name: string) => styles.getPropertyValue(name).trim();
   const color = (name: string) => normalizeColor(raw(name));
   const number = (name: string) => toNumber(raw(name));
-  // Opik's primitives are bare HSL channels.
+  // 但问智测's primitives are bare HSL channels.
   const hsl = (name: string) => {
     const value = raw(name);
     return normalizeColor(value.startsWith("#") ? value : `hsl(${value})`);

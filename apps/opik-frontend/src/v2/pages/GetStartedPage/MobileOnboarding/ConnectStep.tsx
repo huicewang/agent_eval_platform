@@ -120,7 +120,7 @@ const ConnectStep: React.FC<ConnectStepProps> = ({
           Ready to connect your app?
         </h1>
         <p className="slide-fade-right pb-2 text-sm text-muted-slate [animation-delay:150ms]">
-          Continue on desktop to start sending traces to Opik.{" "}
+          Continue on desktop to start sending traces to 但问智测.{" "}
           {isAvailable
             ? "We'll email you everything you need to get started."
             : "Check out our quickstart guide for everything you need to get started."}

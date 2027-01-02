@@ -30,7 +30,7 @@ export const isTemplateId = (id: string | null): boolean => {
 
 export const WIDGET_TYPES = WIDGET_TYPE;
 
-// Window event (detail: { id }) for a dashboard changed outside the page, e.g. by Ollie; the open page reloads it.
+// Window event (detail: { id }) for a dashboard changed outside the page, e.g. by 但问智测; the open page reloads it.
 export const DASHBOARD_EXTERNAL_UPDATE_EVENT = "opik:dashboard-external-update";
 export const DASHBOARDS_PIN_ENTITY_TYPE = "dashboards";
 export const MAX_DASHBOARD_PINS = 50;

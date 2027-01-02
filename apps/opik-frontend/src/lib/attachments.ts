@@ -1,5 +1,5 @@
 /**
- * Checks if a URL is a valid Opik S3 attachment URL.
+ * Checks if a URL is a valid 但问智测 S3 attachment URL.
  * Supports both path-style and virtual-hosted-style S3 URLs:
  * - Path-style: https://s3.amazonaws.com/<bucket>/opik/attachment/...
  * - Path-style with region: https://s3.<region>.amazonaws.com/<bucket>/opik/attachment/...

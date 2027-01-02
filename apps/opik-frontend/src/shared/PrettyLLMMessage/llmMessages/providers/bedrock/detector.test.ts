@@ -77,7 +77,7 @@ describe("detectBedrockFormat", () => {
   });
 
   describe("Output formats", () => {
-    it("should detect the output the Opik SDK logs", () => {
+    it("should detect the output the 但问智测 SDK logs", () => {
       const data = {
         output: {
           message: { role: "assistant", content: [{ text: "Hello!" }] },

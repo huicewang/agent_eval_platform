@@ -174,7 +174,7 @@ describe("mapAnthropicMessages", () => {
   });
 
   describe("Output formats", () => {
-    it("should map the content blocks the Opik SDK logs", () => {
+    it("should map the content blocks the 但问智测 SDK logs", () => {
       const result = mapAnthropicMessages(
         { content: [{ type: "text", text: "Hello!" }] },
         { fieldType: "output" },

@@ -110,9 +110,9 @@ const MappingRow: React.FunctionComponent<MappingRowProps> = ({
       <PathSourcePicker
         fieldName={row.name}
         path={isManaged ? undefined : row.path}
-        sourceLabel={managedLabel && `${managedLabel} · filled by Opik`}
+        sourceLabel={managedLabel && `${managedLabel} · filled by 但问智测`}
         headerText={
-          managedLabel && `Pick a field to replace Opik's ${managedLabel}`
+          managedLabel && `Pick a field to replace 但问智测's ${managedLabel}`
         }
         placeholder={onPathClear ? "Not mapped" : undefined}
         badge={renderCoverage()}

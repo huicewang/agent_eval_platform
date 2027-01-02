@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from "react";
-import { RefreshCw } from "lucide-react";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+import { Bot, RefreshCw } from "lucide-react";
+
 import TooltipWrapper from "@/shared/TooltipWrapper/TooltipWrapper";
 import { cn } from "@/lib/utils";
 import { getTimeFromNow } from "@/lib/date";
 
 export const OllieBadge: React.FC = () => (
-  <TooltipWrapper content="Created with Ollie">
+  <TooltipWrapper content="Created with 但问智测">
     <span className="flex size-4 shrink-0 items-center justify-center rounded bg-[color-mix(in_srgb,var(--color-ollie)_12%,transparent)]">
-      <OllieOwl className="size-3 text-[var(--color-ollie)]" />
+      <Bot className="size-3 text-[var(--color-ollie)]" />
     </span>
   </TooltipWrapper>
 );

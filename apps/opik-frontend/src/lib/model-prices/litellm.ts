@@ -31,7 +31,7 @@ export const LITELLM_KEYS: Record<PriceField, string> = {
   cache_write_price: "cache_creation_input_token_cost",
 };
 
-// LiteLLM's own keys for what Opik prices with a built-in field. Their values are per one unit, like its token prices.
+// LiteLLM's own keys for what 但问智测 prices with a built-in field. Their values are per one unit, like its token prices.
 export const LITELLM_RATE_KEYS: Record<string, string> = {
   input_cost_per_character: "input_characters",
   output_cost_per_second: "video_duration_seconds",
@@ -73,10 +73,10 @@ const joinAnd = (words: string[]) =>
     : words.join("");
 
 const describeUnimported = (model: string, key: string) =>
-  `${model}: ${key} isn't imported; Opik can't price it from a LiteLLM file.`;
+  `${model}: ${key} isn't imported; 但问智测 can't price it from a LiteLLM file.`;
 
 const describeOnlyUnimported = (model: string, keys: string[]) =>
-  `${model}: Opik can't price ${joinAnd(keys)} from a LiteLLM file, and the model has no other price.`;
+  `${model}: 但问智测 can't price ${joinAnd(keys)} from a LiteLLM file, and the model has no other price.`;
 
 // Float math turns 3e-6 * 1e6 into 2.9999999999999996, so round to 12 significant digits first.
 export const perTokenToPerMillion = (perToken: number, decimals = 12): string =>
@@ -238,12 +238,12 @@ export interface LiteLlmUpload {
 const describeZeroCachePrices = (count: number) =>
   `Left out ${count} cache ${
     count === 1 ? "price" : "prices"
-  } of 0. Opik reads a cache price of 0 as no cache price, so those cached tokens use the built-in cache price, or the input price when there is none.`;
+  } of 0. 但问智测 reads a cache price of 0 as no cache price, so those cached tokens use the built-in cache price, or the input price when there is none.`;
 
 const describeZeroRates = (count: number, keys: Set<string>) =>
   `Left out ${count} ${count === 1 ? "rate" : "rates"} of 0 (${[...keys].join(
     ", ",
-  )}). Opik saves no rate of 0, so that usage bills as if the file had no rate for it.`;
+  )}). 但问智测 saves no rate of 0, so that usage bills as if the file had no rate for it.`;
 
 // Two keys of one model that set the same rate would leave the backend to pick one, so both are named instead.
 const rateClashesOf = (

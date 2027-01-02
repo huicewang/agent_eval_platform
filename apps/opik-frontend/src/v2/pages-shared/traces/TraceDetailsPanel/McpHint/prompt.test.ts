@@ -99,7 +99,7 @@ describe("the install prompts", () => {
 });
 
 describe("the client keys", () => {
-  it("are the ones the Opik CLI accepts for --ai-client", () => {
+  it("are the ones the 但问智测 CLI accepts for --ai-client", () => {
     expect(Object.values(MCP_CLIENT)).toEqual([
       "claude-code",
       "cursor",
@@ -117,7 +117,7 @@ describe("the local prompt's install step", () => {
   });
 
   it("hands the interactive case back to the human", () => {
-    // `opik mcp configure` raises rather than asking when there is no Opik
+    // `opik mcp configure` raises rather than asking when there is no 但问智测
     // configuration and no terminal, so the agent has to stop rather than wait
     // for a question that never comes.
     const prompt = local();

@@ -114,7 +114,7 @@ const ClassifierModelSelect: React.FunctionComponent<
               >
                 <div className="flex items-center gap-2">
                   <OpikIcon className="size-4 shrink-0" />
-                  <span>Opik&apos;s model</span>
+                  <span>但问智测&apos;s model</span>
                 </div>
               </SelectItem>
               <SelectSeparator />

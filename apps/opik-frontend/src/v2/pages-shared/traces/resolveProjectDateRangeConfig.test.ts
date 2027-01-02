@@ -71,7 +71,7 @@ describe("resolveProjectDateRangeConfig", () => {
     });
 
     it("should not treat a name absent from the list as a demo project", () => {
-      const result = resolveProjectDateRangeConfig("Opik Demo Questions");
+      const result = resolveProjectDateRangeConfig("但问智测 Demo Questions");
 
       expect(result.defaultValue).toBe(DEFAULT_DATE_PRESET);
       expect(result.storageKeySuffix).toBe("");

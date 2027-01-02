@@ -35,14 +35,14 @@ export const noPriceSpansOf = <T extends UnpricedCandidate>({
 }): T[] => (isNil(cost) ? unpricedSpansOf(span ? [span] : traceSpans) : []);
 
 const NO_PROVIDER_REASON =
-  "no provider, so Opik can't look up a built-in price";
+  "no provider, so 但问智测 can't look up a built-in price";
 
 export const unpricedReason = ({
   model,
   provider,
 }: Pick<Span, "model" | "provider">) =>
   provider?.trim()
-    ? `Opik has no price for ${model} on ${provider}, so this span's cost isn't counted.`
+    ? `但问智测 has no price for ${model} on ${provider}, so this span's cost isn't counted.`
     : `This span has ${NO_PROVIDER_REASON} for ${model}.`;
 
 export type UnpricedModel = { model: string; provider: string };

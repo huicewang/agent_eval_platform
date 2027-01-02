@@ -35,7 +35,7 @@ const OpikCostCenterLink: React.FC<OpikCostCenterLinkProps> = ({
     (org) => org.id === workspace?.organizationId,
   );
 
-  // The page is admin-only: EM bounces anyone else back to Opik with no explanation.
+  // The page is admin-only: EM bounces anyone else back to 但问智测 with no explanation.
   if (organization?.role !== ORGANIZATION_ROLE_TYPE.admin) {
     return fallback;
   }

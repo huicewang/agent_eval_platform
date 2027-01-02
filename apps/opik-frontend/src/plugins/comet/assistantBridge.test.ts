@@ -29,7 +29,7 @@ const makeRefs = (listeners: HostListeners): BridgeRefs => ({
 });
 
 describe("assistantBridge — single-subscriber invariant", () => {
-  // Regression: a pod readiness flap remounts the Ollie <iframe> into a fresh
+  // Regression: a pod readiness flap remounts the 但问智测 <iframe> into a fresh
   // JS realm, but the old iframe is destroyed without running its React
   // cleanup, leaving a dead-realm explain:run subscriber parked in the host
   // Set. The host then fanned explain:run out to BOTH runners and the orphan
@@ -95,7 +95,7 @@ describe("assistantBridge — a failing console listener", () => {
     vi.restoreAllMocks();
   });
 
-  // Regression: a closure from a removed Ollie iframe reads its own (now null)
+  // Regression: a closure from a removed 但问智测 iframe reads its own (now null)
   // localStorage and threw "Cannot read properties of null (reading 'setItem')"
   // out of a host effect, taking the whole page down.
   it("does not throw into the host and still reaches the other listeners", () => {
@@ -246,7 +246,7 @@ describe("assistantBridge — chart editing capability", () => {
     expect(bridge.canEditChart!()).toBe(true);
   });
 
-  it("offers Duplicate in Ollie only to a console that handles the duplicate flag", () => {
+  it("offers Duplicate in 但问智测 only to a console that handles the duplicate flag", () => {
     const bridge = createBridge(makeRefs(createHostListeners()));
 
     // A v5 console edits charts but drops `duplicate`: its card would save over the original.
@@ -264,7 +264,7 @@ describe("assistantBridge — chart editing capability", () => {
     expect(bridge.canDuplicateChart!()).toBe(true);
   });
 
-  it("hides Duplicate in Ollie without chart editing or a known console version", () => {
+  it("hides Duplicate in 但问智测 without chart editing or a known console version", () => {
     const bridge = createBridge(makeRefs(createHostListeners()));
 
     useExplainStore

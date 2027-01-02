@@ -90,12 +90,12 @@ describe("AddDatasetItemPanel", () => {
         target: { value: "question" },
       });
       fireEvent.change(screen.getByLabelText("question value"), {
-        target: { value: "What is Opik?" },
+        target: { value: "What is 但问智测?" },
       });
       fireEvent.click(addRecordButton());
 
       expect(addedItems()).toHaveLength(1);
-      expect(addedItems()[0].data).toEqual({ question: "What is Opik?" });
+      expect(addedItems()[0].data).toEqual({ question: "What is 但问智测?" });
       expect(onClose).toHaveBeenCalled();
     });
   });

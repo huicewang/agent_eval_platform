@@ -173,19 +173,19 @@ export const EXPLAINERS_MAP: Record<EXPLAINER_ID, Explainer> = {
   [EXPLAINER_ID.hows_the_cost_estimated]: {
     id: EXPLAINER_ID.hows_the_cost_estimated,
     description:
-      "Opik estimates the cost of each trace by calculating token usage across all LLM calls, using model-specific pricing.",
+      "但问智测 estimates the cost of each trace by calculating token usage across all LLM calls, using model-specific pricing.",
     type: "help",
   },
   [EXPLAINER_ID.hows_the_thread_cost_estimated]: {
     id: EXPLAINER_ID.hows_the_thread_cost_estimated,
     description:
-      "Opik estimates the cost of each thread by calculating token usage across all Traces and associated LLM calls, applying model-specific pricing.",
+      "但问智测 estimates the cost of each thread by calculating token usage across all Traces and associated LLM calls, applying model-specific pricing.",
     type: "help",
   },
   [EXPLAINER_ID.whats_that_prompt_select]: {
     id: EXPLAINER_ID.whats_that_prompt_select,
     description:
-      "Select the LLM-as-a-Judge prompt to use. You can use one of the prompts provided by Opik, or you can [create your own metrics].",
+      "Select the LLM-as-a-Judge prompt to use. You can use one of the prompts provided by 但问智测, or you can [create your own metrics].",
     type: "help",
   },
   [EXPLAINER_ID.i_added_edited_a_new_online_evaluation_rule_now_what]: {
@@ -324,7 +324,7 @@ export const EXPLAINERS_MAP: Record<EXPLAINER_ID, Explainer> = {
   [EXPLAINER_ID.what_is_the_cost_center]: {
     id: EXPLAINER_ID.what_is_the_cost_center,
     description:
-      "The model prices Opik uses to estimate the cost of LLM spans. Set the prices your organization really pays, add models Opik doesn't know, and add rates for usage besides tokens.",
+      "The model prices 但问智测 uses to estimate the cost of LLM spans. Set the prices your organization really pays, add models 但问智测 doesn't know, and add rates for usage besides tokens.",
   },
   [EXPLAINER_ID.what_is_a_model_alias]: {
     id: EXPLAINER_ID.what_is_a_model_alias,
@@ -423,7 +423,7 @@ export const EXPLAINERS_MAP: Record<EXPLAINER_ID, Explainer> = {
   [EXPLAINER_ID.whats_the_optimizer]: {
     id: EXPLAINER_ID.whats_the_optimizer,
     description:
-      "An optimizer is a built-in algorithm from the Opik Agent Optimizer SDK that improves prompt effectiveness. Each one uses its own strategy and configurable settings to target specific optimization goals.",
+      "An optimizer is a built-in algorithm from the 但问智测 Agent Optimizer SDK that improves prompt effectiveness. Each one uses its own strategy and configurable settings to target specific optimization goals.",
     type: "help",
   },
   [EXPLAINER_ID.what_are_trial_items]: {
@@ -539,7 +539,7 @@ export const EXPLAINERS_MAP: Record<EXPLAINER_ID, Explainer> = {
   [EXPLAINER_ID.prompt_improvement_optimizer]: {
     id: EXPLAINER_ID.prompt_improvement_optimizer,
     description:
-      "Looking for advanced optimization algorithms? Check out the Opik optimizer!",
+      "Looking for advanced optimization algorithms? Check out the 但问智测 optimizer!",
   },
   [EXPLAINER_ID.whats_an_alert]: {
     id: EXPLAINER_ID.whats_an_alert,
@@ -554,19 +554,19 @@ export const EXPLAINERS_MAP: Record<EXPLAINER_ID, Explainer> = {
   [EXPLAINER_ID.whats_the_optimization_config]: {
     id: EXPLAINER_ID.whats_the_optimization_config,
     description:
-      "Configure your setup and let Opik automatically find the best prompt.",
+      "Configure your setup and let 但问智测 automatically find the best prompt.",
   },
   [EXPLAINER_ID.whats_the_algorithm_section]: {
     id: EXPLAINER_ID.whats_the_algorithm_section,
-    description: "How Opik explores and improves prompt variations.",
+    description: "How 但问智测 explores and improves prompt variations.",
   },
   [EXPLAINER_ID.whats_the_test_suite_section]: {
     id: EXPLAINER_ID.whats_the_test_suite_section,
-    description: "Data Opik uses to evaluate prompt variations.",
+    description: "Data 但问智测 uses to evaluate prompt variations.",
   },
   [EXPLAINER_ID.whats_the_metric_section]: {
     id: EXPLAINER_ID.whats_the_metric_section,
-    description: "How Opik measures and compares prompt performance.",
+    description: "How 但问智测 measures and compares prompt performance.",
   },
   [EXPLAINER_ID.whats_the_metric_settings]: {
     id: EXPLAINER_ID.whats_the_metric_settings,

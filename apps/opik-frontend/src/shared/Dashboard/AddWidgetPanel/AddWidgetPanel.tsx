@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { ChevronLeft } from "lucide-react";
+import { Bot, ChevronLeft } from "lucide-react";
 import ResizableSidePanel from "@/shared/ResizableSidePanel/ResizableSidePanel";
 import ResizableSidePanelTopBar from "@/shared/ResizableSidePanel/ResizableSidePanelTopBar";
 import { Button } from "@/ui/button";
@@ -10,7 +10,7 @@ import {
   selectRuntimeConfig,
 } from "@/store/DashboardStore";
 import { OpikEvent, trackEvent } from "@/lib/analytics/tracking";
-import OllieIcon from "@/icons/ollie-owl.svg?react";
+
 import useAskOllieForWidget from "@/shared/Dashboard/useAskOllieForWidget";
 import TooltipWrapper from "@/shared/TooltipWrapper/TooltipWrapper";
 import { usePermissions } from "@/contexts/PermissionsContext";
@@ -182,13 +182,14 @@ const AddWidgetPanel: React.FunctionComponent<AddWidgetPanelProps> = ({
                 className="flex w-full flex-col gap-0.5 rounded-sm border border-[var(--color-ollie)] bg-[color-mix(in_srgb,var(--color-ollie)_5%,transparent)] p-2 text-left transition-colors hover:bg-[color-mix(in_srgb,var(--color-ollie)_10%,transparent)]"
               >
                 <span className="flex h-[22px] items-center gap-1 px-0.5">
-                  {renderTag(OllieIcon, "bg-[var(--color-ollie)]")}
+                  {renderTag(Bot, "bg-[var(--color-ollie)]")}
                   <span className="comet-body-xs-accented text-foreground">
-                    Ask Ollie
+                    Ask 但问智测
                   </span>
                 </span>
                 <span className="comet-body-xs px-1 text-muted-slate">
-                  Describe what you want to see and Ollie will build it for you.
+                  Describe what you want to see and 但问智测 will build it for
+                  you.
                 </span>
               </button>
             </div>

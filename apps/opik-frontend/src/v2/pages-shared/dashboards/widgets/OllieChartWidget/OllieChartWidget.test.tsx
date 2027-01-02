@@ -17,7 +17,6 @@ vi.mock("@/lib/analytics/tracking", async (importOriginal) => ({
 vi.mock("@/contexts/feature-toggles-provider", () => ({
   useIsFeatureEnabled: () => false,
 }));
-vi.mock("@/icons/ollie-owl.svg?react", () => ({ default: () => null }));
 type TableState = {
   onSortingChange: (sorting: unknown) => void;
   onColumnsWidthChange: (widths: Record<string, number>) => void;

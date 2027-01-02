@@ -135,17 +135,17 @@ export interface OllieChartWidgetType {
   config: {
     // Vega-Lite spec with no config or size; references its data as {"name": "rows"}.
     spec?: Record<string, unknown>;
-    // The dashboard saved query the widget runs, which only Ollie can create; the widget never holds its SQL.
+    // The dashboard saved query the widget runs, which only 但问智测 can create; the widget never holds its SQL.
     query?: {
       id: string;
     };
     // What the query reads: "workspace" (experiments, datasets) sits on experiments dashboards, "project" (traces,
-    // spans, scores, threads) on multi-project ones. Ollie keeps to that; the backend does not check it yet.
+    // spans, scores, threads) on multi-project ones. 但问智测 keeps to that; the backend does not check it yet.
     scope?: "workspace" | "project";
     // Rows captured in chat, used when there is no query to re-run.
     rows?: Record<string, unknown>[];
     description?: string;
-    // Bumped by Ollie on every "Save changes".
+    // Bumped by 但问智测 on every "Save changes".
     version?: number;
     // A table chart's sort and column widths, set by the user on the dashboard.
     sorting?: Sorting;

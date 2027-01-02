@@ -547,8 +547,8 @@ const SignalsPage: React.FC<{ showClosed?: boolean }> = ({
             {headerControls.run &&
               (isOutOfCredits && !showRunning ? (
                 <OutOfCreditsButton
-                  label="Out of Ollie credits"
-                  description="Diagnostics run on your organization's Ollie credits, and there aren't enough left for another run. Issues already found stay available."
+                  label="Out of 但问智测 credits"
+                  description="Diagnostics run on your organization's 但问智测 credits, and there aren't enough left for another run. Issues already found stay available."
                 />
               ) : (
                 <Button

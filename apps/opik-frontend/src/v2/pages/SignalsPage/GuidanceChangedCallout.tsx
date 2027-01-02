@@ -4,7 +4,7 @@ import usePluginsStore from "@/store/PluginsStore";
 type GuidanceChangedCalloutProps = {
   // Undefined hides the link (no permission to run, or a run can't start now).
   onRun?: () => void;
-  // Says there aren't enough Ollie credits for a new run, with a billing link for org admins.
+  // Says there aren't enough 但问智测 credits for a new run, with a billing link for org admins.
   outOfCredits?: boolean;
 };
 
@@ -25,7 +25,7 @@ const GuidanceChangedCallout: React.FC<GuidanceChangedCalloutProps> = ({
         <>
           <span>
             {" "}
-            There aren&rsquo;t enough Ollie credits for a new diagnostic.
+            There aren&rsquo;t enough 但问智测 credits for a new diagnostic.
           </span>
           {BillingLink && (
             <span>

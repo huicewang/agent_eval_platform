@@ -54,7 +54,7 @@ afterEach(() => {
   hasApiKeys = true;
 });
 
-it("does not mention an API key on an Opik without sign-in", () => {
+it("does not mention an API key on a 但问智测 without sign-in", () => {
   hasApiKeys = false;
   isKeyError = false;
   renderSection();

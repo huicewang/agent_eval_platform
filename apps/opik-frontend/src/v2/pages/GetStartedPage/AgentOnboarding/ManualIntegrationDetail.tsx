@@ -57,7 +57,7 @@ const ManualIntegrationDetail: React.FC<ManualIntegrationDetailProps> = ({
           src={iconSrc}
           className="size-7 shrink-0"
         />
-        Integrate Opik with {integration.title}
+        Integrate 但问智测 with {integration.title}
       </h3>
       <Separator />
 

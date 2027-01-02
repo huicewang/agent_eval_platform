@@ -12,7 +12,7 @@ const OPENAI_USAGE = {
   cached: "Cached tokens are counted inside prompt_tokens.",
 };
 
-// Opik reads these providers' usage in Anthropic's format, where input_tokens leaves the cache out (UsageFormats in
+// 但问智测 reads these providers' usage in Anthropic's format, where input_tokens leaves the cache out (UsageFormats in
 // the backend); every other provider is read as OpenAI's, where prompt_tokens includes it.
 const ANTHROPIC_PROVIDERS = ["anthropic", "vertex_ai-anthropic_models"];
 const ANTHROPIC_USAGE = {
@@ -76,7 +76,7 @@ const UsageHint: React.FC<UsageHintProps> = ({
       contentTestId="usage-hint"
     >
       <p>
-        Opik reads each priced field from the span&apos;s usage, under the
+        但问智测 reads each priced field from the span&apos;s usage, under the
         field&apos;s key.
       </p>
       <div className="overflow-hidden rounded-md border bg-background">

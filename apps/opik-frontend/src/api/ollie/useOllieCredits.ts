@@ -3,7 +3,7 @@ import { OLLIE_CREDITS_KEY } from "@/api/api";
 import { useActiveWorkspaceName } from "@/store/AppStore";
 import usePluginsStore from "@/store/PluginsStore";
 
-// Only the Comet plugin can answer; without it (OSS) nothing bills Ollie runs, so data stays undefined.
+// Only the Comet plugin can answer; without it (OSS) nothing bills 但问智测 runs, so data stays undefined.
 export default function useOllieCredits() {
   const workspaceName = useActiveWorkspaceName();
   const getOllieCredits = usePluginsStore((state) => state.getOllieCredits);

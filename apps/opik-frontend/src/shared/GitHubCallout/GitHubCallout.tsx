@@ -17,12 +17,8 @@ const GitHubCallout: React.FunctionComponent<GitHubCalloutProps> = ({
       <AlertDescription size="sm">
         {description} Open a
         <Button variant="link" size="3xs" asChild>
-          <a
-            href="https://github.com/comet-ml/opik/issues"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ticket
+          <a href="https://huice.chat" target="_blank" rel="noreferrer">
+            support ticket
             <ExternalLink className="ml-0.5 size-3 shrink-0" />
           </a>
         </Button>

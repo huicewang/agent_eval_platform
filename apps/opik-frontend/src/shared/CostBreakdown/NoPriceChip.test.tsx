@@ -69,7 +69,7 @@ describe("NoPriceChip", () => {
     });
   });
 
-  it("points to EM's admin page inside Comet, with no Opik link", async () => {
+  it("points to EM's admin page inside Comet, with no 但问智测 link", async () => {
     plugin.CollaboratorsTab = () => null;
     render(<NoPriceChip spans={[unknownModel]} scope="span" />);
 
@@ -77,7 +77,7 @@ describe("NoPriceChip", () => {
 
     expect(
       screen.getByText(
-        "An organization admin can add a price in Admin → Organization → Opik cost center.",
+        "An organization admin can add a price in Admin → Organization → 但问智测 cost center.",
       ),
     ).toBeTruthy();
     expect(screen.queryByTestId("link")).toBeNull();

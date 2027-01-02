@@ -13,7 +13,7 @@ type CostCenterLinkProps = {
 
 const CostCenterLink: React.FC<CostCenterLinkProps> = ({ action }) => {
   const workspaceName = useActiveWorkspaceName();
-  // Only the Comet plugin installs the Members tab, and inside Comet prices live on EM's admin page, not in Opik.
+  // Only the Comet plugin installs the Members tab, and inside Comet prices live on EM's admin page, not in 但问智测.
   const isInsideComet = usePluginsStore((state) =>
     Boolean(state.CollaboratorsTab),
   );
@@ -30,7 +30,7 @@ const CostCenterLink: React.FC<CostCenterLinkProps> = ({ action }) => {
   if (isInsideComet) {
     const adminText = (
       <p className="comet-body-xs text-muted-slate">
-        {`An organization admin can ${action} in Admin → Organization → Opik cost center.`}
+        {`An organization admin can ${action} in Admin → Organization → 但问智测 cost center.`}
       </p>
     );
     return OpikCostCenterLink ? (

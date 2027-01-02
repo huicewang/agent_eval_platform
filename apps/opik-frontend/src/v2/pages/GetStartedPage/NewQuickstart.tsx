@@ -116,7 +116,7 @@ const NewQuickstart: React.FC = () => {
     isPhone &&
     mobileOnboardingVariant === GUIDED_MOBILE_ONBOARDING_VARIANTS.TEST;
 
-  // Variants: "control" = agent onboarding modal with Opik skills tab; "connect-to-ollie" = agent onboarding modal with Connect to Ollie tab; "manual" = skip the modal and render the full integrations page. Undefined (PostHog unavailable) falls back to "control".
+  // Variants: "control" = agent onboarding modal with 但问智测 skills tab; "connect-to-ollie" = agent onboarding modal with Connect to 但问智测 tab; "manual" = skip the modal and render the full integrations page. Undefined (PostHog unavailable) falls back to "control".
   const variant =
     useFeatureFlagVariantKey(AI_ASSISTED_OPIK_SKILLS_FEATURE_FLAG_KEY) ??
     DEFAULT_ONBOARDING_FLOW;

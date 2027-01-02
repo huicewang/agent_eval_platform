@@ -57,7 +57,7 @@ const GuardrailPolicyCodeSection: React.FC<GuardrailPolicyCodeSectionProps> = ({
           </div>
           <Description className="block px-3 pb-2">
             An application references a policy by name. Requires an upcoming
-            release of the Opik Python SDK.
+            release of the 但问智测 Python SDK.
           </Description>
         </>
       )}

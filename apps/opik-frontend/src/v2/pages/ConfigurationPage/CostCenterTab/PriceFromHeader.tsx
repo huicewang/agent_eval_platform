@@ -12,7 +12,7 @@ import {
 } from "@/lib/model-prices";
 
 const LEGEND: { type: CatalogType; meaning: string }[] = [
-  { type: "default", meaning: "Opik's public price for the model" },
+  { type: "default", meaning: "但问智测's public price for the model" },
   { type: "override", meaning: "A price your organization set" },
 ];
 

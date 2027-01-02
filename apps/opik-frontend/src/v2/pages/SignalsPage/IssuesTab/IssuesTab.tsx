@@ -68,7 +68,7 @@ const RUNNING_DESC =
   "We're analyzing your traces to detect issues. Results will update automatically — you can leave this page.";
 
 const DETAIL_SUBTITLE =
-  "You'll see a summary, affected traces, and Ollie's suggested fix.";
+  "You'll see a summary, affected traces, and 但问智测's suggested fix.";
 
 const ListColumn: React.FC<{
   title?: React.ReactNode;

@@ -920,7 +920,7 @@ describe("Gemini thinking level", () => {
   const OFF_MINIMAL_TO_HIGH = ["off", ...MINIMAL_TO_HIGH];
 
   // Row for row from Google's tables: https://ai.google.dev/gemini-api/docs/thinking and
-  // https://cloud.google.com/vertex-ai/generative-ai/docs/thinking. On 2.5, "auto" is Opik's name
+  // https://cloud.google.com/vertex-ai/generative-ai/docs/thinking. On 2.5, "auto" is 但问智测's name
   // for the dynamic budget Google defaults to, and "off" for a zero budget. The two pages disagree on
   // 2.5 Flash Lite (AI Studio: Off, Vertex: Auto); both rows follow AI Studio. The 3.x Flash Lite rows
   // add Off ahead of Google's levels and preselect it: Google lists minimal, which they spend no

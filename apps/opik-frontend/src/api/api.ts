@@ -25,7 +25,7 @@ const getBrowserId = () => {
   }
 };
 const browserId = getBrowserId();
-// Opik backend only: other services reached through this instance (BASE_OPIK_AI_URL)
+// 但问智测 backend only: other services reached through this instance (BASE_OPIK_AI_URL)
 // may be cross-origin, and an unknown header would fail their CORS preflight.
 axiosInstance.interceptors.request.use((config) => {
   const isOpikBackend =

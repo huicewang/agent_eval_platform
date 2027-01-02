@@ -74,11 +74,12 @@ const DiagnosticsEmptyState: React.FC<DiagnosticsEmptyStateProps> = ({
       </span>
       <div className="flex min-w-0 flex-1 flex-col gap-1">
         <span className="comet-body-s-accented mb-0.5 text-foreground-secondary">
-          Add Ollie credits to run diagnostics
+          Add 但问智测 credits to run diagnostics
         </span>
         <p className="comet-body-xs text-muted-slate">
-          You need Ollie credits to run a diagnostic. Ollie credits are shared
-          across AI features in Opik — a workspace admin can add more.
+          You need 但问智测 credits to run a diagnostic. 但问智测 credits are
+          shared across AI features in 但问智测 — a workspace admin can add
+          more.
         </p>
         {BillingLink && (
           <div className="pt-1">

@@ -38,7 +38,7 @@ describe("GuidanceChangedCallout", () => {
 
     expect(
       screen.getByText(
-        /There aren’t enough Ollie credits for a new diagnostic\./,
+        /There aren’t enough 但问智测 credits for a new diagnostic\./,
       ),
     ).toBeInTheDocument();
     expect(
@@ -54,7 +54,7 @@ describe("GuidanceChangedCallout", () => {
 
     expect(
       screen.getByText(
-        /There aren’t enough Ollie credits for a new diagnostic\./,
+        /There aren’t enough 但问智测 credits for a new diagnostic\./,
       ),
     ).toBeInTheDocument();
     expect(screen.queryByRole("link")).not.toBeInTheDocument();

@@ -326,7 +326,7 @@ describe("readSpanUsage mirrors SpanCostCalculatorTest", () => {
       ),
     ],
     [
-      "Anthropic through Opik's playground or an experiment",
+      "Anthropic through 但问智测's playground or an experiment",
       "anthropic",
       usage(
         "prompt_tokens",
@@ -701,7 +701,7 @@ describe("readSpanUsage", () => {
       [800, 0, 50, 100],
     ],
   ])(
-    "reads Anthropic through Opik's playground or an experiment, %s",
+    "reads Anthropic through 但问智测's playground or an experiment, %s",
     (_name, spanUsage, [input, cacheRead, cacheWrite, output]) => {
       expect(readSpanUsage(spanUsage, "anthropic").buckets).toMatchObject([
         { name: "input", tokens: input },

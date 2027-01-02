@@ -10,7 +10,7 @@ type PathSourcePickerProps = {
   fieldName?: string;
   path?: string;
   placeholder?: string;
-  // Shown instead of a path when the value is filled by Opik rather than mapped.
+  // Shown instead of a path when the value is filled by 但问智测 rather than mapped.
   sourceLabel?: string;
   headerText?: string;
   badge?: React.ReactNode;

@@ -138,7 +138,7 @@ describe("detectOpenAIFormat", () => {
     });
 
     it("should detect a conversation logged as output", () => {
-      // Shape the Open WebUI Opik filter logs as the span output
+      // Shape the Open WebUI 但问智测 filter logs as the span output
       const data = {
         model: "llama3.1:8b",
         chat_id: "c-1",

@@ -54,7 +54,7 @@ const cleanMessage = (message: string | undefined) => {
   return cleaned || undefined;
 };
 
-// Opik also answers 503 when it couldn't ask Comet about the caller's
+// 但问智测 also answers 503 when it couldn't ask Comet about the caller's
 // organization, so only this message means prices are turned off.
 const PRICES_DISABLED_MESSAGE = "Custom model prices are disabled";
 

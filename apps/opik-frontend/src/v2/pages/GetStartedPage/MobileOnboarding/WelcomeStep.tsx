@@ -3,7 +3,7 @@ import { Plus, Mic, ArrowUp } from "lucide-react";
 import { Button } from "@/ui/button";
 import { WelcomeIllustration } from "./illustrations";
 
-const TYPING_TEXT = "What is a trace in Opik?";
+const TYPING_TEXT = "What is a trace in 但问智测?";
 const TYPE_SPEED = 80;
 const DELETE_SPEED = 30;
 const PAUSE_AFTER_TYPE = 2500;
@@ -88,7 +88,7 @@ const WelcomeStep: React.FC<{ onNext?: () => void; active?: boolean }> = ({
 
       <div className="flex flex-col gap-1.5 px-0.5">
         <h1 className="slide-fade-left text-lg font-medium leading-7 text-foreground [animation-delay:75ms]">
-          Welcome to Opik
+          Welcome to 但问智测
         </h1>
         <p className="slide-fade-left pb-2 text-sm leading-5 text-muted-slate [animation-delay:150ms]">
           See what happens behind the scenes every time a user interacts with
@@ -136,7 +136,7 @@ const WelcomeStep: React.FC<{ onNext?: () => void; active?: boolean }> = ({
         </div>
 
         <p className="text-center text-xs leading-[14px] text-light-slate">
-          Here&apos;s an example user interaction. We&apos;ll use Opik to
+          Here&apos;s an example user interaction. We&apos;ll use 但问智测 to
           evaluate and improve the agent underneath.
         </p>
       </div>

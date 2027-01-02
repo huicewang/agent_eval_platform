@@ -19,26 +19,26 @@ const AnnotatorViewBanner: React.FC<AnnotatorViewBannerProps> = ({
         return null;
       case "credits":
         return [
-          "You need more Ollie credits to edit the Annotator view. A workspace admin can add more.",
+          "You need more 但问智测 credits to edit the Annotator view. A workspace admin can add more.",
           BillingLink && <BillingLink key="billing" variant="button" />,
         ];
       case "no-data":
         return [
-          "Log traces to this project to customize this view with Ollie.",
+          "Log traces to this project to customize this view with 但问智测.",
           <LogTracesButton key="log-traces" />,
         ];
       case "drafting":
-        return ["Ollie is drafting a view…"];
+        return ["但问智测 is drafting a view…"];
       default:
         return editor.isOllieOpen
           ? [
-              "Changes from Ollie show up here. Describe what to change in the chat.",
+              "Changes from 但问智测 show up here. Describe what to change in the chat.",
             ]
           : [
-              "You can customize this view with Ollie.",
+              "You can customize this view with 但问智测.",
               <OllieStartButton
                 key="edit"
-                label="Edit with Ollie"
+                label="Edit with 但问智测"
                 onClick={() => editor.startOllie()}
               />,
             ];

@@ -101,13 +101,13 @@ describe("noPriceSpansOf", () => {
 describe("unpricedReason", () => {
   it("names the model and the provider", () => {
     expect(unpricedReason(llmSpan)).toBe(
-      "Opik has no price for stg-test-unknown-xyz on acme, so this span's cost isn't counted.",
+      "但问智测 has no price for stg-test-unknown-xyz on acme, so this span's cost isn't counted.",
     );
   });
 
   it("says a span without a provider can't get a built-in price", () => {
     expect(unpricedReason({ model: "gpt-4o-mini", provider: undefined })).toBe(
-      "This span has no provider, so Opik can't look up a built-in price for gpt-4o-mini.",
+      "This span has no provider, so 但问智测 can't look up a built-in price for gpt-4o-mini.",
     );
   });
 });
@@ -127,7 +127,7 @@ describe("unpricedModelsOf, unpricedModelLabel and unpricedSpansLabel", () => {
       "acme-llm (acme)",
     );
     expect(unpricedModelLabel({ model: "gpt-4o-mini", provider: "" })).toBe(
-      "gpt-4o-mini (no provider, so Opik can't look up a built-in price)",
+      "gpt-4o-mini (no provider, so 但问智测 can't look up a built-in price)",
     );
   });
 

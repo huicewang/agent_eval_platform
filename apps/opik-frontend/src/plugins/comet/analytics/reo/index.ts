@@ -39,7 +39,7 @@ export const initReo = (clientId?: string) => {
         if (latestIdentity) window.Reo?.identify(latestIdentity);
       },
       () => {
-        // Blocked by the browser or offline: Opik works without it
+        // Blocked by the browser or offline: 但问智测 works without it
       },
     );
   }

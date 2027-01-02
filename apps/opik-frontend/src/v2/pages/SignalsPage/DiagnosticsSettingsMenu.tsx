@@ -79,7 +79,7 @@ const DiagnosticsSettingsMenu: React.FC<DiagnosticsSettingsMenuProps> = ({
                 Automatic daily diagnostics
               </span>
               <span className="text-[10px] leading-3 text-muted-slate">
-                Runs on Ollie credits
+                Runs on 但问智测 credits
               </span>
             </div>
             <Switch

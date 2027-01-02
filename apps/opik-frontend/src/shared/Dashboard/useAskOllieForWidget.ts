@@ -6,7 +6,7 @@ import usePluginsStore from "@/store/PluginsStore";
 import { FeatureToggleKeys } from "@/types/feature-toggles";
 import { OpikEvent, trackEvent } from "@/lib/analytics/tracking";
 
-// Where the user asked Ollie for a widget, reported to BI to compare the entry points.
+// Where the user asked 但问智测 for a widget, reported to BI to compare the entry points.
 type AskOllieForWidgetSource = "add_widget_panel";
 
 const DESCRIBE_WIDGET_MESSAGE =
@@ -19,7 +19,7 @@ const useAskOllieForWidget = () => {
   const assistantAvailable = usePluginsStore((state) =>
     Boolean(state.AssistantSidebar),
   );
-  // Ollie can only build a widget when Custom Charts is enabled.
+  // 但问智测 can only build a widget when Custom Charts is enabled.
   const customChartsEnabledForWorkspace = useIsFeatureEnabled(
     FeatureToggleKeys.CUSTOM_CHARTS_ENABLED_FOR_WORKSPACE,
   );
@@ -28,7 +28,7 @@ const useAskOllieForWidget = () => {
     customChartsEnabledForWorkspace &&
     assistantAvailable;
 
-  // Hands the request to Ollie, which draws it and offers "Add to <this dashboard>" on the chart. The section the
+  // Hands the request to 但问智测, which draws it and offers "Add to <this dashboard>" on the chart. The section the
   // user asked from goes with it, by id as well as title, so the widget lands there.
   const askOllie = useCallback(
     (source: AskOllieForWidgetSource, sectionId?: string) => {

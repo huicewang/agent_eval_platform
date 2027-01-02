@@ -438,7 +438,7 @@ const AssistantSidebar: React.FC<AssistantSidebarProps> = ({
   );
 
   // On the page surface, the iframe fills the whole main area, so clicks
-  // inside Ollie never bubble to the parent document. Detect the resulting
+  // inside 但问智测 never bubble to the parent document. Detect the resulting
   // window blur and synthesize the events Radix's DismissableLayer is
   // waiting for, so any open popover/select/dropdown closes. Different
   // Radix versions listen on `pointerdown` and/or `mousedown`; dispatch both.

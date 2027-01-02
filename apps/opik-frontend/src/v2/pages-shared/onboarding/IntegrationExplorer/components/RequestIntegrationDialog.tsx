@@ -81,7 +81,7 @@ const RequestIntegrationDialog: React.FunctionComponent<
           <DialogTitle>Request an integration</DialogTitle>
           <DialogDescription>
             Please let our team know which additional integration you would like
-            to see supported in Opik.
+            to see supported in 但问智测.
           </DialogDescription>
         </DialogHeader>
 

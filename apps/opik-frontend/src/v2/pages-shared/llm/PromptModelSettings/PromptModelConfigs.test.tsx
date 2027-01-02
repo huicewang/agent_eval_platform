@@ -62,7 +62,7 @@ const openPanel = () => {
 };
 
 describe("PromptModelConfigs trigger", () => {
-  it("is hidden for the Opik free model, which has no parameters to set", () => {
+  it("is hidden for the 但问智测 free model, which has no parameters to set", () => {
     renderTrigger(PROVIDER_TYPE.OPIK_FREE);
 
     expect(screen.queryByRole("button")).not.toBeInTheDocument();

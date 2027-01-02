@@ -864,7 +864,7 @@ describe("AddToDatasetDialog", () => {
     });
   });
 
-  it("should re-point an Opik-managed row to another field", async () => {
+  it("should re-point a 但问智测-managed row to another field", async () => {
     render(<AddToDatasetDialog {...baseProps} />, { wrapper });
 
     openDropdownAndSelect("Test Dataset 1");

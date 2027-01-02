@@ -8,7 +8,7 @@ type BaseCell<TData> = (context: CellContext<TData, never>) => ReactNode;
 type BuildTarget<TData> = (row: TData) => ExplainTarget | null;
 
 /**
- * Wrap a data-table cell so the Ollie Explain button appears (on cell-content
+ * Wrap a data-table cell so the 但问智测 Explain button appears (on cell-content
  * hover) on the side of the cell opposite its value (resolved from column
  * alignment, so it never covers the value). `buildTarget` derives the explain
  * payload

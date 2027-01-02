@@ -132,7 +132,7 @@ describe("GuardrailPolicyPanel", () => {
     expect(setOpen).toHaveBeenCalledWith(false);
   });
 
-  it("with fine-tuning, shows Opik's model and its prompt for a prompt rule", () => {
+  it("with fine-tuning, shows 但问智测's model and its prompt for a prompt rule", () => {
     mocks.fineTuningEnabled = true;
     renderEditPanel({
       ...POLICY,
@@ -142,7 +142,7 @@ describe("GuardrailPolicyPanel", () => {
     });
 
     expect(screen.getByRole("combobox", { name: "Model" })).toHaveTextContent(
-      "Opik's model",
+      "但问智测's model",
     );
     expect(screen.getByLabelText("What to flag")).toHaveValue("Spam?");
   });

@@ -1199,7 +1199,7 @@ export const TracesSpansTab: React.FC<TracesSpansTabProps> = ({
     [setThreadId, setTraceId],
   );
 
-  // Error/Duration/Cost cells get the Ollie Explain button (OPIK-6425). Wrapped
+  // Error/Duration/Cost cells get the 但问智测 Explain button (OPIK-6425). Wrapped
   // here (not at module scope) so the builder set follows the active view: the
   // Spans view emits span.* targets, the Traces view emits trace.*. entityId is
   // the row id in both cases — the backend resolves a span's parent trace. The

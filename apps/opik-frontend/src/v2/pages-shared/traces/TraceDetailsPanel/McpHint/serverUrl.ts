@@ -1,6 +1,6 @@
 import { BASE_API_URL } from "@/api/api";
 
-/** The server name every client registers the Opik MCP server under. */
+/** The server name every client registers the 但问智测 MCP server under. */
 export const MCP_SERVER_NAME = "opik-mcp";
 
 /**

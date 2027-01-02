@@ -50,7 +50,7 @@ describe("ConfigurationPage", () => {
     state.setTab.mockReset();
   });
 
-  it("opens the Cost center tab from the link in self-hosted Opik", () => {
+  it("opens the Cost center tab from the link in self-hosted 但问智测", () => {
     render(<ConfigurationPage />);
 
     expect(screen.getByText("cost center content")).toBeTruthy();

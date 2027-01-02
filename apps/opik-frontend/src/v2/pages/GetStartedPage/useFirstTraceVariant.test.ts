@@ -115,7 +115,7 @@ it("stops waiting when the config arrives without a PostHog key", () => {
   expectNotCounted();
 });
 
-it("does not wait on an Opik without sign-in", () => {
+it("does not wait on a 但问智测 without sign-in", () => {
   posthog.__loaded = false;
   hasApiKeys = false;
 

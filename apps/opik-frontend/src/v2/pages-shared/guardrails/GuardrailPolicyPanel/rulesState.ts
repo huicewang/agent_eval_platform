@@ -27,7 +27,7 @@ type PromptInjectionRuleState = {
   enabled: boolean;
 };
 
-// A model id picks a fine-tuned model; without one, Opik's model asks the prompt.
+// A model id picks a fine-tuned model; without one, 但问智测's model asks the prompt.
 type CustomClassifierRuleState = {
   enabled: boolean;
   prompt: string;

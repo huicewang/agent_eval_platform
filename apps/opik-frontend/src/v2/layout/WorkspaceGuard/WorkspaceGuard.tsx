@@ -19,7 +19,7 @@ const WorkspaceGuard = ({
   const PermissionsProviderPlugin = usePluginStore(
     (state) => state.PermissionsProvider,
   );
-  // Kick off Ollie pod provisioning as soon as the workspace resolves, so
+  // Kick off 但问智测 pod provisioning as soon as the workspace resolves, so
   // cold-start overlaps with onboarding instead of blocking sidebar mount.
   // Rendered via plugin store so OSS builds don't import plugin internals.
   const AssistantPrewarmer = usePluginStore(

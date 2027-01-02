@@ -4,8 +4,7 @@ import isArray from "lodash/isArray";
 import isObject from "lodash/isObject";
 import isString from "lodash/isString";
 import { useShallow } from "zustand/react/shallow";
-import { RefreshCw } from "lucide-react";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+import { Bot, RefreshCw } from "lucide-react";
 
 import DashboardWidget from "@/shared/Dashboard/DashboardWidget/DashboardWidget";
 import VegaChart from "@/shared/VegaChart/VegaChart";
@@ -49,11 +48,11 @@ const QUERY_ERRORS: Record<number, { title: string; message: string }> = {
   404: {
     title: "Query not found",
     message:
-      "The saved query for this chart no longer exists. Ask Ollie to create it again",
+      "The saved query for this chart no longer exists. Ask 但问智测 to create it again",
   },
   501: {
     title: "Charts unavailable",
-    message: "Ollie charts are turned off for this workspace",
+    message: "但问智测 charts are turned off for this workspace",
   },
 };
 
@@ -84,9 +83,9 @@ const ComputedAgo: React.FC<{ timestamp: number }> = ({ timestamp }) => {
 };
 
 const OllieBadge = () => (
-  <TooltipWrapper content="Created with Ollie">
+  <TooltipWrapper content="Created with 但问智测">
     <span className="flex size-4 shrink-0 items-center justify-center rounded bg-[color-mix(in_srgb,var(--color-ollie)_12%,transparent)]">
-      <OllieOwl className="size-3 text-[var(--color-ollie)]" />
+      <Bot className="size-3 text-[var(--color-ollie)]" />
     </span>
   </TooltipWrapper>
 );
@@ -229,9 +228,9 @@ const OllieChartWidget: React.FunctionComponent<
     return null;
   }
 
-  const title = widget.title || widget.generatedTitle || "Ollie chart";
+  const title = widget.title || widget.generatedTitle || "但问智测 chart";
 
-  // Editing goes through Ollie when it is on; without it the JSON editor stays as the fallback. The bridge is read
+  // Editing goes through 但问智测 when it is on; without it the JSON editor stays as the fallback. The bridge is read
   // at click time: the sidebar attaches it after this widget first renders.
   const editInOllie =
     ollieEnabled && spec && query?.id
@@ -256,7 +255,7 @@ const OllieChartWidget: React.FunctionComponent<
         }
       : undefined;
 
-  // A copy refined with Ollie and added as a new widget; this one stays as it is.
+  // A copy refined with 但问智测 and added as a new widget; this one stays as it is.
   const duplicateInOllie =
     ollieEnabled && spec && query?.id
       ? () => {
@@ -278,7 +277,7 @@ const OllieChartWidget: React.FunctionComponent<
       return (
         <DashboardWidget.EmptyState
           title="No chart"
-          message="Ask Ollie to create a chart and add it to this dashboard"
+          message="Ask 但问智测 to create a chart and add it to this dashboard"
         />
       );
     }
@@ -326,7 +325,7 @@ const OllieChartWidget: React.FunctionComponent<
       ) : (
         <DashboardWidget.Header
           title={widget.title || widget.generatedTitle || ""}
-          // Ollie writes the chart's scope as its description; an editor's own subtitle wins, an empty one included.
+          // 但问智测 writes the chart's scope as its description; an editor's own subtitle wins, an empty one included.
           subtitle={(widget.subtitle ?? config.description) || undefined}
           readOnly={readOnly}
           titleAdornment={<OllieBadge />}

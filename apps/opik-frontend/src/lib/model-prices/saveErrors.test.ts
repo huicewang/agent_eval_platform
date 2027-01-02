@@ -50,7 +50,7 @@ describe("classifySaveError", () => {
     });
   });
 
-  it("reads the message from Opik and Comet error bodies", () => {
+  it("reads the message from 但问智测 and Comet error bodies", () => {
     expect(classifySaveError(500, { code: 500, message: "boom" })).toEqual({
       kind: "unknown",
       message: "boom",

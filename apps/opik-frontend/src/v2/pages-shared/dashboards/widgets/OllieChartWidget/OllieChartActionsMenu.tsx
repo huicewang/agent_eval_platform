@@ -24,9 +24,9 @@ type OllieChartActionsMenuProps = {
   sectionId: string;
   widgetId: string;
   widgetTitle: string;
-  // Edit in Ollie; without it (Ollie off, or a console without chart editing) the item opens the widget editor.
+  // Edit in 但问智测; without it (但问智测 off, or a console without chart editing) the item opens the widget editor.
   onEditInOllie?: () => void;
-  // "Duplicate in Ollie": a copy refined in chat, added as a new widget. Offered beside the plain duplicate.
+  // "Duplicate in 但问智测": a copy refined in chat, added as a new widget. Offered beside the plain duplicate.
   onDuplicateInOllie?: () => void;
   // Absent until the widget's query can run.
   onRefresh?: () => void;
@@ -109,7 +109,7 @@ const OllieChartActionsMenu: React.FunctionComponent<
             )}
           >
             <Pencil className="mr-2 size-4" />
-            {editInOllie ? "Edit in Ollie" : "Edit"}
+            {editInOllie ? "Edit in 但问智测" : "Edit"}
           </DropdownMenuItem>
           {onRefresh && (
             <DropdownMenuItem onClick={run(onRefresh)}>
@@ -126,7 +126,7 @@ const OllieChartActionsMenu: React.FunctionComponent<
           {duplicateInOllie && (
             <DropdownMenuItem onClick={run(duplicateInOllie)}>
               <Copy className="mr-2 size-4" />
-              Duplicate in Ollie
+              Duplicate in 但问智测
             </DropdownMenuItem>
           )}
           <DashboardWidgetMoveMenuItem

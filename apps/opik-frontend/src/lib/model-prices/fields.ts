@@ -30,7 +30,7 @@ export const ORIGINAL_USAGE_PREFIX = "original_usage.";
 const FIELD_KEY_PATTERN = /^[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)*$/;
 const NAMESPACES = ["gen_ai.usage.", "llm.token_count."];
 
-// Common usage keys Opik already bills as tokens, in the backend's normalized form. A field on one would bill those
+// Common usage keys 但问智测 already bills as tokens, in the backend's normalized form. A field on one would bill those
 // tokens twice, so the backend refuses it. Not the full list: the backend's BilledKeys is, and its dry run refuses
 // the rest (prompt, the 5m/1h cache writes, iterations.*).
 const RESERVED_USAGE_KEYS = new Set([
@@ -168,7 +168,7 @@ export const validateFieldKey = (
     return problem(
       "field_key",
       "reserved_key",
-      "Opik already bills this key as tokens, so a field on it would bill them twice",
+      "但问智测 already bills this key as tokens, so a field on it would bill them twice",
     );
   }
   return undefined;
@@ -289,7 +289,7 @@ export type KnownUsageKey = {
   per: number;
 };
 
-// Usage keys a provider's spans are confirmed to send, checked against its SDK and Opik's integration. EM keeps the
+// Usage keys a provider's spans are confirmed to send, checked against its SDK and 但问智测's integration. EM keeps the
 // same list.
 export const KNOWN_USAGE_KEYS: KnownUsageKey[] = [
   {
@@ -298,7 +298,7 @@ export const KNOWN_USAGE_KEYS: KnownUsageKey[] = [
     unit: "request",
     per: 1000,
   },
-  // Opik's OpenAI integrations log OpenAI's billable searches under this key, and apps that count their own searches
+  // 但问智测's OpenAI integrations log OpenAI's billable searches under this key, and apps that count their own searches
   // are told to use it too, so its label names no provider.
   {
     label: "Web searches",

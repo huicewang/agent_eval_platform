@@ -1,5 +1,5 @@
 /**
- * The clients the card offers a tile for. Values are the keys the Opik CLI
+ * The clients the card offers a tile for. Values are the keys the 但问智测 CLI
  * accepts for `--ai-client`, so analytics join against SDK-side events without
  * a lookup table — but this is a subset of them: the CLI also takes `opencode`,
  * which has no logo in the repo to put on a tile. The prompt route covers it,

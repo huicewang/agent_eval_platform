@@ -33,8 +33,8 @@ const buildRows = (progress: SetupProgress): Row[] => {
   const rows: Row[] = [
     {
       key: "connected",
-      title: "Agent connected to Opik",
-      activeTitle: "Waiting for your agent to connect to Opik…",
+      title: "Agent connected to 但问智测",
+      activeTitle: "Waiting for your agent to connect to 但问智测…",
       resolved: progress.connected || progress.traceReceived,
     },
     {

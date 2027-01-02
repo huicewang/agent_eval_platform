@@ -166,7 +166,7 @@ export const INTEGRATIONS: Integration[] = [
     installCommand: "openclaw plugins install clawhub:@opik/opik-openclaw",
     installTitle: "1. Install the OpenClaw plugin",
     installDescription:
-      "Run this in your OpenClaw Gateway environment to install the Opik plugin.",
+      "Run this in your OpenClaw Gateway environment to install the 但问智测 plugin.",
     additionalSteps: [
       {
         title: "2. Configure the plugin",
@@ -177,14 +177,15 @@ export const INTEGRATIONS: Integration[] = [
       },
       {
         title: "3. Check effective settings",
-        description: "Print the active Opik configuration to verify the setup.",
+        description:
+          "Print the active 但问智测 configuration to verify the setup.",
         code: "openclaw opik status",
         language: SUPPORTED_LANGUAGE.bash,
       },
       {
         title: "4. Start the gateway and send a test message",
         description:
-          'Traces will stream into your "PROJECT_NAME_PLACEHOLDER" Opik project.',
+          'Traces will stream into your "PROJECT_NAME_PLACEHOLDER" 但问智测 project.',
         code: 'openclaw gateway run\nopenclaw message send "hello from openclaw"',
         language: SUPPORTED_LANGUAGE.bash,
       },
@@ -486,7 +487,7 @@ export const INTEGRATIONS: Integration[] = [
 ];
 
 const TYPESCRIPT_INSTALL_COPY = {
-  installTitle: "1. Install and configure Opik",
+  installTitle: "1. Install and configure 但问智测",
   installDescription: "Run this in the folder of your app.",
 };
 

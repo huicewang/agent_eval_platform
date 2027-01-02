@@ -33,11 +33,11 @@ export default function TurnOnDialog({
           <DialogDescription asChild className="pt-6">
             <div className="flex flex-col gap-6">
               <p>
-                Ollie will run every day at {scheduleTimeLocal}, reviewing your
-                traces and telling you exactly what to improve.
+                但问智测 will run every day at {scheduleTimeLocal}, reviewing
+                your traces and telling you exactly what to improve.
               </p>
               <p>
-                Runs on your Ollie tokens. You can turn it off at any time.{" "}
+                Runs on your 但问智测 tokens. You can turn it off at any time.{" "}
                 <button className="underline underline-offset-4 hover:text-primary">
                   Learn more
                 </button>

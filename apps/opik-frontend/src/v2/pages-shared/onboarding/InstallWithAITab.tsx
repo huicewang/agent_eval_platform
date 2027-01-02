@@ -104,8 +104,8 @@ const InstallWithAITab: React.FC<InstallWithAITabProps> = ({
                   "Traces are flowing. You can now debug, evaluate, and optimize."
                 ) : (
                   <>
-                    Connect your agent to Opik for observability, evaluation and
-                    optimization.{" "}
+                    Connect your agent to 但问智测 for observability, evaluation
+                    and optimization.{" "}
                     <a
                       href={buildDocsUrl("/faq", "#troubleshooting")}
                       target="_blank"

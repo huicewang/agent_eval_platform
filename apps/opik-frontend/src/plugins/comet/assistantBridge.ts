@@ -21,7 +21,7 @@ import useExplainStore, {
 const DUPLICATE_BRIDGE_VERSION = 6;
 
 /**
- * Host side of the assistant bridge: the in-page channel the Ollie console
+ * Host side of the assistant bridge: the in-page channel the 但问智测 console
  * (iframe) talks to via `window.opikBridge`. `createBridge` builds the bridge
  * object the console consumes — host→shell events fan out to subscribers, and
  * shell→host events are dispatched to host handlers (the explain relay is owned
@@ -206,7 +206,7 @@ export const createBridge = (refs: BridgeRefs): AssistantSidebarBridge => ({
 
     set.add(callback);
 
-    // Replay latest runner state to late subscribers (e.g. Ollie iframe loaded after FE)
+    // Replay latest runner state to late subscribers (e.g. 但问智测 iframe loaded after FE)
     if (event === "runner:state-changed" && refs.lastRunnerState.current) {
       (callback as (data: RunnerBridgeState) => void)(
         refs.lastRunnerState.current,

@@ -33,12 +33,12 @@ type PROVIDERS_TYPE = {
 
 export const PROVIDERS: PROVIDERS_TYPE = {
   [PROVIDER_TYPE.OPIK_FREE]: {
-    label: "Opik",
+    label: "但问智测",
     value: PROVIDER_TYPE.OPIK_FREE,
     icon: OpikIcon,
     apiKeyName: "OPIK_FREE_MODEL_API_KEY",
     defaultModel: PROVIDER_MODEL_TYPE.OPIK_FREE_MODEL,
-    description: "Free model provided by Opik - no API key required",
+    description: "Free model provided by 但问智测 - no API key required",
     readOnly: true,
   },
   [PROVIDER_TYPE.OPEN_AI]: {

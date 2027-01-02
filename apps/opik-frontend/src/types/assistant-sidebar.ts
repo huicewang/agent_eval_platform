@@ -24,14 +24,14 @@ export interface BridgeContext {
   theme: BridgeTheme;
   surface: BridgeSurface;
   projectStats?: ProjectStats;
-  // Host chart renderer, so Ollie's chat charts share the dashboard widget's theme and palette. Optional and
+  // Host chart renderer, so 但问智测's chat charts share the dashboard widget's theme and palette. Optional and
   // additive: a console that does not know it keeps its own renderer. Mirror in `ollie-console/src/bridge.ts`.
   charts?: BridgeCharts;
-  // The dashboard the user has open, so Ollie's chart card can offer "Add to <it>". Mirror in the console bridge.
+  // The dashboard the user has open, so 但问智测's chart card can offer "Add to <it>". Mirror in the console bridge.
   dashboard?: BridgeDashboard | null;
 }
 
-// An Ollie chart widget opened for editing ("Edit in Ollie"). The dashboard is the bridge context's `dashboard`.
+// An 但问智测 chart widget opened for editing ("Edit in 但问智测"). The dashboard is the bridge context's `dashboard`.
 // The host button that started a chat, reported to BI with the new session.
 export type ConversationOrigin = "describe_widget" | "annotator_view";
 
@@ -39,11 +39,11 @@ export interface ConversationStartOptions {
   origin?: ConversationOrigin;
   // Id of the click, so BI matches it to the session it opens.
   entryId?: string;
-  // The section the Add widget dialog was opened from, so Ollie adds the widget there.
+  // The section the Add widget dialog was opened from, so 但问智测 adds the widget there.
   section?: string;
-  // Its id, which Ollie prefers to the title: titles can repeat or be renamed.
+  // Its id, which 但问智测 prefers to the title: titles can repeat or be renamed.
   sectionId?: string;
-  // What the chat should produce for the host; Ollie reads `context` into hidden context and answers with `artifact:proposed`.
+  // What the chat should produce for the host; 但问智测 reads `context` into hidden context and answers with `artifact:proposed`.
   artifact?: ArtifactRequest;
   sessionId?: string;
 }
@@ -54,7 +54,7 @@ export interface ArtifactRequest {
   preview?: unknown;
 }
 
-// Something Ollie made for the host. `target` names what it is for; the handler registered for `kind` validates both.
+// Something 但问智测 made for the host. `target` names what it is for; the handler registered for `kind` validates both.
 export interface ArtifactProposal {
   proposalId: string;
   kind: string;
@@ -76,7 +76,7 @@ export interface ChartEditRequest {
   title: string;
   description?: string | null;
   spec: Record<string, unknown>;
-  // The dashboard saved query the widget runs; Ollie's backend reads its SQL by id.
+  // The dashboard saved query the widget runs; 但问智测's backend reads its SQL by id.
   query: { id: string };
   // The rows the widget shows now, so the chat can show the chart being edited without re-running it.
   rows?: Record<string, unknown>[] | null;
@@ -151,13 +151,13 @@ export interface ExplainButtonProps {
  *
  * 2 = explain/chat events added (`explain:run`/`explain:cancel`/`chat:continue`
  * + `console:ready`/`explain:chunk`/`explain:done`/`explain:error`).
- * 3 = Ollie charts: `charts` and `dashboard` in the context, `chart:edit`
+ * 3 = 但问智测 charts: `charts` and `dashboard` in the context, `chart:edit`
  * (host → shell), `dashboard:updated` (shell → host), and the `charts`
  * capability in `console:ready`.
  * 4 = `origin` and `entryId` on `conversation:start`, and `entryId` on
  * `chart:edit`, so BI can match a host click to the session it opens.
  * 5 = `artifact` on `conversation:start`, `artifact:proposed` (shell → host)
- * carrying something Ollie made for the host, `artifact:result` (host → shell)
+ * carrying something 但问智测 made for the host, `artifact:result` (host → shell)
  * saying whether it was applied, and the `artifacts` capability.
  * 6 = widget mode: `section` and `sectionId` on `conversation:start` and
  * `duplicate` on `chart:edit`.
@@ -177,7 +177,7 @@ export interface HostEventMap {
   "visibility:changed": { isOpen: boolean };
   "runner:state-changed": RunnerBridgeState;
   "conversation:start": { message: string } & ConversationStartOptions;
-  // Open Ollie on an existing chart widget so the user can change it, then save or duplicate it.
+  // Open 但问智测 on an existing chart widget so the user can change it, then save or duplicate it.
   "chart:edit": ChartEditRequest;
   // Explain (host → shell). `explainId` correlates concurrent explains over
   // the single bridge. `chat:continue` carries the verbatim Q&A already shown

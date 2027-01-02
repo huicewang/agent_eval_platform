@@ -140,7 +140,7 @@ const IntegrationDetailsDialog: React.FunctionComponent<
         <DialogAutoScrollBody className="border-0">
           <div className="comet-body-s mb-6 text-muted-slate">
             It all starts with a trace. Follow these quick steps to log your
-            first set of LLM calls so you can use Opik to analyze them and
+            first set of LLM calls so you can use 但问智测 to analyze them and
             improve performance.{" "}
             <a
               href={selectedIntegration.docsLink}

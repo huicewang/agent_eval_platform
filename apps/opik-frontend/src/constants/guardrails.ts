@@ -119,7 +119,7 @@ export const GuardrailRuleTypeDescriptionMap: Record<
   [GuardrailTypes.PROMPT_INJECTION]:
     "Detects attempts to manipulate the assistant, such as prompt injection and jailbreaks.",
   [GuardrailTypes.CUSTOM_CLASSIFIER]:
-    "A yes/no check you define: a prompt judged by Opik's model, or a model fine-tuned on your own labelled examples.",
+    "A yes/no check you define: a prompt judged by 但问智测's model, or a model fine-tuned on your own labelled examples.",
 };
 
 export const GuardrailExecutionScopeLabelMap: Record<

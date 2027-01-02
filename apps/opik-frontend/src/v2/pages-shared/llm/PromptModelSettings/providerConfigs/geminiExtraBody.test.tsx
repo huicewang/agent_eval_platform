@@ -61,7 +61,7 @@ const type = (editor: HTMLElement, value: string) => {
 };
 
 describe("the Gemini extra body box", () => {
-  it("shows the custom keys but not the thinking level Opik keeps there", () => {
+  it("shows the custom keys but not the thinking level 但问智测 keeps there", () => {
     const { editor } = renderBox({ topK: 40, thinking: { level: "low" } });
 
     expect(JSON.parse((editor as HTMLTextAreaElement).value)).toEqual({
@@ -99,7 +99,7 @@ describe("the Gemini extra body box", () => {
 
     expect(onChange).not.toHaveBeenCalled();
     expect(
-      screen.getByText(/"thinking" is Opik's thinking level/),
+      screen.getByText(/"thinking" is 但问智测's thinking level/),
     ).toBeInTheDocument();
   });
 

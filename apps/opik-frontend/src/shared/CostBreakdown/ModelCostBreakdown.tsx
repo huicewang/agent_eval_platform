@@ -302,8 +302,8 @@ const ModelCostBreakdown: React.FC<ModelCostBreakdownProps> = ({
           <span className="comet-body-xs text-muted-slate">{summary}</span>
           <CostNote>
             {sentByApp.spans === 1
-              ? "Cost sent by your app; Opik didn't estimate it."
-              : "Costs sent by your app; Opik didn't estimate them."}
+              ? "Cost sent by your app; 但问智测 didn't estimate it."
+              : "Costs sent by your app; 但问智测 didn't estimate them."}
           </CostNote>
           {renderTotalNote()}
         </CostSection>
@@ -343,7 +343,7 @@ const ModelCostBreakdown: React.FC<ModelCostBreakdownProps> = ({
           )}
           {sentByApp.spans > 0 && (
             <span className="comet-body-xs text-muted-slate">
-              Your app sent these costs; Opik didn&apos;t estimate them.
+              Your app sent these costs; 但问智测 didn&apos;t estimate them.
             </span>
           )}
         </CostSection>

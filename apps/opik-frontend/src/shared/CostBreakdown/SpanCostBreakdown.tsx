@@ -59,7 +59,7 @@ const SpanPrices: React.FC<SpanPricesProps> = ({
         origin.kind === "load_failed" && (
           <CostNote>
             Your organization&apos;s prices couldn&apos;t be loaded when this
-            span ran, so Opik used the built-in prices.
+            span ran, so 但问智测 used the built-in prices.
           </CostNote>
         )
       }
@@ -112,7 +112,7 @@ const SpanCostBreakdown: React.FC<SpanCostBreakdownProps> = ({ span }) => {
     if (origin.kind === "client") {
       return renderNote(
         <CostNote>
-          Cost sent by your app; Opik didn&apos;t estimate it.
+          Cost sent by your app; 但问智测 didn&apos;t estimate it.
         </CostNote>,
       );
     }

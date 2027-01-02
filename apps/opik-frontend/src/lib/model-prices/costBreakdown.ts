@@ -151,7 +151,7 @@ export const billedCostOf = (span: CostedSpan) =>
     ? span.total_estimated_cost
     : 0;
 
-// A plain version is also what every span estimated before Opik recorded its prices carries, so only a cost that
+// A plain version is also what every span estimated before 但问智测 recorded its prices carries, so only a cost that
 // matches metadata.cost counts as sent by the app.
 export const spanCostOrigin = (span: CostedSpan): CostOrigin => {
   const origin = parseCostVersion(span.total_estimated_cost_version);

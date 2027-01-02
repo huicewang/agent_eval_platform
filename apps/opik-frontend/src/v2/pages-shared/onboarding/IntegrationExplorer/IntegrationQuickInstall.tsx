@@ -38,7 +38,7 @@ const IntegrationQuickInstall: React.FC = () => {
     <>
       <IntegrationCard
         title="Quick install with AI assistants"
-        description="Set up Opik fast with Cursor, Copilot, Windsurf, or your favorite AI assistant."
+        description="Set up 但问智测 fast with Cursor, Copilot, Windsurf, or your favorite AI assistant."
         size="lg"
         icon={
           <div className="flex items-center gap-1 pr-2">

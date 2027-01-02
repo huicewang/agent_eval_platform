@@ -36,7 +36,7 @@ describe("the route confirmation", () => {
       kind: "opened",
       confirmation: "Opening VS Code…",
       note: MCP_DEEPLINK_FALLBACK_NOTE,
-      snippet: "Connect me to Opik MCP, then debug a failing trace.",
+      snippet: "Connect me to 但问智测 MCP, then debug a failing trace.",
     });
 
     expect(tick(container)).toBeNull();
@@ -48,7 +48,7 @@ describe("the route confirmation", () => {
       kind: "opened",
       confirmation: "Opening VS Code…",
       note: MCP_DEEPLINK_FALLBACK_NOTE,
-      snippet: "Connect me to Opik MCP",
+      snippet: "Connect me to 但问智测 MCP",
     });
 
     const note = screen.getByText(MCP_DEEPLINK_FALLBACK_NOTE);
@@ -64,7 +64,7 @@ describe("the route confirmation", () => {
     const { onRecopy } = renderConfirmation({
       kind: "opened",
       confirmation: "Opening VS Code…",
-      snippet: "Connect me to Opik MCP",
+      snippet: "Connect me to 但问智测 MCP",
     });
 
     fireEvent.click(screen.getByLabelText("Copy it"));

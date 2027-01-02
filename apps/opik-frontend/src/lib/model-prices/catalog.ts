@@ -44,7 +44,7 @@ export const isCatalogType = (type: string): type is CatalogType =>
 export const CUSTOM_LABEL = "Custom";
 
 export const PRICE_FROM_LABELS: Record<CatalogType, string> = {
-  default: "Opik",
+  default: "但问智测",
   override: CUSTOM_LABEL,
   custom: CUSTOM_LABEL,
   alias: CUSTOM_LABEL,
@@ -73,7 +73,7 @@ export interface CatalogEntry {
   pricedBy?: ModelPriceRowRef;
   // The type of the row that prices this default, which the page shows it as.
   pricedByType?: CatalogType;
-  // Set for a model Opik bills per second of video or per character, never by its tokens.
+  // Set for a model 但问智测 bills per second of video or per character, never by its tokens.
   billedPer?: PricedFieldUnit;
   shadowsBuiltIn?: boolean;
   lastUpdatedAt?: string;
@@ -402,6 +402,7 @@ export interface CatalogFilter {
 const TYPE_BY_LABEL: Record<string, string> = {
   default: "default",
   opik: "default",
+  但问智测: "default",
   override: "override",
   "your price": "override",
   custom: "custom",

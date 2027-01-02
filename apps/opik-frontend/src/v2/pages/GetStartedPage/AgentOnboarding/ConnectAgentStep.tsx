@@ -1,11 +1,10 @@
 import React, { useEffect, useMemo, useState } from "react";
 import useLocalStorageState from "use-local-storage-state";
-import { ArrowLeft, ArrowRight, BookOpen, Undo2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, LifeBuoy, Undo2 } from "lucide-react";
 import { Button } from "@/ui/button";
 import { useIsFeatureEnabled } from "@/contexts/feature-toggles-provider";
 import { FeatureToggleKeys } from "@/types/feature-toggles";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/ui/tabs";
-import Slack from "@/icons/slack.svg?react";
 import usePluginsStore from "@/store/PluginsStore";
 import { useUserApiKeyState } from "@/api/auth/useUserApiKey";
 import { Skeleton } from "@/ui/skeleton";
@@ -48,12 +47,12 @@ const ConnectAgentStep: React.FC = () => {
     FeatureToggleKeys.DEMO_DATA_ENABLED,
   );
 
-  // Variants: "control" = AI-assisted tab shows "Install with AI" (Opik skills prompt); "connect-to-ollie" = AI-assisted tab shows "Connect to Ollie"; "manual" = bypasses this modal entirely and renders the full integrations page (handled in NewQuickstart). Undefined falls back to "connect-to-ollie".
+  // Variants: "control" = AI-assisted tab shows "Install with AI" (但问智测 skills prompt); "connect-to-ollie" = AI-assisted tab shows "Connect to 但问智测"; "manual" = bypasses this modal entirely and renders the full integrations page (handled in NewQuickstart). Undefined falls back to "connect-to-ollie".
   const aiAssistedUsesOpikSkills =
     useOnboardingFlow() === OPIK_SKILLS_ONBOARDING_FLOW;
   const trackOnboardingEvent = useTrackOnboardingEvent();
   const showOllieTab = !!apiKey && !aiAssistedUsesOpikSkills;
-  // The Ollie variant keeps its tab while the key loads or fails to load, so
+  // The 但问智测 variant keeps its tab while the key loads or fails to load, so
   // these users never see the other variant; only a missing key switches it.
   const isOllieKeyPending =
     !aiAssistedUsesOpikSkills && (isApiKeyLoading || isApiKeyError);
@@ -239,8 +238,8 @@ const ConnectAgentStep: React.FC = () => {
                 data-fs-element="OnboardingSlack"
               >
                 <a href={SLACK_LINK} target="_blank" rel="noopener noreferrer">
-                  <Slack className="mr-1.5 size-3" />
-                  Get help in Slack
+                  <LifeBuoy className="mr-1.5 size-3" />
+                  Get help
                 </a>
               </Button>
               <Button
@@ -271,7 +270,7 @@ const ConnectAgentStep: React.FC = () => {
 
   return (
     <AgentOnboardingCard
-      title={`Set up Opik for ${agentName}`}
+      title={`Set up 但问智测 for ${agentName}`}
       description="Let your coding agent add tracing, or set it up yourself."
       headerAction={<CopyApiKeyButton location="header" />}
       showFooterSeparator
@@ -293,7 +292,7 @@ const ConnectAgentStep: React.FC = () => {
               id="onboarding-step2-view-traces"
               data-fs-element="onboarding-step2-view-traces"
             >
-              Explore Opik
+              Explore 但问智测
               <ArrowRight className="size-3.5" />
             </Button>
           ) : (

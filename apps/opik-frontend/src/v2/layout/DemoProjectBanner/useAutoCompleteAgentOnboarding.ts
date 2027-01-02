@@ -17,7 +17,7 @@ interface UseAutoCompleteAgentOnboardingParams {
 
 // Auto-complete onboarding when the user's agent project already has traces.
 // Covers the case where a user connected their agent and logged traces in a
-// previous session but never clicked "Explore Opik" to finalize the flow —
+// previous session but never clicked "Explore 但问智测" to finalize the flow —
 // without this, they'd keep seeing the demo-project banner forever.
 // The `enabled` flag stops the effect from re-firing after DONE is written —
 // the localStorage hook returns a new object reference on every render, so

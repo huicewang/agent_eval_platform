@@ -116,7 +116,7 @@ const SandboxedViewPreview: React.FC<SandboxedViewPreviewProps> = ({
                 onClick={() => onFixError(error)}
               >
                 <Sparkles className="mr-1 size-3" />
-                Fix with Ollie
+                Fix with 但问智测
               </Button>
             )}
           </AlertDescription>

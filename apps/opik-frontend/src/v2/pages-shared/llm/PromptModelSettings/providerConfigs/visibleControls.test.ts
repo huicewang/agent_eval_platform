@@ -207,7 +207,7 @@ describe("hasVisibleControls", () => {
     },
   );
 
-  it("is false for the Opik free model, which has no panel", () => {
+  it("is false for the 但问智测 free model, which has no panel", () => {
     expect(hasVisibleControls(PROVIDER_TYPE.OPIK_FREE, "", {})).toBe(false);
   });
 });

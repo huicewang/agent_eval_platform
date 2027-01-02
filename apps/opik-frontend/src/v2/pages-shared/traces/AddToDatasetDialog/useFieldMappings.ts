@@ -228,8 +228,8 @@ const useFieldMappings = ({
     );
   }, []);
 
-  // Re-pointing an Opik-managed row keeps its column and position but fills it
-  // from the chosen path, so Opik's own enrichment for it is switched off.
+  // Re-pointing a 但问智测-managed row keeps its column and position but fills it
+  // from the chosen path, so 但问智测's own enrichment for it is switched off.
   const remapManagedRow = useCallback(
     (option: keyof EnrichmentOptions, path: string) => {
       nextIdRef.current += 1;

@@ -411,8 +411,8 @@ const formatTooltipValue = (value: unknown) =>
 
 /**
  * A tooltip built from the tooltip tokens. vega-tooltip is not used because it appends to the global `document`,
- * which is the wrong document when the host renders into the Ollie console iframe; this one lives in the chart
- * element's own document, with inline styles because that document has none of Opik's CSS.
+ * which is the wrong document when the host renders into the 但问智测 console iframe; this one lives in the chart
+ * element's own document, with inline styles because that document has none of 但问智测's CSS.
  */
 const createTooltipHandler = (el: HTMLElement, tokens: ChartTokens) => {
   const doc = el.ownerDocument;

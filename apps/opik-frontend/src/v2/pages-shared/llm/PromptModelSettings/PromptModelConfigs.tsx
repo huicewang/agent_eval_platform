@@ -67,7 +67,7 @@ interface PromptModelConfigsProps {
   /** Defaults to every parameter supported, which is the playground. */
   unsupportedParams?: ReadonlySet<ModelConfigParam>;
   /**
-   * Pass only where the request goes through Opik's OpenAI pipeline, which honours the key's mode.
+   * Pass only where the request goes through 但问智测's OpenAI pipeline, which honours the key's mode.
    * The optimizer calls OpenAI through LiteLLM on Chat Completions whatever the key says, so it must
    * leave this out and keep the Chat Completions effort values.
    */

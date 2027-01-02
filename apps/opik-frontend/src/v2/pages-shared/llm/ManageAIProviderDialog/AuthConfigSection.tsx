@@ -495,7 +495,7 @@ const AuthConfigSection: React.FC<AuthConfigSectionProps> = ({
           <Label htmlFor="authModeToken" className="cursor-pointer">
             Fetched token
           </Label>
-          <ExplainerIcon description="Opik requests a short-lived token from your auth service and attaches it to every model call, refreshing it automatically before expiry." />
+          <ExplainerIcon description="但问智测 requests a short-lived token from your auth service and attaches it to every model call, refreshing it automatically before expiry." />
         </div>
       </RadioGroup>
 
@@ -573,7 +573,7 @@ const AuthConfigSection: React.FC<AuthConfigSectionProps> = ({
                   "authFallbackTtl",
                   "Fallback lifetime (seconds)",
                   "e.g. 3600",
-                  "Used when the reply doesn't state a lifetime, including bare-token replies. Opik refreshes the token when 25% of its lifetime remains.",
+                  "Used when the reply doesn't state a lifetime, including bare-token replies. 但问智测 refreshes the token when 25% of its lifetime remains.",
                 )}
               </AccordionContent>
             </AccordionItem>

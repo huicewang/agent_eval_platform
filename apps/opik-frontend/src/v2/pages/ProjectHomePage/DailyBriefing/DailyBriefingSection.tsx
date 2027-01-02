@@ -378,7 +378,7 @@ export default function DailyBriefingSection() {
         <EmptyState
           icon={briefingBulbIcon}
           title="Daily recommendations to improve your agent"
-          description="Every day Ollie reviews the last 24 hours of your project — summarizing what changed, flagging anomalies, and suggesting what to do next."
+          description="Every day 但问智测 reviews the last 24 hours of your project — summarizing what changed, flagging anomalies, and suggesting what to do next."
           actionLabel="Turn on daily briefing"
           onAction={
             canConfigureDailyBriefing

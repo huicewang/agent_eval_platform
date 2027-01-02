@@ -75,7 +75,7 @@ describe("PlaygroundErrorBoundary", () => {
     expect(screen.getByText(/reading 'model'/)).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: /Report on GitHub/ }),
-    ).toHaveAttribute("href", "https://github.com/comet-ml/opik/issues/new");
+    ).toHaveAttribute("href", "https://huice.chat");
   });
 
   it("clears the saved playground state on Reset and renders the playground again", () => {

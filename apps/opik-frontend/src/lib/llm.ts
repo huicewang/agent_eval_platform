@@ -281,7 +281,7 @@ export const parseMessagesJsonToContent = (
 
 /**
  * Type guard to check if metadata indicates a messages_json format prompt
- * Messages_json format is used for prompts created/saved from the Opik UI playground
+ * Messages_json format is used for prompts created/saved from the 但问智测 UI playground
  */
 export const isMessagesJsonFormat = (
   metadata?: object,

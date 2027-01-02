@@ -154,10 +154,10 @@ const API_ENTRIES = [
 ];
 
 describe("catalogTypeLabel", () => {
-  it("names a built-in price Opik and anything the organization saved Custom, and a type a newer backend adds by its own name", () => {
+  it("names a built-in price 但问智测 and anything the organization saved Custom, and a type a newer backend adds by its own name", () => {
     expect(
       ["default", "override", "custom", "alias"].map(catalogTypeLabel),
-    ).toEqual(["Opik", "Custom", "Custom", "Custom"]);
+    ).toEqual(["但问智测", "Custom", "Custom", "Custom"]);
     expect(catalogTypeLabel("shared")).toBe("Shared");
   });
 });
@@ -312,7 +312,7 @@ describe("catalogEntriesOf", () => {
     ).not.toHaveProperty("pricedBy");
   });
 
-  it("marks a model Opik bills per second or per character, not one with token prices", () => {
+  it("marks a model 但问智测 bills per second or per character, not one with token prices", () => {
     const entryOf = (model: string, mode: string, input: string) =>
       apiEntry({
         model,
@@ -570,7 +570,7 @@ describe("filtering and sorting the catalog", () => {
       models(filterCatalog(priced, { filters: [is("type", "Your price")] })),
     ).toEqual(["gpt-4o-mini", "gpt-4o-mini-2024-07-18"]);
     expect(
-      models(filterCatalog(priced, { filters: [is("type", "Opik")] })),
+      models(filterCatalog(priced, { filters: [is("type", "但问智测")] })),
     ).toEqual(["gpt-4o"]);
   });
 

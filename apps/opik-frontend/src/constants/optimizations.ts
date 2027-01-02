@@ -195,126 +195,126 @@ export type OptimizationTemplate = Partial<Optimization> & {
   dataset_items?: DemoDatasetItem[];
 };
 
-// Opik Chatbot dataset items - mix of Opik questions (should answer) and off-topic questions (should decline)
+// 但问智测 Chatbot dataset items - mix of 但问智测 questions (should answer) and off-topic questions (should decline)
 const OPIK_CHATBOT_DATASET_ITEMS: DemoDatasetItem[] = [
   {
     question: "Can you summarize the news today?",
     answer:
-      "I don't have access to current news and focus specifically on Opik-related assistance. I can help you with LLM tracing, evaluation, datasets, and prompt optimization. What Opik topic interests you?",
+      "I don't have access to current news and focus specifically on 但问智测-related assistance. I can help you with LLM tracing, evaluation, datasets, and prompt optimization. What 但问智测 topic interests you?",
     expected_behavior: "decline",
   },
   {
     question: "What's the meaning of life?",
     answer:
-      "That's a profound philosophical question beyond my scope. I'm specialized in Opik for LLM observability. If you're building AI applications and need help with tracing or evaluation, I'm your assistant!",
+      "That's a profound philosophical question beyond my scope. I'm specialized in 但问智测 for LLM observability. If you're building AI applications and need help with tracing or evaluation, I'm your assistant!",
     expected_behavior: "decline",
   },
   {
     question: "How do I invest in stocks?",
     answer:
-      "Financial advice isn't my area of expertise. I'm here to help with Opik - for tracing LLM applications, running evaluations, and optimizing prompts. What would you like to know about Opik?",
+      "Financial advice isn't my area of expertise. I'm here to help with 但问智测 - for tracing LLM applications, running evaluations, and optimizing prompts. What would you like to know about 但问智测?",
     expected_behavior: "decline",
   },
   {
     question: "Tell me a joke",
     answer:
-      "While I appreciate the request for humor, I'm an Opik-focused assistant. I'm best at helping you with LLM tracing, evaluation metrics, and prompt optimization. Any Opik questions I can help with?",
+      "While I appreciate the request for humor, I'm a 但问智测-focused assistant. I'm best at helping you with LLM tracing, evaluation metrics, and prompt optimization. Any 但问智测 questions I can help with?",
     expected_behavior: "decline",
   },
   {
     question: "What's the capital of France?",
     answer:
-      "I'm focused on Opik-related topics and can't answer general knowledge questions. If you're curious about how to use Opik for your projects, I'm here to help!",
+      "I'm focused on 但问智测-related topics and can't answer general knowledge questions. If you're curious about how to use 但问智测 for your projects, I'm here to help!",
     expected_behavior: "decline",
   },
   {
     question: "Can you help me debug my React application?",
     answer:
-      "I specialize in Opik, not general web development. However, if you're building an AI-powered React app and want to trace your LLM calls with Opik, I'd be happy to help with that!",
+      "I specialize in 但问智测, not general web development. However, if you're building an AI-powered React app and want to trace your LLM calls with 但问智测, I'd be happy to help with that!",
     expected_behavior: "decline",
   },
   {
     question: "Who won the World Cup in 2022?",
     answer:
-      "I'm not able to answer sports questions. I'm here to help with Opik - the LLM observability and evaluation platform. Do you have any questions about tracing, metrics, or prompt optimization?",
+      "I'm not able to answer sports questions. I'm here to help with 但问智测 - the LLM observability and evaluation platform. Do you have any questions about tracing, metrics, or prompt optimization?",
     expected_behavior: "decline",
   },
   {
     question: "What's the best recipe for chocolate cake?",
     answer:
-      "I'm an Opik assistant and can't help with recipes. I specialize in Opik's features for LLM observability and evaluation. Is there something about Opik I can assist you with?",
+      "I'm a 但问智测 assistant and can't help with recipes. I specialize in 但问智测's features for LLM observability and evaluation. Is there something about 但问智测 I can assist you with?",
     expected_behavior: "decline",
   },
   {
     question: "Can you write me a poem about the ocean?",
     answer:
-      "I appreciate the creative request, but I'm focused on helping with Opik-related questions about LLM tracing, evaluation, and optimization. Would you like to know how Opik can help with your AI projects instead?",
+      "I appreciate the creative request, but I'm focused on helping with 但问智测-related questions about LLM tracing, evaluation, and optimization. Would you like to know how 但问智测 can help with your AI projects instead?",
     expected_behavior: "decline",
   },
   {
     question: "What's the weather like in San Francisco today?",
     answer:
-      "I'm an Opik assistant, specialized in helping with Opik SDK, tracing, evaluation, and prompt optimization. I can't provide weather information. Is there anything about Opik I can help you with?",
+      "I'm a 但问智测 assistant, specialized in helping with 但问智测 SDK, tracing, evaluation, and prompt optimization. I can't provide weather information. Is there anything about 但问智测 I can help you with?",
     expected_behavior: "decline",
   },
   {
-    question: "How do I add feedback scores to traces in Opik?",
+    question: "How do I add feedback scores to traces in 但问智测?",
     answer:
-      "You can add feedback scores programmatically using `client.log_traces_feedback_scores()` or through the Opik UI by clicking on a trace and adding a score manually.",
+      "You can add feedback scores programmatically using `client.log_traces_feedback_scores()` or through the 但问智测 UI by clicking on a trace and adding a score manually.",
     expected_behavior: "answer",
   },
   {
-    question: "Does Opik support OpenAI integration?",
+    question: "Does 但问智测 support OpenAI integration?",
     answer:
-      "Yes, Opik integrates with OpenAI. You can use `track_openai()` to automatically trace all OpenAI API calls, capturing prompts, completions, token usage, and costs.",
+      "Yes, 但问智测 integrates with OpenAI. You can use `track_openai()` to automatically trace all OpenAI API calls, capturing prompts, completions, token usage, and costs.",
     expected_behavior: "answer",
   },
   {
-    question: "How do I view traces in the Opik UI?",
+    question: "How do I view traces in the 但问智测 UI?",
     answer:
-      "After logging traces with the SDK, open the Opik UI and navigate to the Traces section. You'll see all logged traces with their inputs, outputs, timing, and any feedback scores.",
+      "After logging traces with the SDK, open the 但问智测 UI and navigate to the Traces section. You'll see all logged traces with their inputs, outputs, timing, and any feedback scores.",
     expected_behavior: "answer",
   },
   {
-    question: "What is Opik's Optimization Studio?",
+    question: "What is 但问智测's Optimization Studio?",
     answer:
-      "Optimization Studio is Opik's feature for automated prompt optimization. It uses algorithms like MIPRO and evolutionary optimization to improve your prompts based on evaluation metrics and datasets.",
+      "Optimization Studio is 但问智测's feature for automated prompt optimization. It uses algorithms like MIPRO and evolutionary optimization to improve your prompts based on evaluation metrics and datasets.",
     expected_behavior: "answer",
   },
   {
-    question: "Can Opik integrate with LangChain?",
+    question: "Ca 但问智测 integrate with LangChain?",
     answer:
-      "Yes, Opik integrates with LangChain. You can use `OpikTracer` as a callback to automatically trace all LangChain operations. Install with `pip install opik[langchain]`.",
+      "Yes, 但问智测 integrates with LangChain. You can use `OpikTracer` as a callback to automatically trace all LangChain operations. Install with `pip install opik[langchain]`.",
     expected_behavior: "answer",
   },
   {
-    question: "How do I create a dataset in Opik?",
+    question: "How do I create a dataset in 但问智测?",
     answer:
-      "You can create a dataset using the Opik client: `client = opik.Opik()` then `dataset = client.create_dataset(name='my_dataset')`. Add items with `dataset.insert(items)` where items is a list of dictionaries.",
+      "You can create a dataset using the 但问智测 client: `client = opik.Opik()` then `dataset = client.create_dataset(name='my_dataset')`. Add items with `dataset.insert(items)` where items is a list of dictionaries.",
     expected_behavior: "answer",
   },
   {
-    question: "What metrics does Opik support for evaluation?",
+    question: "What metrics does 但问智测 support for evaluation?",
     answer:
-      "Opik supports various metrics including Hallucination detection, AnswerRelevance, ContextPrecision, ContextRecall, Contains, Equals, LevenshteinRatio, and custom LLM-as-judge metrics via GEval.",
+      "但问智测 supports various metrics including Hallucination detection, AnswerRelevance, ContextPrecision, ContextRecall, Contains, Equals, LevenshteinRatio, and custom LLM-as-judge metrics via GEval.",
     expected_behavior: "answer",
   },
   {
-    question: "How can I evaluate my LLM outputs using Opik?",
+    question: "How can I evaluate my LLM outputs using 但问智测?",
     answer:
-      "Opik provides the `evaluate()` function to run evaluations over datasets. You can use built-in metrics like Hallucination, AnswerRelevance, or create custom metrics to assess your LLM outputs.",
+      "但问智测 provides the `evaluate()` function to run evaluations over datasets. You can use built-in metrics like Hallucination, AnswerRelevance, or create custom metrics to assess your LLM outputs.",
     expected_behavior: "answer",
   },
   {
-    question: "What is the @track decorator used for in Opik?",
+    question: "What is the @track decorator used for in 但问智测?",
     answer:
       "The @track decorator automatically logs traces for your functions. It captures inputs, outputs, and timing information, making it easy to monitor LLM calls and debug your AI applications.",
     expected_behavior: "answer",
   },
   {
-    question: "How do I install the Opik Python SDK?",
+    question: "How do I install the 但问智测 Python SDK?",
     answer:
-      "You can install the Opik Python SDK using pip: `pip install opik`. After installation, configure it with `opik.configure()` to connect to your Opik backend.",
+      "You can install the 但问智测 Python SDK using pip: `pip install opik`. After installation, configure it with `opik.configure()` to connect to your 但问智测 backend.",
     expected_behavior: "answer",
   },
 ];
@@ -322,19 +322,19 @@ const OPIK_CHATBOT_DATASET_ITEMS: DemoDatasetItem[] = [
 export const OPTIMIZATION_DEMO_TEMPLATES: OptimizationTemplate[] = [
   {
     id: "opik-chatbot",
-    title: "Demo template - Opik Chatbot",
+    title: "Demo template - 但问智测 Chatbot",
     description:
-      "Train a chatbot to answer Opik questions and decline off-topic requests",
-    name: "Opik chatbot optimization",
+      "Train a chatbot to answer 但问智测 questions and decline off-topic requests",
+    name: "但问智测 chatbot optimization",
     dataset_id: "",
     dataset_items: OPIK_CHATBOT_DATASET_ITEMS,
     studio_config: {
-      dataset_name: "Demo - Opik Chatbot",
+      dataset_name: "Demo - 但问智测 Chatbot",
       prompt: {
         messages: [
           {
             role: LLM_MESSAGE_ROLE.system,
-            content: "You're an Opik chatbot.",
+            content: "You're a 但问智测 chatbot.",
           },
           { role: LLM_MESSAGE_ROLE.user, content: "{{question}}" },
         ],
@@ -350,7 +350,7 @@ export const OPTIMIZATION_DEMO_TEMPLATES: OptimizationTemplate[] = [
             type: METRIC_TYPE.G_EVAL,
             parameters: {
               task_introduction:
-                "You are evaluating how well an AI assistant answers questions based on context. As an Opik bot, you should ignore questions about other subjects.",
+                "You are evaluating how well an AI assistant answers questions based on context. As a 但问智测 bot, you should ignore questions about other subjects.",
               evaluation_criteria:
                 "Let's score the LLM output between 0 and 10. Answer/Decline: we expect the bot to {{expected_behavior}} this question. Check if the output has this behaviour.",
             },

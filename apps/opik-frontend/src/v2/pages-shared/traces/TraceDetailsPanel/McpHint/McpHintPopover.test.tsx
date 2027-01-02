@@ -194,7 +194,7 @@ describe("the hint card with a hosted server", () => {
           onRouteUsed({
             kind: "opened",
             confirmation: "Opening VS Code…",
-            snippet: "Connect me to Opik MCP",
+            snippet: "Connect me to 但问智测 MCP",
           })
         }
       >
