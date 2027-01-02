@@ -460,7 +460,7 @@ describe("CostCenterTab", () => {
     });
   });
 
-  it("links the Cost center docs from the icon next to the title", async () => {
+  it("shows the Cost center description from the icon next to the title", async () => {
     renderTab(ADMIN);
 
     const title = screen.getByRole("heading", { name: "Cost center" });
@@ -470,12 +470,7 @@ describe("CostCenterTab", () => {
 
     const tooltip = await screen.findByRole("tooltip", {}, { timeout: 2000 });
     expect(tooltip).toHaveTextContent(/^The model prices 但问智测 uses/);
-    const docsLink = within(tooltip).getByRole("link", { name: "Read more" });
-    expect(docsLink).toHaveAttribute(
-      "href",
-      "https://www.comet.com/docs/opik/tracing/advanced/cost-center?from=llm",
-    );
-    expect(docsLink).toHaveAttribute("target", "_blank");
+    expect(within(tooltip).queryByRole("link")).toBeNull();
   });
 
   it("opens the price history in a side sheet from the History button", async () => {
