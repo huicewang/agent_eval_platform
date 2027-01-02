@@ -101,9 +101,10 @@ describe("the hint card", () => {
     expect(copied.tagName).toBe("SPAN");
     expect(screen.queryByTestId("mcp-route-prompt")).toBeNull();
 
-    // The card is untouched: the routes and the docs link stay where they were.
+    // The card is untouched: the routes stay where they were, and there is no
+    // docs link since they were removed.
     expect(screen.getByTestId("mcp-route-cursor")).toBeInTheDocument();
-    expect(screen.getByText("Learn more")).toBeInTheDocument();
+    expect(screen.queryByRole("link")).toBeNull();
 
     await act(() => vi.advanceTimersByTimeAsync(MCP_COPIED_FEEDBACK_MS));
     expect(screen.getByText(MCP_PROMPT_ACTION)).toBeInTheDocument();

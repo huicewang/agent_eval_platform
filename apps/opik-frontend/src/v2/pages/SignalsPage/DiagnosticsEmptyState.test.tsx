@@ -139,9 +139,8 @@ describe("DiagnosticsEmptyState", () => {
       expect(
         screen.getByText(/Running a diagnostic needs write access/),
       ).toBeInTheDocument();
-      expect(
-        screen.getByRole("link", { name: /View docs/ }),
-      ).toBeInTheDocument();
+      // The panel is text-only since the docs links were removed.
+      expect(screen.queryByRole("link")).not.toBeInTheDocument();
       expect(
         screen.queryByRole("button", { name: /Run your first diagnostic/ }),
       ).not.toBeInTheDocument();
