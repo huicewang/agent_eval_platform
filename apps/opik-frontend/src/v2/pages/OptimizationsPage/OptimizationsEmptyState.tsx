@@ -1,8 +1,7 @@
 import React from "react";
-import { ExternalLink, type LucideIcon } from "lucide-react";
+import { type LucideIcon } from "lucide-react";
 import { Button } from "@/ui/button";
 import { cn } from "@/lib/utils";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
 import useNavigateToOptimizationStudio from "@/v2/pages-shared/optimizations/useNavigateToOptimizationStudio";
@@ -88,20 +87,6 @@ const OptimizationsEmptyState: React.FC<OptimizationsEmptyStateProps> = ({
               onClick={onClick}
             />
           ))}
-        </div>
-        <div>
-          <Button variant="outline" size="sm" asChild>
-            <a
-              href={buildDocsUrl(
-                "/development/optimization-runs/optimization_studio",
-              )}
-              target="_blank"
-              rel="noreferrer"
-            >
-              View docs
-              <ExternalLink className="ml-1.5 size-3.5" />
-            </a>
-          </Button>
         </div>
       </div>
 

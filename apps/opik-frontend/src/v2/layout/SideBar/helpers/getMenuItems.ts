@@ -19,7 +19,6 @@ import {
   Brain,
   GitBranch,
 } from "lucide-react";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
 import {
   MENU_ITEM_TYPE,
   MenuItemGroup,
@@ -87,8 +86,8 @@ const getMenuItems = ({
                 id: "ollie",
                 path: projectPath("/ollie"),
                 type: MENU_ITEM_TYPE.router as const,
-                icon: OllieOwl,
-                label: "Ollie",
+                icon: Sparkles,
+                label: "AI Assistant",
                 disabled: !projectPrefix,
               },
             ]

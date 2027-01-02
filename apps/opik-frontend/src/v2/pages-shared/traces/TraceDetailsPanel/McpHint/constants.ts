@@ -18,12 +18,10 @@ export const MCP_CONFIRMATION_DISMISS_MS = 3000;
 
 export const MCP_HINT_LABEL = "Fix via MCP";
 
-export const MCP_HINT_DOCS_PATH = "/mcp-server";
-
-export const MCP_HINT_TITLE = "Opik MCP";
+export const MCP_HINT_TITLE = "但问智测 MCP";
 
 export const MCP_HINT_DESCRIPTION =
-  "Instead of writing a script for each question, your agent reads Opik directly — and can fix the code in the same step.";
+  "Instead of writing a script for each question, your agent reads 但问智测 directly — and can fix the code in the same step.";
 
 export const MCP_DEEPLINK_FALLBACK_NOTE =
   "Nothing opened? Use the prompt instead:";

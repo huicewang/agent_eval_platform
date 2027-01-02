@@ -14,7 +14,6 @@ import { Input } from "@/ui/input";
 import { Label } from "@/ui/label";
 import { Spinner } from "@/ui/spinner";
 import { Textarea } from "@/ui/textarea";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import ConfirmDialog from "@/shared/ConfirmDialog/ConfirmDialog";
 import DatasetUploadDescription from "@/v2/pages-shared/datasets/DatasetUploadDescription";
 import DatasetUploadField from "@/v2/pages-shared/datasets/DatasetUploadField";
@@ -110,10 +109,7 @@ const AddEditDatasetDialogWrapper: React.FunctionComponent<
           {!isEdit && !hideUpload && (
             <div className="flex flex-col gap-2 pb-4">
               <Label>Upload a CSV or JSON file</Label>
-              <DatasetUploadDescription
-                fileSizeLimit={fileSizeLimit}
-                docsUrl={buildDocsUrl("/evaluation/advanced/manage_datasets")}
-              />
+              <DatasetUploadDescription fileSizeLimit={fileSizeLimit} />
               <DatasetUploadField
                 uploadFile={uploadFile}
                 uploadFormat={uploadFormat}

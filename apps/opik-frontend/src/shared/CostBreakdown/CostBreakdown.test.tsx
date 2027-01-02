@@ -321,7 +321,7 @@ describe("SpanCostBreakdown", () => {
     );
 
     expect(
-      screen.getByText("Cost sent by your app; Opik didn't estimate it."),
+      screen.getByText("Cost sent by your app; 但问智测 didn't estimate it."),
     ).toBeTruthy();
     expect(screen.queryByText("Rate/1M tok")).toBeNull();
   });
@@ -428,7 +428,7 @@ describe("ThreadCostBreakdown", () => {
 
     expect(screen.getByText("1 span with a cost")).toBeTruthy();
     expect(
-      screen.getByText("Cost sent by your app; Opik didn't estimate it."),
+      screen.getByText("Cost sent by your app; 但问智测 didn't estimate it."),
     ).toBeTruthy();
     expect(screen.queryByText("Model")).toBeNull();
     expect(screen.queryByText(/0 models/)).toBeNull();

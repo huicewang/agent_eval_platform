@@ -1,7 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, Plug } from "lucide-react";
+import { Plug } from "lucide-react";
 
-import { buildDocsUrl } from "@/lib/utils";
 import { OpikEvent, trackEvent } from "@/lib/analytics/tracking";
 import InstallRoutes from "./InstallRoutes";
 import McpRouteConfirmation from "./McpRouteConfirmation";
@@ -10,7 +9,6 @@ import { McpHintTarget, McpRouteOutcome } from "./types";
 import {
   MCP_CONFIRMATION_DISMISS_MS,
   MCP_HINT_DESCRIPTION,
-  MCP_HINT_DOCS_PATH,
   MCP_HINT_TITLE,
 } from "./constants";
 
@@ -84,14 +82,6 @@ const McpHintPopover: React.FunctionComponent<McpHintPopoverProps> = ({
     return () => clearTimeout(timer);
   }, [outcome]);
 
-  const handleLearnMoreClick = () => {
-    onAction();
-    trackEvent(OpikEvent.MCP_HINT_DOCS_CLICKED, {
-      install_mode: installMode,
-      entity_type: target.entityType,
-    });
-  };
-
   return (
     <div
       ref={cardRef}
@@ -126,17 +116,6 @@ const McpHintPopover: React.FunctionComponent<McpHintPopoverProps> = ({
               onCopied={onAction}
               target={target}
             />
-
-            <a
-              href={buildDocsUrl(MCP_HINT_DOCS_PATH)}
-              target="_blank"
-              rel="noreferrer"
-              onClick={handleLearnMoreClick}
-              className="comet-body-xs mt-3 inline-flex items-center gap-1 leading-4 text-foreground underline underline-offset-2 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-            >
-              <span>Learn more</span>
-              <ArrowRight className="size-3 shrink-0" />
-            </a>
           </>
         )}
       </div>

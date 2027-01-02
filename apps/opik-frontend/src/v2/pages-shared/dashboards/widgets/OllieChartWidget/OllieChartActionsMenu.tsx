@@ -126,7 +126,7 @@ const OllieChartActionsMenu: React.FunctionComponent<
           {duplicateInOllie && (
             <DropdownMenuItem onClick={run(duplicateInOllie)}>
               <Copy className="mr-2 size-4" />
-              Duplicate in Ollie
+              Duplicate with AI
             </DropdownMenuItem>
           )}
           <DashboardWidgetMoveMenuItem

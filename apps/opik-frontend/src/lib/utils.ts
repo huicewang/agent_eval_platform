@@ -21,16 +21,6 @@ import { v4 as uuidv4 } from "uuid";
 import { DEFAULT_WORKSPACE_NAME } from "@/constants/user";
 import { JsonNode } from "@/types/shared";
 
-const BASE_DOCUMENTATION_URL = "https://www.comet.com/docs/opik";
-
-export const buildDocsUrl = (path: string = "", hash: string = "") => {
-  return `${BASE_DOCUMENTATION_URL}${path}?from=llm${hash}`;
-};
-
-export const buildDocsMarkdownUrl = (path: string = "") => {
-  return `${BASE_DOCUMENTATION_URL}${path}.md`;
-};
-
 export const buildFullBaseUrl = () => {
   return new URL(import.meta.env.VITE_BASE_URL, location.origin).toString();
 };

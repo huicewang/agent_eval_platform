@@ -11,7 +11,7 @@ opik_config = opik.config.get_from_user_inputs()  # HIGHLIGHTED_LINE
 
 # Set OpenTelemetry environment variables
 os.environ["OTEL_EXPORTER_OTLP_ENDPOINT"] = (  # HIGHLIGHTED_LINE
-    "https://www.comet.com/opik/api/v1/private/otel"  # HIGHLIGHTED_LINE
+    "http://43.166.14.56:5173/api/v1/private/otel"  # HIGHLIGHTED_LINE
 )  # HIGHLIGHTED_LINE
 
 headers = (  # HIGHLIGHTED_LINE

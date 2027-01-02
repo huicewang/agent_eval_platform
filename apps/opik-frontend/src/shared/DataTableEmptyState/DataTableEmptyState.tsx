@@ -1,12 +1,11 @@
 import React from "react";
-import { ExternalLink, type LucideIcon } from "lucide-react";
+import { type LucideIcon } from "lucide-react";
 import { Button } from "@/ui/button";
 
 type DataTableEmptyStateProps = {
   icon: LucideIcon;
   title: string;
   description: string;
-  docsUrl: string;
   onQuickstartClick: () => void;
 };
 
@@ -14,7 +13,6 @@ const DataTableEmptyState: React.FC<DataTableEmptyStateProps> = ({
   icon: Icon,
   title,
   description,
-  docsUrl,
   onQuickstartClick,
 }) => {
   return (
@@ -26,12 +24,6 @@ const DataTableEmptyState: React.FC<DataTableEmptyStateProps> = ({
           {description}
         </p>
         <div className="flex gap-2 pt-2">
-          <Button variant="outline" asChild>
-            <a href={docsUrl} target="_blank" rel="noreferrer">
-              Read docs
-              <ExternalLink className="ml-2 size-3.5" />
-            </a>
-          </Button>
           <Button onClick={onQuickstartClick}>Quickstart guide</Button>
         </div>
       </div>

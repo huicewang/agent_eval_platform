@@ -205,11 +205,11 @@ const useAnnotatorViewEditor = ({
     (reason: ArtifactRejection) => {
       stopDrafting();
       toast({
-        title: "Ollie's view was not applied",
+        title: "The AI assistant's view was not applied",
         description:
           reason === "target_mismatch"
-            ? "It was written for a different queue or scope. Ask Ollie again from this queue."
-            : "It was not a valid view. Ask Ollie to try again.",
+            ? "It was written for a different queue or scope. Ask the AI assistant again from this queue."
+            : "It was not a valid view. Ask the AI assistant to try again.",
         variant: "destructive",
       });
     },

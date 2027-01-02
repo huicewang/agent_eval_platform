@@ -40,7 +40,7 @@ const OutOfCreditsButton: React.FC<OutOfCreditsButtonProps> = ({
             <Coins className="size-3 text-black" />
           </span>
           <span className="comet-body-xs-accented text-foreground">
-            Out of Ollie credits
+            Out of AI credits
           </span>
         </div>
         <Separator className="my-1" />

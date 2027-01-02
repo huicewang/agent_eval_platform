@@ -9,7 +9,7 @@ import { FormErrorSkeleton } from "@/ui/form";
 const THINKING_KEY = "thinking";
 
 const THINKING_TYPED_MESSAGE =
-  '"thinking" is Opik\'s thinking level, set by its own control. Not saved.';
+  '"thinking" is 但问智测\'s thinking level, set by its own control. Not saved.';
 
 const TOOLTIP =
   "Settings from Google's GenerateContentConfig, sent with each request: temperature, topP, topK, seed, frequencyPenalty, presencePenalty, maxOutputTokens, stopSequences, responseLogprobs, logprobs, mediaResolution and safetySettings. A key here replaces the same setting above.";

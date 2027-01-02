@@ -1,9 +1,8 @@
 import React from "react";
-import { Book, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import noData from "/images/no-data-annotation-queue.png";
 import { Button } from "@/ui/button";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import {
   ANNOTATION_QUEUE_SCOPE,
   AnnotationQueue,
@@ -49,19 +48,6 @@ const NoQueueItemsPage: React.FC<NoQueueItemsPageProps> = ({
       className={className}
       buttons={
         <>
-          <Button variant="secondary" asChild>
-            <a
-              href={buildDocsUrl(
-                "/evaluation/advanced/annotation_queues",
-                "#adding-content-to-your-queue",
-              )}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Book className="mr-2 size-4" />
-              Read documentation
-            </a>
-          </Button>
           {annotationQueue?.project_id && (
             <Button variant="outline" asChild>
               <Link

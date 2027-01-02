@@ -28,10 +28,10 @@ const IntegrationFirstTrace: React.FC = () => {
           <h2 className="comet-body-accented mb-4">Set up in your terminal</h2>
           <TimelineStep number={1}>
             <div className="flex flex-col gap-2.5">
-              <h3 className="comet-body-s-accented">Connect to Opik</h3>
+              <h3 className="comet-body-s-accented">Connect to 但问智测</h3>
               <SetupCommand location={LOCATION} isLocal={!hasApiKeys} />
               <p className="comet-body-xs text-muted-slate">
-                It can also add the Opik MCP server to your coding agent.
+                It can also add the 但问智测 MCP server to your coding agent.
               </p>
             </div>
           </TimelineStep>
@@ -60,7 +60,7 @@ const IntegrationFirstTrace: React.FC = () => {
           <TimelineStep number={hasApiKeys ? 3 : 2} isLast>
             <div className="flex flex-col items-start gap-2.5">
               <h3 className="comet-body-s-accented">
-                Choose your tool below and add Opik to your code
+                Choose your tool below and add 但问智测 to your code
               </h3>
               <FirstTraceExampleDialog />
             </div>

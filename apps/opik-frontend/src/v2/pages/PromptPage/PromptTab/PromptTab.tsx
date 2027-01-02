@@ -3,7 +3,6 @@ import {
   Blocks,
   ChevronDown,
   Clock,
-  ExternalLink,
   FilePen,
   LucideIcon,
   Pencil,
@@ -16,7 +15,6 @@ import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/ui/dropdown-menu";
 import {
@@ -53,7 +51,7 @@ import DeployToEnvironmentMenu from "./DeployToEnvironmentMenu";
 import ChatPromptView from "./ChatPromptView";
 import TextPromptView from "./TextPromptView";
 import { usePermissions } from "@/contexts/PermissionsContext";
-import { buildDocsUrl, cn } from "@/lib/utils";
+import { cn } from "@/lib/utils";
 
 type ViewMode = "pretty" | "json";
 
@@ -358,19 +356,6 @@ const PromptTab = ({ prompt }: PromptTabInterface) => {
                       Load in Prompt playground
                     </DropdownMenuItem>
                   )}
-                  <DropdownMenuSeparator />
-                  <DropdownMenuItem asChild className="px-3">
-                    <a
-                      href={buildDocsUrl(
-                        "/development/prompt-library/getting-started",
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Reference prompt in code
-                      <ExternalLink className="ml-2 size-3.5 shrink-0" />
-                    </a>
-                  </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
 

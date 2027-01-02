@@ -22,7 +22,6 @@ import { useActiveProjectNameQuery } from "@/hooks/useActiveProjectName";
 import { putConfigInCode } from "@/lib/formatCodeSnippets";
 import { Integration } from "@/constants/integrations";
 import HelpLinks from "./HelpLinks";
-import { ExternalLink } from "lucide-react";
 import { IntegrationStep } from "./IntegrationStep";
 import AdditionalIntegrationSteps from "@/shared/OnboardingIntegrationsPage/AdditionalIntegrationSteps";
 import { useFeatureFlagVariantKey } from "posthog-js/react";
@@ -118,8 +117,6 @@ const IntegrationDetailsDialog: React.FunctionComponent<
       compact={pinHelp}
     >
       <HelpLinks.InviteDev />
-      <HelpLinks.Slack />
-      <HelpLinks.WatchTutorial />
     </HelpLinks>
   );
 
@@ -140,18 +137,8 @@ const IntegrationDetailsDialog: React.FunctionComponent<
         <DialogAutoScrollBody className="border-0">
           <div className="comet-body-s mb-6 text-muted-slate">
             It all starts with a trace. Follow these quick steps to log your
-            first set of LLM calls so you can use Opik to analyze them and
-            improve performance.{" "}
-            <a
-              href={selectedIntegration.docsLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-primary hover:underline dark:text-primary-hover"
-            >
-              Read full guide
-              <ExternalLink className="size-3" />
-            </a>{" "}
-            in our docs.
+            first set of LLM calls so you can use 但问智测 to analyze them and
+            improve performance.
           </div>
 
           {selectedIntegration.code && (

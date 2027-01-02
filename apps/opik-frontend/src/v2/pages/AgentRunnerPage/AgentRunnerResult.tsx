@@ -1,15 +1,11 @@
 import React, { useMemo } from "react";
-import { AlertCircle, ArrowUpRight } from "lucide-react";
+import { AlertCircle, ArrowUpRight, Leaf } from "lucide-react";
 
 import { Button } from "@/ui/button";
 import { Skeleton } from "@/ui/skeleton";
-import OpikLeaf from "@/icons/opik-leaf.svg?react";
-import OpikLeafDark from "@/icons/opik-leaf-dark.svg?react";
 import SyntaxHighlighter from "@/shared/SyntaxHighlighter/SyntaxHighlighter";
 import { SandboxJob, SandboxJobStatus } from "@/types/agent-sandbox";
 import TraceStatsDisplay from "@/v2/pages-shared/traces/TraceStatsDisplay/TraceStatsDisplay";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
 
 const SKELETON_BAR_WIDTHS = ["w-72", "w-64", "w-56", "w-72", "w-60", "w-52"];
 
@@ -47,9 +43,6 @@ const AgentRunnerResult: React.FC<AgentRunnerResultProps> = ({
     job?.status === SandboxJobStatus.RUNNING ||
     job?.status === SandboxJobStatus.PENDING;
 
-  const { themeMode } = useTheme();
-  const LeafIcon = themeMode === THEME_MODE.DARK ? OpikLeafDark : OpikLeaf;
-
   return (
     <div className="flex h-full min-h-0 flex-col">
       <div className="flex h-10 shrink-0 items-center gap-3 border-b px-4">
@@ -81,7 +74,7 @@ const AgentRunnerResult: React.FC<AgentRunnerResultProps> = ({
       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto bg-background">
         {!job && (
           <div className="flex flex-1 flex-col items-center justify-center gap-3 px-6 text-center">
-            <LeafIcon className="h-10 w-auto" aria-hidden="true" />
+            <Leaf className="size-10" aria-hidden="true" />
             <div className="flex flex-col gap-1">
               <p className="comet-body-s font-medium text-foreground">
                 No results yet

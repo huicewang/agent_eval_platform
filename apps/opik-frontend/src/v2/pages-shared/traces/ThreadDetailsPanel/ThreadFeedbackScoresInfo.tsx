@@ -16,8 +16,6 @@ const ThreadFeedbackScoresInfo: React.FC<ThreadFeedbackScoresInfoProps> = ({
     return null;
   }
 
-  //   const scoreDocsLink = buildDocsUrl("/tracing/advanced/annotate_traces");
-
   return (
     <div className="comet-body-xs mt-2 flex gap-1.5 py-2 text-light-slate">
       <div className="pt-[3px]">

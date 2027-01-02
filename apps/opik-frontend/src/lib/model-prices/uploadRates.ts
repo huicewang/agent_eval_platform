@@ -158,7 +158,7 @@ const checkUnit = (
   const found = typeof unit === "string" ? unitOfText(unit) : undefined;
   if (!found) {
     errors.push(
-      `${key}: '${String(unit ?? "").trim()}' isn't a unit Opik knows. Use ${UNIT_CHOICES}`,
+      `${key}: '${String(unit ?? "").trim()}' isn't a unit 但问智测 knows. Use ${UNIT_CHOICES}`,
     );
     return undefined;
   }

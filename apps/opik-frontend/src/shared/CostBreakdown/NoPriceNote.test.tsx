@@ -94,7 +94,7 @@ describe("NoPriceNote for a span with no provider", () => {
     ).toBeTruthy();
     expect(
       screen.getByText(
-        "An organization admin can add an Any provider row in Admin → Organization → Opik cost center.",
+        "An organization admin can add an Any provider row in Admin → Organization → 但问智测 cost center.",
       ),
     ).toBeTruthy();
   });
@@ -105,7 +105,7 @@ describe("NoPriceNote for a span with no provider", () => {
 
     expect(
       await screen.findByText(
-        "This span has no provider, so Opik can't look up a built-in price for gpt-4o-mini.",
+        "This span has no provider, so 但问智测 can't look up a built-in price for gpt-4o-mini.",
       ),
     ).toBeTruthy();
     expect(screen.getByText("Provider: none")).toBeTruthy();
@@ -143,7 +143,7 @@ describe("NoPriceNote for a span with no provider", () => {
 
     expect(
       screen.getByText(
-        "Opik has no price for stg-test-unknown-xyz on acme, so this span's cost isn't counted.",
+        "但问智测 has no price for stg-test-unknown-xyz on acme, so this span's cost isn't counted.",
       ),
     ).toBeTruthy();
     expect(screen.getByText("Add a price in the Cost center")).toBeTruthy();

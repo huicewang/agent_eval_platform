@@ -3,7 +3,6 @@ import { useActiveWorkspaceName } from "@/store/AppStore";
 import { useUserApiKeyState } from "@/api/auth/useUserApiKey";
 import { Skeleton } from "@/ui/skeleton";
 import ApiKeyLoadError from "@/shared/ApiKeyLoadError/ApiKeyLoadError";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import TimelineStep from "@/shared/TimelineStep/TimelineStep";
 import CodeSnippet from "@/shared/CodeSnippet/CodeSnippet";
 import { maskAPIKey } from "@/lib/utils";
@@ -104,16 +103,8 @@ const InstallWithAITab: React.FC<InstallWithAITabProps> = ({
                   "Traces are flowing. You can now debug, evaluate, and optimize."
                 ) : (
                   <>
-                    Connect your agent to Opik for observability, evaluation and
-                    optimization.{" "}
-                    <a
-                      href={buildDocsUrl("/faq", "#troubleshooting")}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline hover:text-foreground"
-                    >
-                      Why isn&apos;t my trace showing?
-                    </a>
+                    Connect your agent to 但问智测 for observability, evaluation
+                    and optimization.
                   </>
                 )}
               </p>

@@ -8,17 +8,15 @@ import {
   MessageSquareMore,
   Play,
   Settings2,
+  Sparkles,
   Timer,
   Wrench,
 } from "lucide-react";
 
-import OllieOwl from "@/icons/ollie-owl.svg?react";
 import CurveRight from "@/icons/sandbox-curve-right.svg?react";
 import CurveLeft from "@/icons/sandbox-curve-left.svg?react";
-import opikLogoUrl from "/images/opik-logo.png";
-import opikLogoInvertedUrl from "/images/opik-logo-inverted.png";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
+import logoUrl from "/images/logo-danwen.png";
+import { PRODUCT_NAME } from "@/constants/brand";
 
 const Tag: React.FC<{
   icon: React.ReactNode;
@@ -40,13 +38,9 @@ const VerticalArrow = () => (
 );
 
 const AgentSandboxFlowDiagram: React.FC = () => {
-  const { themeMode } = useTheme();
-  const logoUrl =
-    themeMode === THEME_MODE.DARK ? opikLogoInvertedUrl : opikLogoUrl;
-
   return (
     <div className="flex items-center">
-      {/* Opik card */}
+      {/* Product card */}
       <div
         className="flex w-[320px] shrink-0 flex-col rounded border border-primary bg-background p-2.5"
         style={{
@@ -63,7 +57,11 @@ const AgentSandboxFlowDiagram: React.FC = () => {
         )`,
         }}
       >
-        <img src={logoUrl} alt="Opik" className="mb-2 h-3 w-auto self-start" />
+        <img
+          src={logoUrl}
+          alt={PRODUCT_NAME}
+          className="mb-2 h-3 w-auto self-start"
+        />
 
         {/* Configure + Input row (equal height) */}
         <div className="flex gap-1.5">
@@ -100,11 +98,11 @@ const AgentSandboxFlowDiagram: React.FC = () => {
 
         <VerticalArrow />
 
-        {/* Improve with Ollie */}
+        {/* Improve with AI */}
         <div className="rounded border border-primary bg-primary-foreground px-2 py-1.5">
           <div className="flex items-center gap-1.5">
-            <OllieOwl className="size-3 shrink-0 text-primary" />
-            <span className="text-[11px] font-medium">Improve with Ollie</span>
+            <Sparkles className="size-3 shrink-0 text-primary" />
+            <span className="text-[11px] font-medium">Improve with AI</span>
           </div>
           <p className="mt-0.5 text-[10px] text-muted-slate">
             Analyze traces, suggest prompt tweaks

@@ -25,7 +25,7 @@ const GuidanceChangedCallout: React.FC<GuidanceChangedCalloutProps> = ({
         <>
           <span>
             {" "}
-            There aren&rsquo;t enough Ollie credits for a new diagnostic.
+            There aren&rsquo;t enough AI credits for a new diagnostic.
           </span>
           {BillingLink && (
             <span>

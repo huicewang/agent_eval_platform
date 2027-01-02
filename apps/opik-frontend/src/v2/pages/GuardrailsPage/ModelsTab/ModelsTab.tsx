@@ -26,7 +26,6 @@ import useAppStore from "@/store/AppStore";
 import { usePermissions } from "@/contexts/PermissionsContext";
 import NoData from "@/shared/NoData/NoData";
 import PageEmptyState from "@/shared/PageEmptyState/PageEmptyState";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import emptyModelsLightUrl from "/images/empty-optimization-studio-light.svg";
 import emptyModelsDarkUrl from "/images/empty-optimization-studio-dark.svg";
 import DataTable from "@/shared/DataTable/DataTable";
@@ -67,8 +66,6 @@ import GuardrailModelRowActionsCell, {
 } from "@/v2/pages/GuardrailsPage/ModelsTab/GuardrailModelRowActionsCell";
 import GuardrailModelPanel from "@/v2/pages-shared/guardrails/GuardrailModelPanel/GuardrailModelPanel";
 import TrainGuardrailModelPanel from "@/v2/pages-shared/guardrails/GuardrailModelPanel/TrainGuardrailModelPanel";
-
-const DOCS_URL = buildDocsUrl("/guardrails/guardrails");
 
 const SELECTED_COLUMNS_KEY = "guardrail-models-selected-columns";
 const COLUMNS_WIDTH_KEY = "guardrail-models-columns-width";
@@ -362,7 +359,6 @@ const ModelsTab: React.FunctionComponent = () => {
             primaryActionLabel: "Fine-tune your first model",
             onPrimaryAction: handleCreateClick,
           })}
-          docsUrl={DOCS_URL}
         />
       ) : (
         <>

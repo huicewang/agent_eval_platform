@@ -1,6 +1,5 @@
 import React from "react";
 import TimelineStep from "@/shared/TimelineStep/TimelineStep";
-import { buildDocsUrl } from "@/v2/lib/utils";
 
 export type SetupProgress = {
   promptSent: boolean;
@@ -33,8 +32,8 @@ const buildRows = (progress: SetupProgress): Row[] => {
   const rows: Row[] = [
     {
       key: "connected",
-      title: "Agent connected to Opik",
-      activeTitle: "Waiting for your agent to connect to Opik…",
+      title: "Agent connected to 但问智测",
+      activeTitle: "Waiting for your agent to connect to 但问智测…",
       resolved: progress.connected || progress.traceReceived,
     },
     {
@@ -42,16 +41,6 @@ const buildRows = (progress: SetupProgress): Row[] => {
       title: "Agent ran your app",
       activeTitle: "Your agent is adding tracing to your app…",
       resolved: progress.traceReceived,
-      activeDetail: (
-        <a
-          href={buildDocsUrl("/faq", "#troubleshooting")}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline hover:text-foreground"
-        >
-          Why isn&apos;t my trace showing?
-        </a>
-      ),
     },
   ];
 

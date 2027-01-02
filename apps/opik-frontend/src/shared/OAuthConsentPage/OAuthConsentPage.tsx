@@ -140,9 +140,9 @@ const OAuthConsentPage: React.FC = () => {
           ) : null}
           <CardTitle>{data.client_name}</CardTitle>
           <CardDescription>
-            wants access to your Opik workspace. Approving grants the AI host
-            full access to data in the selected workspace, with your existing
-            permissions.
+            wants access to your 但问智测 workspace. Approving grants the AI
+            host full access to data in the selected workspace, with your
+            existing permissions.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -177,7 +177,7 @@ const WorkspacePicker: React.FC<{
   if (workspaces.length === 0) {
     return (
       <p className="text-sm text-muted-foreground">
-        No eligible workspaces. Create one in Opik before approving this
+        No eligible workspaces. Create one in 但问智测 before approving this
         request.
       </p>
     );

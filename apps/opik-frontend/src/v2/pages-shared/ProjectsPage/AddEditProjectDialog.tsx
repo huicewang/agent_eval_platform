@@ -19,7 +19,6 @@ import useAppStore from "@/store/AppStore";
 import { EXPLAINER_ID, EXPLAINERS_MAP } from "@/v2/constants/explainers";
 import ExplainerDescription from "@/shared/ExplainerDescription/ExplainerDescription";
 import { useToast } from "@/ui/use-toast";
-import { ToastAction } from "@/ui/toast";
 import { usePermissions } from "@/contexts/PermissionsContext";
 
 type AddEditProjectDialogProps = {
@@ -64,19 +63,6 @@ const AddEditProjectDialog: React.FC<AddEditProjectDialogProps> = ({
       toast({
         title: explainer.title,
         description: explainer.description,
-        actions: [
-          <ToastAction
-            variant="link"
-            size="sm"
-            className="px-0"
-            altText="Log traces to your project"
-            key="Log traces to your project"
-          >
-            <a href={explainer.docLink} target="_blank" rel="noreferrer">
-              Log traces to your project
-            </a>
-          </ToastAction>,
-        ],
       });
 
       if (projectData?.id) {

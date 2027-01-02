@@ -1,6 +1,5 @@
 import React from "react";
 import { UseFormReturn } from "react-hook-form";
-import { ExternalLink } from "lucide-react";
 import {
   FormControl,
   FormField,
@@ -8,7 +7,6 @@ import {
   FormLabel,
   FormMessage,
 } from "@/ui/form";
-import { Button } from "@/ui/button";
 import { Label } from "@/ui/label";
 import { Separator } from "@/ui/separator";
 import { SelectItem } from "@/ui/select";
@@ -31,7 +29,6 @@ import {
   METRIC_ICON_MAP,
   type IconConfig,
 } from "@/constants/optimizations";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import DatasetSamplePreview from "./DatasetSamplePreview";
 
 const renderIconLabel = (cfg: IconConfig | undefined, label: string) => {
@@ -192,26 +189,7 @@ const OptimizationsNewConfigSidebar: React.FC<
           name="metricType"
           render={({ field }) => (
             <FormItem className="gap-1.5">
-              <div className="flex items-center justify-between gap-2">
-                <FormLabel className="comet-body-s-accented">Metric</FormLabel>
-                <Button
-                  variant="ghost"
-                  size="2xs"
-                  className="comet-body-xs shrink-0 text-muted-slate"
-                  asChild
-                >
-                  <a
-                    href={buildDocsUrl(
-                      "/development/optimization-runs/optimization_studio",
-                    )}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Go to docs
-                    <ExternalLink className="ml-1 size-3.5 shrink-0" />
-                  </a>
-                </Button>
-              </div>
+              <FormLabel className="comet-body-s-accented">Metric</FormLabel>
               <FormControl>
                 <SelectBox
                   value={field.value}

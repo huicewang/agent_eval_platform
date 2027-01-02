@@ -22,7 +22,6 @@ vi.mock("@/api/dashboards/useDashboardWidgetQuery");
 vi.mock("@/contexts/feature-toggles-provider", () => ({
   useIsFeatureEnabled: () => false,
 }));
-vi.mock("@/icons/ollie-owl.svg?react", () => ({ default: () => null }));
 vi.mock("@/shared/Dashboard/DashboardWidget/DashboardWidget", () => {
   const Pass = ({ children }: { children?: React.ReactNode }) => (
     <>{children}</>

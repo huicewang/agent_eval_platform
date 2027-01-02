@@ -127,7 +127,7 @@ export default function SettingsDialog({
                 <div className="flex flex-col gap-1 py-2">
                   <p className="font-medium text-foreground">Billing</p>
                   <p className="text-foreground">
-                    Runs on your Ollie tokens. {BillingLink && <BillingLink />}
+                    Runs on your AI credits. {BillingLink && <BillingLink />}
                   </p>
                 </div>
               </div>

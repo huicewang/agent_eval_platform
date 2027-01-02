@@ -1,7 +1,6 @@
 import React from "react";
-import { ArrowRight, ArrowUpRight, Loader2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Loader2, Sparkles } from "lucide-react";
 import { Button } from "@/ui/button";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
 import OutOfCreditsButton from "@/v2/pages-shared/ollie/OutOfCreditsButton";
 import { useOpenQuickStartDialog } from "@/v2/pages-shared/onboarding/QuickstartDialog/QuickstartDialog";
 
@@ -14,8 +13,8 @@ export const OllieDraftingButton: React.FC = () => (
 
 export const OllieOutOfCreditsButton: React.FC = () => (
   <OutOfCreditsButton
-    label="Out of Ollie credits"
-    description="You need more credits to customize this view with Ollie. Ollie credits are shared across AI features in Opik. A workspace admin can add more."
+    label="Out of AI credits"
+    description="You need more credits to customize this view with the AI assistant. AI credits are shared across AI features in 但问智测. A workspace admin can add more."
   />
 );
 
@@ -39,7 +38,7 @@ export const OllieStartButton: React.FC<OllieStartButtonProps> = ({
   onClick,
 }) => (
   <Button type="button" variant="outline" size="2xs" onClick={onClick}>
-    <OllieOwl className="mr-1 size-3 text-[var(--color-ollie)]" />
+    <Sparkles className="mr-1 size-3 text-[var(--color-ollie)]" />
     {label}
     <ArrowRight className="ml-1 size-3" />
   </Button>

@@ -1,5 +1,4 @@
 import React from "react";
-import { ExternalLink } from "lucide-react";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
 import { Button } from "@/ui/button";
@@ -12,8 +11,6 @@ type PageEmptyStateProps = {
   primaryActionLabel?: string;
   onPrimaryAction?: () => void;
   primaryAction?: React.ReactNode;
-  docsUrl?: string;
-  docsLabel?: string;
 };
 
 const PageEmptyState: React.FC<PageEmptyStateProps> = ({
@@ -24,8 +21,6 @@ const PageEmptyState: React.FC<PageEmptyStateProps> = ({
   primaryActionLabel,
   onPrimaryAction,
   primaryAction,
-  docsUrl,
-  docsLabel = "View docs",
 }) => {
   const { themeMode } = useTheme();
   const imageUrl = themeMode === THEME_MODE.DARK ? darkImageUrl : lightImageUrl;
@@ -44,14 +39,6 @@ const PageEmptyState: React.FC<PageEmptyStateProps> = ({
         {!primaryAction && primaryActionLabel && onPrimaryAction && (
           <Button size="sm" onClick={onPrimaryAction}>
             {primaryActionLabel}
-          </Button>
-        )}
-        {docsUrl && (
-          <Button variant="secondary" size="sm" asChild>
-            <a href={docsUrl} target="_blank" rel="noreferrer">
-              {docsLabel}
-              <ExternalLink className="ml-1.5 size-3.5" />
-            </a>
           </Button>
         )}
       </div>

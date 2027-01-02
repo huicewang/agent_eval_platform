@@ -1,11 +1,7 @@
 import React, { useState } from "react";
-import { Button } from "@/ui/button";
-import { buildDocsUrl } from "@/v2/lib/utils";
-import { ExternalLink } from "lucide-react";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
 import ApiKeyCard from "../ApiKeyCard/ApiKeyCard";
-import GoogleColabCard from "../GoogleColabCard/GoogleColabCard";
 import IntegrationTemplate from "./IntegrationTemplate";
 import {
   FrameworkIntegration,
@@ -94,16 +90,6 @@ const FrameworkIntegrations: React.FC<FrameworkIntegrationsProps> = ({
           </IntegrationTabs.Item>
         ))}
       </IntegrationTabs>
-      <Button className="w-fit pl-2" variant="ghost" asChild>
-        <a
-          href={buildDocsUrl("/integrations/overview")}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Explore all integrations
-          <ExternalLink className="ml-2 size-4 shrink-0" />
-        </a>
-      </Button>
     </>
   );
 
@@ -114,12 +100,7 @@ const FrameworkIntegrations: React.FC<FrameworkIntegrationsProps> = ({
           ? renderMobileFrameworkSelector()
           : renderDesktopFrameworkSelector()
       }
-      rightSidebar={
-        <>
-          <ApiKeyCard />
-          <GoogleColabCard link={integration.colab} />
-        </>
-      }
+      rightSidebar={<ApiKeyCard />}
     >
       <IntegrationTemplate
         code={integration.code}

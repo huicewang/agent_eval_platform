@@ -30,7 +30,7 @@ const CostCenterLink: React.FC<CostCenterLinkProps> = ({ action }) => {
   if (isInsideComet) {
     const adminText = (
       <p className="comet-body-xs text-muted-slate">
-        {`An organization admin can ${action} in Admin → Organization → Opik cost center.`}
+        {`An organization admin can ${action} in Admin → Organization → 但问智测 cost center.`}
       </p>
     );
     return OpikCostCenterLink ? (

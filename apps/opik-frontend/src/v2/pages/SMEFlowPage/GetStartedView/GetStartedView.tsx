@@ -29,7 +29,7 @@ const GetStartedView: React.FC = () => {
       header={
         <>
           <h1 className="comet-title-xl mb-1">
-            Welcome to {annotationQueue?.name ?? "opik annotation"}
+            Welcome to {annotationQueue?.name ?? "但问智测 annotation"}
           </h1>
           <div className="comet-body-s mt-2 text-muted-slate">
             You&apos;ve been invited to review examples of AI responses in this

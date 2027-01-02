@@ -99,7 +99,7 @@ describe("the Gemini extra body box", () => {
 
     expect(onChange).not.toHaveBeenCalled();
     expect(
-      screen.getByText(/"thinking" is Opik's thinking level/),
+      screen.getByText(/"thinking" is 但问智测's thinking level/),
     ).toBeInTheDocument();
   });
 

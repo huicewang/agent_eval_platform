@@ -1,12 +1,8 @@
 import React, { useMemo } from "react";
-import { Plus, Workflow } from "lucide-react";
+import { Leaf, Plus, Workflow } from "lucide-react";
 
 import { Button } from "@/ui/button";
 import { Tag } from "@/ui/tag";
-import OpikLeaf from "@/icons/opik-leaf.svg?react";
-import OpikLeafDark from "@/icons/opik-leaf-dark.svg?react";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
 import DatasetFieldRow from "./DatasetFieldRow";
 import {
   createFieldRow,
@@ -32,8 +28,6 @@ type DatasetFieldsEditorProps = {
 const DatasetFieldsEditor: React.FunctionComponent<
   DatasetFieldsEditorProps
 > = ({ rows, focus, onRowsChange, onFocusChange }) => {
-  const { themeMode } = useTheme();
-  const LeafIcon = themeMode === THEME_MODE.DARK ? OpikLeafDark : OpikLeaf;
   const errors = useMemo(() => getFieldRowErrors(rows), [rows]);
 
   const addRow = (name: string, target: "name" | "value") => {
@@ -61,7 +55,7 @@ const DatasetFieldsEditor: React.FunctionComponent<
           data-testid="add-record-starter"
           className="flex flex-col items-center gap-4 rounded-md border border-border bg-background px-4 pb-6 pt-4"
         >
-          <LeafIcon className="size-8" />
+          <Leaf className="size-8" />
           <div className="flex flex-col items-center gap-1 text-center">
             <span className="comet-body-xs-accented">No fields defined</span>
             <span className="comet-body-xs">

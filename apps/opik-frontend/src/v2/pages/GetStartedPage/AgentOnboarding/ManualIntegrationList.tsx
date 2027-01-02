@@ -1,5 +1,4 @@
 import React, { useMemo } from "react";
-import { ExternalLink } from "lucide-react";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
 import { ToggleGroup, ToggleGroupItem } from "@/ui/toggle-group";
@@ -8,7 +7,6 @@ import {
   INTEGRATION_CATEGORIES,
   getIntegrationsByCategory,
 } from "@/constants/integrations";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import InstallWithAITab from "@/v2/pages-shared/onboarding/InstallWithAITab";
 import { useAgentOnboarding } from "./AgentOnboardingContext";
 
@@ -70,7 +68,7 @@ const ManualIntegrationList: React.FC<ManualIntegrationListProps> = ({
               value={INSTALL_WITH_AI}
               className="text-muted-slate"
             >
-              Use Opik skills
+              Use 但问智测 skills
             </ToggleGroupItem>
           )}
           {CATEGORY_TABS.map((tab) => (
@@ -114,20 +112,6 @@ const ManualIntegrationList: React.FC<ManualIntegrationListProps> = ({
                 />
               </div>
             ))}
-
-            <a
-              href={buildDocsUrl("/integrations/overview")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-8 items-center gap-1 rounded-lg border bg-background px-3 py-1.5 transition-all duration-200 hover:bg-primary-foreground"
-              id="onboarding-integration-view-all"
-              data-fs-element="OnboardingIntegrationViewAll"
-            >
-              <span className="comet-body-s-accented truncate font-normal text-foreground">
-                View all
-              </span>
-              <ExternalLink className="size-3 shrink-0 text-foreground" />
-            </a>
           </div>
         )}
       </div>

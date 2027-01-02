@@ -110,7 +110,7 @@ describe("DiagnosticsEmptyState", () => {
       render(<DiagnosticsEmptyState {...props} isOutOfCredits={true} />);
 
       expect(
-        screen.getByText("Add Ollie credits to run diagnostics"),
+        screen.getByText("Add AI credits to run diagnostics"),
       ).toBeInTheDocument();
       expect(
         screen.queryByRole("button", { name: /Run your first diagnostic/ }),

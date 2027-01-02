@@ -38,7 +38,7 @@ const ConfigurationVersionTag: React.FC<ConfigurationVersionTagProps> = ({
 
   if (hasMask) {
     return (
-      <TooltipWrapper content="This configuration has been modified by the opik connect">
+      <TooltipWrapper content="This configuration has been modified by the opik connect CLI">
         {tag}
       </TooltipWrapper>
     );

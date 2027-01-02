@@ -48,7 +48,7 @@ const AnnotatorViewCard: React.FC<AnnotatorViewCardProps> = ({
       default:
         return (
           <OllieStartButton
-            label="Preview & edit with Ollie"
+            label="Preview & edit with AI"
             onClick={onStartOllie}
           />
         );

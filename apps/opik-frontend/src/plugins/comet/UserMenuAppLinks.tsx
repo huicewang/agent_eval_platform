@@ -89,7 +89,7 @@ const UserMenuAppLinks = ({ isLLMOnlyOrganization }: UserMenuAppLinksProps) => {
         <AppLinkItem
           badge="O"
           badgeClassName="bg-chart-green"
-          label="Opik"
+          label="但问智测"
           to="/$workspaceName/home"
           params={{ workspaceName: opikWorkspaceName }}
         />

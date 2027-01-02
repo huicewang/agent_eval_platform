@@ -244,14 +244,14 @@ const TraceDetailsActionsPanel: React.FunctionComponent<
       onClose={onClose}
     >
       {isAIInspectorEnabled && !isTraceMissing && (
-        <TooltipWrapper content="Debug your trace with AI assistance (OpikAssist)">
+        <TooltipWrapper content="Debug your trace with AI assistance">
           <Button
             variant="outline"
             size="2xs"
             onClick={() => setActiveSection(DetailsActionSection.AIAssistants)}
           >
             <Sparkles className="size-3.5 shrink-0" />
-            <span className="ml-1.5">Improve with Ollie</span>
+            <span className="ml-1.5">Improve with AI</span>
           </Button>
         </TooltipWrapper>
       )}

@@ -17,9 +17,9 @@ const QuickstartDialog: React.FC = () => {
     >
       <div className="flex max-h-full w-full min-w-fit flex-col overflow-y-auto px-20 pb-20 pt-4">
         <div className="comet-body-s mb-10 text-muted-slate">
-          Opik helps you improve your LLM features by tracking what happens
-          behind the scenes. Integrate Opik to unlock evaluations, experiments,
-          and debugging.
+          但问智测 helps you improve your LLM features by tracking what happens
+          behind the scenes. Integrate 但问智测 to unlock evaluations,
+          experiments, and debugging.
         </div>
 
         <IntegrationExplorer source="quickstart-dialog">
@@ -34,7 +34,6 @@ const QuickstartDialog: React.FC = () => {
 
           <div className="mb-4 grid grid-cols-1 gap-4 lg:grid-cols-2">
             <IntegrationExplorer.QuickInstall />
-            <IntegrationExplorer.TypeScriptSDK />
           </div>
 
           <IntegrationExplorer.Tabs>

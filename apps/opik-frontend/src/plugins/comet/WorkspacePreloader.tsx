@@ -280,8 +280,8 @@ const WorkspacePreloader: React.FunctionComponent<WorkspacePreloaderProps> = ({
     return (
       <div className="flex h-screen w-screen flex-col items-center justify-center gap-4">
         <div className="comet-body py-4">
-          Opik traces limit has reached, to continue please purchase additional
-          traces via AWS
+          但问智测 traces limit has been reached. To continue, please purchase
+          additional traces via AWS
         </div>
 
         <Button variant="secondary" onClick={() => window.location.reload()}>

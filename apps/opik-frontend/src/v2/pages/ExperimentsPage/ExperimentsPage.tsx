@@ -12,7 +12,6 @@ import PageBodyScrollContainer from "@/v2/layout/PageBodyScrollContainer/PageBod
 import PageBodyStickyContainer from "@/shared/PageBodyStickyContainer/PageBodyStickyContainer";
 import GeneralDatasetsTab from "./GeneralDatasetsTab/GeneralDatasetsTab";
 import PageEmptyState from "@/shared/PageEmptyState/PageEmptyState";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { usePermissions } from "@/contexts/PermissionsContext";
 import useExperimentsList from "@/api/datasets/useExperimentsList";
 import emptyExperimentsLightUrl from "/images/empty-experiments-light.svg";
@@ -90,7 +89,6 @@ const ExperimentsPage: React.FC = () => {
             onPrimaryAction={
               canCreateExperiments ? handleNewExperimentClick : undefined
             }
-            docsUrl={buildDocsUrl("/evaluation/overview")}
           />
         ) : (
           <>

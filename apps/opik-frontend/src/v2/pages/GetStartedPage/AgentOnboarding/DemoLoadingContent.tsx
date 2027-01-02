@@ -3,8 +3,9 @@ import { useNavigate } from "@tanstack/react-router";
 import { useActiveWorkspaceName } from "@/store/AppStore";
 import useDemoProject from "@/api/projects/useDemoProject";
 import useProgressSimulation from "@/hooks/useProgressSimulation";
-import OwlArt from "@/shared/OwlArt";
 import { Button } from "@/ui/button";
+import { PRODUCT_NAME } from "@/constants/brand";
+import logoUrl from "/images/logo-danwen.png";
 
 const LOADING_LABELS = [
   "Creating demo project…",
@@ -62,7 +63,7 @@ const DemoLoadingContent: React.FC<DemoLoadingContentProps> = ({
     return (
       <div className="flex min-h-full items-center justify-center">
         <div className="flex flex-col items-center gap-4">
-          <OwlArt className="size-[72px]" />
+          <img src={logoUrl} alt={PRODUCT_NAME} className="h-[72px] w-auto" />
           <p className="comet-body-s text-center text-muted-slate">
             Demo data is taking longer than expected.
           </p>
@@ -77,7 +78,7 @@ const DemoLoadingContent: React.FC<DemoLoadingContentProps> = ({
   return (
     <div className="flex min-h-full items-center justify-center">
       <div className="flex flex-col items-center gap-4">
-        <OwlArt className="size-[72px]" />
+        <img src={logoUrl} alt={PRODUCT_NAME} className="h-[72px] w-auto" />
         <p className="font-code text-sm text-muted-slate">
           {message || LOADING_LABELS[0]}
         </p>

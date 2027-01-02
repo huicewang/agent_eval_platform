@@ -14,12 +14,8 @@ import { DATASET_TYPE } from "@/types/datasets";
 import SideDialog from "@/shared/SideDialog/SideDialog";
 import { SheetTopBar } from "@/ui/sheet";
 import ApiKeyCard from "@/v2/pages-shared/onboarding/ApiKeyCard/ApiKeyCard";
-import GoogleColabCard from "@/v2/pages-shared/onboarding/GoogleColabCard/GoogleColabCard";
 import { putConfigInCode } from "@/lib/formatCodeSnippets";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import useProjectById from "@/api/projects/useProjectById";
-import { ExternalLink } from "lucide-react";
-import { Button } from "@/ui/button";
 import { Skeleton } from "@/ui/skeleton";
 import ApiKeyLoadError from "@/shared/ApiKeyLoadError/ApiKeyLoadError";
 import ExplainerDescription from "@/shared/ExplainerDescription/ExplainerDescription";
@@ -95,46 +91,33 @@ const EVALUATOR_MODEL_MAP: Record<EVALUATOR_MODEL, ModelData> = {
   },
 };
 
-interface MetricOption extends DropdownOption<EVALUATOR_MODEL> {
-  docLink: string;
-}
+type MetricOption = DropdownOption<EVALUATOR_MODEL>;
 
 const HEURISTICS_MODELS_OPTIONS: MetricOption[] = [
   {
     value: EVALUATOR_MODEL.equals,
     label: "Equals",
     description: "Checks if the output exactly matches the text.",
-    docLink: buildDocsUrl("/evaluation/metrics/heuristic_metrics", "#equals"),
   },
   {
     value: EVALUATOR_MODEL.regex_match,
     label: "Regex match",
     description: "Verifies pattern conformity using regex.",
-    docLink: buildDocsUrl(
-      "/evaluation/metrics/heuristic_metrics",
-      "#regexmatch",
-    ),
   },
   {
     value: EVALUATOR_MODEL.contains,
     label: "Contains",
     description: "Identifies presence of a substring.",
-    docLink: buildDocsUrl("/evaluation/metrics/heuristic_metrics", "#contains"),
   },
   {
     value: EVALUATOR_MODEL.isJSON,
     label: "isJson",
     description: "Validates JSON format compliance.",
-    docLink: buildDocsUrl("/evaluation/metrics/heuristic_metrics", "#isjson"),
   },
   {
     value: EVALUATOR_MODEL.levenshtein,
     label: "Levenshtein",
     description: "Calculates text similarity via edit distance.",
-    docLink: buildDocsUrl(
-      "/evaluation/metrics/heuristic_metrics",
-      "#levenshteinratio",
-    ),
   },
 ];
 
@@ -143,31 +126,26 @@ const LLM_JUDGES_MODELS_OPTIONS: MetricOption[] = [
     value: EVALUATOR_MODEL.hallucination,
     label: "Hallucination",
     description: "Detects generated false information.",
-    docLink: buildDocsUrl("/evaluation/metrics/hallucination"),
   },
   {
     value: EVALUATOR_MODEL.moderation,
     label: "Moderation",
     description: "Checks adherence to content standards.",
-    docLink: buildDocsUrl("/evaluation/metrics/moderation"),
   },
   {
     value: EVALUATOR_MODEL.answer_relevance,
     label: "Answer relevance",
     description: "Evaluates how well the answer fits the question.",
-    docLink: buildDocsUrl("/evaluation/metrics/answer_relevance"),
   },
   {
     value: EVALUATOR_MODEL.context_recall,
     label: "Context recall",
     description: "Measures retrieval of relevant context.",
-    docLink: buildDocsUrl("/evaluation/metrics/context_recall"),
   },
   {
     value: EVALUATOR_MODEL.context_precision,
     label: "Context precision",
     description: "Checks accuracy of provided context details.",
-    docLink: buildDocsUrl("/evaluation/metrics/context_precision"),
   },
 ];
 
@@ -180,7 +158,7 @@ const ALL_EVALUATOR_OPTIONS: MetricOption[] = [
 ];
 
 const DEFAULT_LOADED_DATASET_ITEMS = 25;
-const DEMO_DATASET_NAME = "Opik Demo Questions";
+const DEMO_DATASET_NAME = "但问智测 Demo Questions";
 
 type AddExperimentDialogProps = {
   open: boolean;
@@ -446,7 +424,6 @@ eval_results = evaluate(
                   <ExplainerDescription
                     isMinimalLink
                     description={m.description || ""}
-                    docLink={m.docLink}
                     iconSize="size-3"
                   />
                 </div>
@@ -489,22 +466,6 @@ eval_results = evaluate(
     </>
   );
 
-  const renderCustomMetricsLink = () => (
-    <div className="mt-4">
-      <Button variant="secondary" asChild>
-        <a
-          href={buildDocsUrl("/evaluation/metrics/custom_metric")}
-          target="_blank"
-          rel="noreferrer"
-          className="flex items-center"
-        >
-          Learn about custom metrics
-          <ExternalLink className="ml-1 size-4" />
-        </a>
-      </Button>
-    </div>
-  );
-
   const renderEvaluatorsSection = () => (
     <div className="flex flex-col gap-2 md:sticky md:top-0 md:w-[250px] md:shrink-0 md:self-start">
       {isPhonePortrait ? (
@@ -528,7 +489,6 @@ eval_results = evaluate(
         <>
           <div className="comet-title-s">Select evaluators</div>
           {renderEvaluatorsContent()}
-          {renderCustomMetricsLink()}
         </>
       )}
     </div>
@@ -537,7 +497,6 @@ eval_results = evaluate(
   const renderSidebarSection = () => (
     <div className="flex flex-col gap-6 md:sticky md:top-0 md:w-[250px] md:shrink-0 md:self-start">
       <ApiKeyCard />
-      <GoogleColabCard link="https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/quickstart_notebook.ipynb" />
     </div>
   );
 

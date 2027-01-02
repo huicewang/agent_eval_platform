@@ -29,7 +29,6 @@ import {
 import OptimizationsEmptyState from "@/v2/pages/OptimizationsPage/OptimizationsEmptyState";
 import OptimizationsToolbar from "@/v2/pages/OptimizationsPage/OptimizationsToolbar";
 import PageEmptyState from "@/shared/PageEmptyState/PageEmptyState";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import emptyOptStudioLightUrl from "/images/empty-optimization-studio-light.svg";
 import emptyOptStudioDarkUrl from "/images/empty-optimization-studio-dark.svg";
 import StudioTemplates from "@/v2/pages-shared/optimizations/StudioTemplates";
@@ -305,9 +304,6 @@ const OptimizationsPage: React.FunctionComponent = () => {
             darkImageUrl={emptyOptStudioDarkUrl}
             title="No optimization runs yet"
             description="Try different prompt versions and see what performs best. Optimization runs help you improve accuracy, consistency, and user experience."
-            docsUrl={buildDocsUrl(
-              "/development/optimization-runs/optimization_studio",
-            )}
           />
         )
       ) : (

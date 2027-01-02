@@ -17,31 +17,8 @@ const SentryErrorFallback: FallbackRender = ({ resetError }) => {
 
       <div className="comet-body-s flex max-w-xl flex-col gap-4 text-center text-muted-slate">
         <p>
-          We are sorry for the inconvenience. If you have any urgent issues,
-          please{" "}
-          <Button variant="link" size="sm" asChild className="inline px-0">
-            <a href="mailto:support@comet.com">contact us</a>
-          </Button>{" "}
-          directly.
-        </p>
-        <p>
-          You can also submit feature requests to our{" "}
-          <Button variant="link" size="sm" asChild className="inline px-0">
-            <a
-              href="https://github.com/comet-ml/opik"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub repository
-            </a>
-          </Button>
-          , or join our{" "}
-          <Button variant="link" size="sm" asChild className="inline px-0">
-            <a href="https://chat.comet.com" target="_blank" rel="noreferrer">
-              Slack community
-            </a>
-          </Button>{" "}
-          to get help with bugs and questions.
+          We are sorry for the inconvenience. Please refresh the page and try
+          again.
         </p>
       </div>
 

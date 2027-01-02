@@ -39,7 +39,6 @@ import {
 import { renderScoreTooltipValue } from "@/lib/feedback-scores";
 import { calculateIntervalConfig } from "@/v2/pages-shared/traces/MetricDateRangeSelect/utils";
 import { DEFAULT_DATE_PRESET } from "@/v2/pages-shared/traces/MetricDateRangeSelect/constants";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { BREAKDOWN_FIELD } from "@/types/dashboard";
 import {
   BREAKDOWN_GROUP_NAMES,
@@ -354,12 +353,6 @@ const ProjectMetricsWidget: React.FunctionComponent<
         <DashboardWidget.EmptyState
           title="Track quality over time"
           message="Add feedback scores to your traces to monitor quality trends. Use the SDK, the UI, or set up online scoring rules to get started."
-          action={
-            <DashboardWidget.EmptyState.DocsLink
-              label="Learn how to add scores"
-              href={buildDocsUrl("/tracing/advanced/annotate_traces")}
-            />
-          }
         />
       );
     }
@@ -368,12 +361,6 @@ const ProjectMetricsWidget: React.FunctionComponent<
         <DashboardWidget.EmptyState
           title="Track thread quality over time"
           message="Add feedback scores to your threads to monitor conversation quality trends. First, group traces into threads, then annotate them via the SDK, the UI, or online scoring rules."
-          action={
-            <DashboardWidget.EmptyState.DocsLink
-              label="Learn how to add scores"
-              href={buildDocsUrl("/tracing/advanced/annotate_traces")}
-            />
-          }
         />
       );
     }
@@ -385,12 +372,6 @@ const ProjectMetricsWidget: React.FunctionComponent<
         <DashboardWidget.EmptyState
           title="Monitor conversations end-to-end"
           message="Group related traces into threads by passing a thread_id to track multi-turn conversations and agent sessions."
-          action={
-            <DashboardWidget.EmptyState.DocsLink
-              label="Learn how to track threads"
-              href={buildDocsUrl("/tracing/advanced/log_chat_conversations")}
-            />
-          }
         />
       );
     }

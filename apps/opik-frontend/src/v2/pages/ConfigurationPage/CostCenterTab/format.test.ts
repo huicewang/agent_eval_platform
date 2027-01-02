@@ -29,7 +29,9 @@ describe("providerIconOf", () => {
 
 describe("typeDescriptionOf", () => {
   it("describes each type, names the row that prices a default, and leaves a newer type to its label", () => {
-    expect(typeDescriptionOf({ type: "default" })).toBe("Opik's public price");
+    expect(typeDescriptionOf({ type: "default" })).toBe(
+      "但问智测's public price",
+    );
     expect(
       typeDescriptionOf({
         type: "override",
@@ -41,10 +43,10 @@ describe("typeDescriptionOf", () => {
         },
       }),
     ).toBe(
-      "Your price, used instead of Opik's (input $2.50, output $10.00 per 1M tokens)",
+      "Your price, used instead of 但问智测's (input $2.50, output $10.00 per 1M tokens)",
     );
     expect(typeDescriptionOf({ type: "custom" })).toBe(
-      "A model Opik has no price for, priced by your organization",
+      "A model 但问智测 has no price for, priced by your organization",
     );
     expect(
       typeDescriptionOf({
@@ -79,6 +81,6 @@ describe("priceFromLabelOf", () => {
     ).toBe("Custom");
     expect(priceFromLabelOf({ type: "alias" })).toBe("Custom");
     expect(priceFromLabelOf({ type: "override" })).toBe("Custom");
-    expect(priceFromLabelOf({ type: "default" })).toBe("Opik");
+    expect(priceFromLabelOf({ type: "default" })).toBe("但问智测");
   });
 });

@@ -72,7 +72,7 @@ describe("TraceCostBreakdown unpriced spans", () => {
       section.getAllByRole("listitem").map((item) => item.textContent),
     ).toEqual([
       "stg-test-unknown-xyz (acme)",
-      "gpt-4o (no provider, so Opik can't look up a built-in price)",
+      "gpt-4o (no provider, so 但问智测 can't look up a built-in price)",
     ]);
   });
 
@@ -86,7 +86,7 @@ describe("TraceCostBreakdown unpriced spans", () => {
     const section = within(unpricedSection()!);
     expect(
       section.getByText(
-        "2 LLM spans have no price: stg-test-unknown-xyz (no provider, so Opik can't look up a built-in price).",
+        "2 LLM spans have no price: stg-test-unknown-xyz (no provider, so 但问智测 can't look up a built-in price).",
       ),
     ).toBeTruthy();
     expect(section.queryByRole("listitem")).toBeNull();

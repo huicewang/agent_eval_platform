@@ -1,18 +1,9 @@
 import React, { useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import {
-  Mail,
-  ArrowUpRight,
-  Zap,
-  Bot,
-  Puzzle,
-  Loader2,
-  Check,
-} from "lucide-react";
+import { Mail, Zap, Bot, Puzzle, Loader2, Check } from "lucide-react";
 import { z } from "zod";
 import { Button } from "@/ui/button";
 import { Input } from "@/ui/input";
-import { buildDocsUrl } from "@/lib/utils";
 import useSendOnboardingEmailMutation from "@/hooks/useSendOnboardingEmailMutation";
 import { trackEvent, OpikEvent } from "@/lib/analytics/tracking";
 import { ConnectIllustration } from "./illustrations";
@@ -120,10 +111,10 @@ const ConnectStep: React.FC<ConnectStepProps> = ({
           Ready to connect your app?
         </h1>
         <p className="slide-fade-right pb-2 text-sm text-muted-slate [animation-delay:150ms]">
-          Continue on desktop to start sending traces to Opik.{" "}
+          Continue on desktop to start sending traces to 但问智测.{" "}
           {isAvailable
             ? "We'll email you everything you need to get started."
-            : "Check out our quickstart guide for everything you need to get started."}
+            : "Everything you need to get started will be waiting for you there."}
         </p>
       </div>
 
@@ -185,43 +176,8 @@ const ConnectStep: React.FC<ConnectStepProps> = ({
               </span>
             </Button>
           </form>
-
-          <div className="flex items-center gap-1.5 py-0.5 opacity-60">
-            <div className="h-px flex-1 bg-border" />
-            <span className="text-[8px] leading-[10px] text-muted-slate">
-              OR
-            </span>
-            <div className="h-px flex-1 bg-border" />
-          </div>
-
-          <Button variant="outline" size="lg" asChild>
-            <a
-              href={buildDocsUrl("/quickstart")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="gap-1.5"
-            >
-              Open docs
-              <ArrowUpRight className="size-4" />
-            </a>
-          </Button>
         </div>
-      ) : (
-        <Button
-          size="lg"
-          className="slide-fade-right gap-1.5 [animation-delay:200ms]"
-          asChild
-        >
-          <a
-            href={buildDocsUrl("/quickstart")}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Quickstart guide
-            <ArrowUpRight className="size-4" />
-          </a>
-        </Button>
-      )}
+      ) : null}
 
       <div className="flex flex-col gap-1.5 pt-4">
         <p className="slide-fade-right text-sm font-medium leading-[18px] text-foreground [animation-delay:300ms]">

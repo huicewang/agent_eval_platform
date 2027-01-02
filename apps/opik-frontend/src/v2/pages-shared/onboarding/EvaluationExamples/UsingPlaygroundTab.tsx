@@ -3,7 +3,6 @@ import { SheetClose } from "@/ui/sheet";
 import useAppStore, { useActiveProjectId } from "@/store/AppStore";
 import { Link } from "@tanstack/react-router";
 import evaluationGifUrl from "/images/playground_evaluation.gif";
-import { buildDocsUrl } from "@/v2/lib/utils";
 const UsingPlaygroundTab = () => {
   const workspaceName = useAppStore((state) => state.activeWorkspaceName);
   const activeProjectId = useActiveProjectId();
@@ -12,7 +11,7 @@ const UsingPlaygroundTab = () => {
     <div className="flex flex-col gap-6 rounded-md border bg-background p-6">
       <div className="comet-body-s">
         <div className="pt-1">
-          You can run prompt evaluations from the Opik platform using the
+          You can run prompt evaluations from the 但问智测 platform using the
           Playground. This allows you to test different prompts on any test
           suites available in the platform.
         </div>
@@ -20,23 +19,8 @@ const UsingPlaygroundTab = () => {
         <img className="my-5 block" src={evaluationGifUrl} />
 
         <div className="pb-1">
-          You can learn more about running evaluations in the playground in the{" "}
-          <Button
-            size="sm"
-            variant="link"
-            className="inline-flex h-auto px-0"
-            asChild
-          >
-            <a
-              href={buildDocsUrl(
-                "/development/playground#running-experiments-in-the-playground",
-              )}
-              target="_blank"
-              rel="noreferrer"
-            >
-              documentation guide.
-            </a>
-          </Button>
+          You can run these evaluations in the playground and iterate on your
+          prompts there.
         </div>
         <div className="pt-2">
           You can get started today by navigating to the{" "}
@@ -57,7 +41,7 @@ const UsingPlaygroundTab = () => {
           </SheetClose>{" "}
           From there, you can add prompts with variables in the format{" "}
           <span className="text-emerald-500">{`{{ variable_name }}`}</span> and
-          evaluate them against your Opik test suites.
+          evaluate them against your 但问智测 test suites.
         </div>
       </div>
     </div>

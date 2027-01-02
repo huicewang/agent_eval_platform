@@ -1,10 +1,9 @@
 import React from "react";
-import { ArrowUpRight, Coins, Eye, Play } from "lucide-react";
+import { Coins, Eye, Play } from "lucide-react";
 import { Button } from "@/ui/button";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
 import usePluginsStore from "@/store/PluginsStore";
-import { DIAGNOSTICS_DOCS_URL } from "@/v2/pages/SignalsPage/helpers";
 import sampleIssuesLightUrl from "/images/diagnostics-sample-issues-light.svg";
 import sampleIssuesDarkUrl from "/images/diagnostics-sample-issues-dark.svg";
 
@@ -37,15 +36,6 @@ const DiagnosticsEmptyState: React.FC<DiagnosticsEmptyStateProps> = ({
   const reached = Math.min(traceCount, TRACE_THRESHOLD);
   const progress = (reached / TRACE_THRESHOLD) * 100;
 
-  const docsButton = (
-    <Button variant="outline" size="sm" asChild>
-      <a href={DIAGNOSTICS_DOCS_URL} target="_blank" rel="noopener noreferrer">
-        Read docs
-        <ArrowUpRight className="ml-1.5 size-3.5" />
-      </a>
-    </Button>
-  );
-
   const limitedAccessPanel = (
     <div className="flex w-full flex-col gap-3 rounded-lg bg-muted p-4">
       <div className="flex gap-2">
@@ -55,15 +45,6 @@ const DiagnosticsEmptyState: React.FC<DiagnosticsEmptyStateProps> = ({
           write access — findings will appear here once someone runs one.
         </p>
       </div>
-      <a
-        href={DIAGNOSTICS_DOCS_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="comet-body-xs ml-6 flex w-fit items-center gap-1 text-foreground-secondary underline underline-offset-4"
-      >
-        View docs
-        <ArrowUpRight className="size-3.5" />
-      </a>
     </div>
   );
 
@@ -74,11 +55,11 @@ const DiagnosticsEmptyState: React.FC<DiagnosticsEmptyStateProps> = ({
       </span>
       <div className="flex min-w-0 flex-1 flex-col gap-1">
         <span className="comet-body-s-accented mb-0.5 text-foreground-secondary">
-          Add Ollie credits to run diagnostics
+          Add AI credits to run diagnostics
         </span>
         <p className="comet-body-xs text-muted-slate">
-          You need Ollie credits to run a diagnostic. Ollie credits are shared
-          across AI features in Opik — a workspace admin can add more.
+          You need AI credits to run a diagnostic. AI credits are shared across
+          AI features in 但问智测 — a workspace admin can add more.
         </p>
         {BillingLink && (
           <div className="pt-1">
@@ -141,8 +122,6 @@ const DiagnosticsEmptyState: React.FC<DiagnosticsEmptyStateProps> = ({
                 ? `You've reached ${TRACE_THRESHOLD} traces. Your first diagnostic will start automatically within the next few minutes, for free.`
                 : `Diagnostics run best on ${TRACE_THRESHOLD}+ traces. Once you reach ${TRACE_THRESHOLD}, your first diagnostic will run automatically for free.`}
             </p>
-
-            {docsButton}
           </>
         ) : !canRunDiagnostics ? (
           limitedAccessPanel

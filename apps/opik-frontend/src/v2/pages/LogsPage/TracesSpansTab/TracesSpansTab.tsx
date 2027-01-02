@@ -11,7 +11,6 @@ import {
   ColumnSort,
   RowSelectionState,
 } from "@tanstack/react-table";
-import { ExternalLink } from "lucide-react";
 import findIndex from "lodash/findIndex";
 import isObject from "lodash/isObject";
 import isNumber from "lodash/isNumber";
@@ -79,7 +78,6 @@ import {
 import { BaseTraceData, Span, Trace, LOGS_SOURCE } from "@/types/traces";
 import { convertColumnDataToColumn, migrateSelectedColumns } from "@/lib/table";
 import { getJSONPaths } from "@/lib/utils";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import {
   generateSelectColumDef,
   PAGE_BODY_SELECT_COLUMN_SIZE,
@@ -1637,15 +1635,6 @@ export const TracesSpansTab: React.FC<TracesSpansTabProps> = ({
               >
                 Quickstart guide
               </button>
-              <a
-                href={buildDocsUrl("/tracing/advanced/log_traces")}
-                target="_blank"
-                rel="noreferrer"
-                className="comet-body-s inline-flex items-center gap-1 underline underline-offset-4 hover:text-primary"
-              >
-                View docs
-                <ExternalLink className="size-3" />
-              </a>
             </div>
           </DataTableEmptyContent>
         }

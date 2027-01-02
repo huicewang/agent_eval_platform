@@ -111,7 +111,7 @@ const INSTALL_OPIK_PRICE_SKILL_COMMAND =
   "npx skills add comet-ml/opik-skills --skill opik-price";
 
 const ASK =
-  "Upload the model prices in ./acme-llm-contract.xlsx to my Opik organization. Show me what will change and any errors, then ask me to confirm before saving.";
+  "Upload the model prices in ./acme-llm-contract.xlsx to my 但问智测 organization. Show me what will change and any errors, then ask me to confirm before saving.";
 
 const SKILL_STEPS = [
   "maps your columns to model, provider, prices in their original units, and notes;",
@@ -363,7 +363,7 @@ const BatchUpdateDrawer: React.FC<BatchUpdateDrawerProps> = ({
                 Upload or paste JSON or CSV
               </TabsTrigger>
               <TabsTrigger value="skill" variant="segmented-primary">
-                Use the Opik skill
+                Use the 但问智测 skill
               </TabsTrigger>
             </TabsList>
             <TabsContent value="upload" className="mt-4 space-y-3">
@@ -529,7 +529,8 @@ const BatchUpdateDrawer: React.FC<BatchUpdateDrawerProps> = ({
                       code={INSTALL_OPIK_PRICE_SKILL_COMMAND}
                     />
                     <p className="comet-body-xs text-muted-slate">
-                      The skill needs an Opik API key of an organization admin.
+                      The skill needs a 但问智测 API key of an organization
+                      admin.
                     </p>
                   </div>
                 </TimelineStep>

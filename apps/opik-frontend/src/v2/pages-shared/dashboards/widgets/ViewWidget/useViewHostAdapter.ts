@@ -31,7 +31,8 @@ const INPUT_ERRORS: Record<number, { title: string; message: string }> = {
   },
   404: {
     title: "Data not found",
-    message: "This view's data was not found. Ask Ollie to create it again",
+    message:
+      "This view's data was not found. Ask the AI assistant to create it again",
   },
   501: {
     title: "Charts unavailable",

@@ -1,8 +1,7 @@
 import React from "react";
-import { Book, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 import noDataRulesImageUrl from "/images/no-data-rules.png";
 import { Button } from "@/ui/button";
-import { buildDocsUrl } from "@/v2/lib/utils";
 type NoDataWrapperProps = {
   title: string;
   description: string;
@@ -34,16 +33,6 @@ const NoRulesPage: React.FC<NoRulesPageProps> = ({
       className={className}
       buttons={
         <>
-          <Button variant="secondary" asChild>
-            <a
-              href={buildDocsUrl("/production/online-evaluation/rules")}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Book className="mr-2 size-4"></Book>
-              Read documentation
-            </a>
-          </Button>
           {openModal && (
             <Button onClick={openModal}>
               <Plus className="mr-2 size-4" />

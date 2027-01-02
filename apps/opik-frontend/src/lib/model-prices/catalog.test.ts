@@ -157,7 +157,7 @@ describe("catalogTypeLabel", () => {
   it("names a built-in price Opik and anything the organization saved Custom, and a type a newer backend adds by its own name", () => {
     expect(
       ["default", "override", "custom", "alias"].map(catalogTypeLabel),
-    ).toEqual(["Opik", "Custom", "Custom", "Custom"]);
+    ).toEqual(["但问智测", "Custom", "Custom", "Custom"]);
     expect(catalogTypeLabel("shared")).toBe("Shared");
   });
 });
@@ -570,7 +570,7 @@ describe("filtering and sorting the catalog", () => {
       models(filterCatalog(priced, { filters: [is("type", "Your price")] })),
     ).toEqual(["gpt-4o-mini", "gpt-4o-mini-2024-07-18"]);
     expect(
-      models(filterCatalog(priced, { filters: [is("type", "Opik")] })),
+      models(filterCatalog(priced, { filters: [is("type", "但问智测")] })),
     ).toEqual(["gpt-4o"]);
   });
 

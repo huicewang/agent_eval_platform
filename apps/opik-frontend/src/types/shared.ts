@@ -81,7 +81,6 @@ export type Explainer = {
   title?: string;
   type?: explainerType;
   description: string;
-  docLink?: string;
 };
 
 export type HeaderIconType =

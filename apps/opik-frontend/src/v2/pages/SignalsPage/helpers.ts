@@ -1,13 +1,10 @@
 import { CircleCheck, LucideIcon, ThumbsDown } from "lucide-react";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import {
   AGENT_INSIGHTS_ISSUE_SEVERITY,
   AGENT_INSIGHTS_ISSUE_STATUS,
   AgentInsightsIssue,
   AgentInsightsJob,
 } from "@/types/signals";
-
-export const DIAGNOSTICS_DOCS_URL = buildDocsUrl("/tracing/diagnostics");
 
 // How each closed status is shown wherever it appears (close dialog, list, tabs).
 export const CLOSED_STATUS_META: Record<

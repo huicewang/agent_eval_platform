@@ -7,7 +7,6 @@ import { DashboardWidget as DashboardWidgetType } from "@/types/dashboard";
 import ViewWidget from "./ViewWidget";
 
 vi.mock("@/api/views/useViewVersion");
-vi.mock("@/icons/ollie-owl.svg?react", () => ({ default: () => null }));
 const adapterState = vi.hoisted(() => ({
   current: { computedAt: 1, isFetching: false, inputError: null } as {
     computedAt: number | null;

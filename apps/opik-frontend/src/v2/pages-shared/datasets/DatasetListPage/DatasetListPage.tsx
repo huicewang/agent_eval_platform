@@ -47,7 +47,6 @@ import IdCell from "@/shared/DataTableCells/IdCell";
 import ListCell from "@/shared/DataTableCells/ListCell";
 import { usePermissions } from "@/contexts/PermissionsContext";
 import useIsDatasetExportEnabled from "@/hooks/useIsDatasetExportEnabled";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { Filter } from "@/types/filters";
 import emptyTestSuitesLightUrl from "/images/empty-test-suites-light.svg";
 import emptyTestSuitesDarkUrl from "/images/empty-test-suites-dark.svg";
@@ -59,7 +58,6 @@ type DatasetListPageProps = {
 const TYPE_CONFIG = {
   dataset: {
     title: "Datasets",
-    docsUrl: "/evaluation/advanced/manage_datasets",
     entityName: "datasets",
     createButtonText: "Create dataset",
     noDataText: "There are no datasets yet",
@@ -83,8 +81,6 @@ const TYPE_CONFIG = {
   },
   test_suite: {
     title: "Test suites",
-    // TODO: replace with test suites documentation URL once it exists
-    docsUrl: "/evaluation/advanced/manage_datasets",
     entityName: "test suites",
     createButtonText: "Create test suite",
     noDataText: "There are no test suites yet",
@@ -447,7 +443,6 @@ const DatasetListPage: React.FunctionComponent<DatasetListPageProps> = ({
           description={config.emptyStateDescription}
           canCreate={canCreateDatasets}
           onSelect={handleCreateClick}
-          docsUrl={buildDocsUrl(config.docsUrl)}
         />
       ) : (
         <>

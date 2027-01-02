@@ -1,21 +1,16 @@
 import React, { useCallback } from "react";
-import { ArrowUpRight } from "lucide-react";
 
 import ResizableSidePanel from "@/shared/ResizableSidePanel/ResizableSidePanel";
 import ResizableSidePanelTopBar from "@/shared/ResizableSidePanel/ResizableSidePanelTopBar";
 import Loader from "@/shared/Loader/Loader";
-import { Button } from "@/ui/button";
 import {
   EVALUATORS_RULE_SCOPE,
   EvaluatorsRule,
   UI_EVALUATORS_RULE_TYPE,
 } from "@/types/automations";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import RuleEditorForm from "@/v2/pages-shared/automations/RuleEditorPanel/RuleEditorForm";
 import useRuleDefaultModel from "@/v2/pages-shared/automations/RuleEditorPanel/useRuleDefaultModel";
 import { getRuleUIType } from "@/v2/pages-shared/automations/RuleEditorPanel/helpers";
-
-const RULES_DOCS_LINK = buildDocsUrl("/production/online-evaluation/rules");
 
 const TITLE_BY_RULE_TYPE: Record<UI_EVALUATORS_RULE_TYPE, string> = {
   [UI_EVALUATORS_RULE_TYPE.llm_judge]: "New LLM-as-a-Judge",
@@ -65,19 +60,7 @@ const RuleEditorPanel: React.FC<RuleEditorPanelProps> = ({
           variant="form"
           title={rule && isEdit ? rule.name : TITLE_BY_RULE_TYPE[ruleType]}
           onClose={handleClose}
-        >
-          <Button
-            variant="outline"
-            size="2xs"
-            className="rounded-[4px]"
-            asChild
-          >
-            <a href={RULES_DOCS_LINK} target="_blank" rel="noreferrer">
-              Docs
-              <ArrowUpRight className="ml-1 size-3" />
-            </a>
-          </Button>
-        </ResizableSidePanelTopBar>
+        />
       }
     >
       {isReady || ruleType === UI_EVALUATORS_RULE_TYPE.python_code ? (

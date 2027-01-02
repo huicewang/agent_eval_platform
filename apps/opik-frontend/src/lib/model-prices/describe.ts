@@ -38,7 +38,7 @@ export const describeRemoval = (
 ) =>
   [
     fallsBackToBuiltIn
-      ? "Spans saved after this use Opik's built-in price for this model."
+      ? "Spans saved after this use 但问智测's built-in price for this model."
       : "Spans saved after this won't have a price for this model.",
     hasCustomRates ? "Its custom rates are removed too." : "",
     "Spans already saved keep their cost.",
@@ -79,7 +79,7 @@ export const describePrices = (
   const rates = (editable.custom_rates ?? []).map((rate) =>
     describeRate(rate, fields),
   );
-  // Tokens then bill at Opik's built-in price, or nothing for a model it has no price for.
+  // Tokens then bill at 但问智测's built-in price, or nothing for a model it has no price for.
   if (!parts.length && rates.length)
     parts.push("built-in token prices, if any");
   parts.push(...rates);

@@ -1,8 +1,7 @@
 import { Button } from "@/ui/button";
-import { Book, PenLine } from "lucide-react";
+import { PenLine } from "lucide-react";
 import React from "react";
 import { usePermissions } from "@/contexts/PermissionsContext";
-import { buildDocsUrl } from "@/v2/lib/utils";
 const entityCopy = {
   thread: "threads",
   trace: "traces/LLM calls",
@@ -21,17 +20,6 @@ const FeedbackScoreTableNoData: React.FC<FeedbackScoreTableNoDataProps> = ({
   const {
     permissions: { canUpdateOnlineEvaluationRules, canAnnotateTraceSpanThread },
   } = usePermissions();
-
-  const evaluationDocsLink = buildDocsUrl(
-    entityType === "experiment"
-      ? "/evaluation/overview"
-      : "/production/online-evaluation/rules",
-  );
-
-  const evaluationDocsLabel =
-    entityType === "experiment"
-      ? "Learn about experiment scoring"
-      : "Learn about online evaluation";
 
   const getDescription = () => {
     if (entityType === "experiment") {
@@ -71,19 +59,6 @@ const FeedbackScoreTableNoData: React.FC<FeedbackScoreTableNoDataProps> = ({
               <Button variant="outline" size="sm" onClick={onAddHumanReview}>
                 <PenLine className="mr-2 size-4" />
                 Add human review
-              </Button>
-            )}
-            {(entityType === "experiment" ||
-              canUpdateOnlineEvaluationRules) && (
-              <Button variant="secondary" size="sm" asChild>
-                <a
-                  href={evaluationDocsLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Book className="mr-2 size-4" />
-                  {evaluationDocsLabel}
-                </a>
               </Button>
             )}
           </div>

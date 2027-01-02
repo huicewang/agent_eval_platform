@@ -36,7 +36,7 @@ import {
   toAutomationFilters,
 } from "@/v2/pages-shared/annotation-queues/automationFilters";
 import { Switch } from "@/ui/switch";
-import { ArrowUpRight, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import AnnotatorViewCard from "./AnnotatorView/AnnotatorViewCard";
 import AnnotatorViewPreviewPage from "./AnnotatorView/AnnotatorViewPreviewPage";
 import useAnnotatorViewEditor from "./AnnotatorView/useAnnotatorViewEditor";
@@ -55,12 +55,9 @@ import { DEFAULT_LOCK_TIMEOUT_SECONDS } from "@/lib/annotation-queues";
 import { Separator } from "@/ui/separator";
 import { Description } from "@/ui/description";
 import ExplainerIcon from "@/shared/ExplainerIcon/ExplainerIcon";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { usePermissions } from "@/contexts/PermissionsContext";
 
 const DEFAULT_AUTOMATION_MAX_ITEMS = 1000;
-
-const QUEUE_DOCS_LINK = buildDocsUrl("/evaluation/advanced/annotation_queues");
 
 const LABEL_CLASS = "px-0.5 pb-0.5";
 
@@ -520,19 +517,7 @@ const AddEditAnnotationQueueDialog: React.FunctionComponent<
                 title
               )
             }
-          >
-            <Button
-              variant="outline"
-              size="2xs"
-              className="rounded-[4px]"
-              asChild
-            >
-              <a href={QUEUE_DOCS_LINK} target="_blank" rel="noreferrer">
-                Docs
-                <ArrowUpRight className="ml-1 size-3" />
-              </a>
-            </Button>
-          </SheetTopBar>
+          />
         }
       >
         {page === "preview" && (

@@ -1,11 +1,10 @@
 import React, { useEffect, useMemo, useState } from "react";
 import useLocalStorageState from "use-local-storage-state";
-import { ArrowLeft, ArrowRight, BookOpen, Undo2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Undo2 } from "lucide-react";
 import { Button } from "@/ui/button";
 import { useIsFeatureEnabled } from "@/contexts/feature-toggles-provider";
 import { FeatureToggleKeys } from "@/types/feature-toggles";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/ui/tabs";
-import Slack from "@/icons/slack.svg?react";
 import usePluginsStore from "@/store/PluginsStore";
 import { useUserApiKeyState } from "@/api/auth/useUserApiKey";
 import { Skeleton } from "@/ui/skeleton";
@@ -31,7 +30,6 @@ import ManualIntegrationDetail from "./ManualIntegrationDetail";
 import ShowDemoProjectButton from "./ShowDemoProjectButton";
 import CopyApiKeyButton from "./CopyApiKeyButton";
 import { INTEGRATIONS } from "@/constants/integrations";
-import { SLACK_LINK } from "@/v2/pages-shared/onboarding/IntegrationExplorer/components/HelpLinks";
 
 const FIRST_TRACE_TRACKED_KEY = "agent-onboarding-first-trace-tracked";
 
@@ -220,48 +218,19 @@ const ConnectAgentStep: React.FC = () => {
         }
         showFooterSeparator
         footer={
-          <div className="flex w-full flex-col gap-3">
-            <div className="flex flex-col gap-1">
-              <span className="comet-body-xs-accented">Need some help?</span>
-              <span className="comet-body-xs text-muted-slate">
-                Get help from your team or ours. Choose the option that works
-                best for you.
-              </span>
+          InviteDevButton ? (
+            <div className="flex w-full flex-col gap-3">
+              <div className="flex flex-col gap-1">
+                <span className="comet-body-xs-accented">Need some help?</span>
+                <span className="comet-body-xs text-muted-slate">
+                  Get help from your team.
+                </span>
+              </div>
+              <div className="flex gap-2.5">
+                <InviteDevButton size="2xs" />
+              </div>
             </div>
-            <div className="flex gap-2.5">
-              {InviteDevButton && <InviteDevButton size="2xs" />}
-              <Button
-                variant="outline"
-                size="2xs"
-                className="flex-1"
-                asChild
-                id="onboarding-slack"
-                data-fs-element="OnboardingSlack"
-              >
-                <a href={SLACK_LINK} target="_blank" rel="noopener noreferrer">
-                  <Slack className="mr-1.5 size-3" />
-                  Get help in Slack
-                </a>
-              </Button>
-              <Button
-                variant="outline"
-                size="2xs"
-                className="flex-1"
-                asChild
-                id="onboarding-integration-docs"
-                data-fs-element="OnboardingIntegrationDocs"
-              >
-                <a
-                  href={selectedIntegration.docsLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <BookOpen className="mr-1.5 size-3" />
-                  Read the docs
-                </a>
-              </Button>
-            </div>
-          </div>
+          ) : undefined
         }
       >
         <ManualIntegrationDetail integration={selectedIntegration} />
@@ -271,7 +240,7 @@ const ConnectAgentStep: React.FC = () => {
 
   return (
     <AgentOnboardingCard
-      title={`Set up Opik for ${agentName}`}
+      title={`Set up 但问智测 for ${agentName}`}
       description="Let your coding agent add tracing, or set it up yourself."
       headerAction={<CopyApiKeyButton location="header" />}
       showFooterSeparator
@@ -293,7 +262,7 @@ const ConnectAgentStep: React.FC = () => {
               id="onboarding-step2-view-traces"
               data-fs-element="onboarding-step2-view-traces"
             >
-              Explore Opik
+              Explore 但问智测
               <ArrowRight className="size-3.5" />
             </Button>
           ) : (

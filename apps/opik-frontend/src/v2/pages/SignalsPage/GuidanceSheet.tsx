@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/ui/button";
 import { Sheet, SheetContent, SheetTopBar } from "@/ui/sheet";
 import { Label } from "@/ui/label";
@@ -12,7 +11,6 @@ import {
 } from "@/ui/button-with-dropdown";
 import { AgentInsightsJob } from "@/types/signals";
 import { formatDate } from "@/lib/date";
-import { DIAGNOSTICS_DOCS_URL } from "@/v2/pages/SignalsPage/helpers";
 import useUpdateAgentInsightsGuidanceMutation from "@/api/signals/useUpdateAgentInsightsGuidanceMutation";
 import ConfirmDialog from "@/shared/ConfirmDialog/ConfirmDialog";
 import { useConfirmAction } from "@/shared/ConfirmDialog/useConfirmAction";
@@ -126,18 +124,7 @@ const GuidanceSheet: React.FC<GuidanceSheetProps> = ({
                 Diagnostics guidance
               </span>
             }
-          >
-            <Button variant="outline" size="2xs" asChild>
-              <a
-                href={DIAGNOSTICS_DOCS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Docs
-                <ArrowUpRight className="ml-1 size-3" />
-              </a>
-            </Button>
-          </SheetTopBar>
+          />
         }
       >
         <div className="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto px-5 pb-3 pt-5">

@@ -14,8 +14,8 @@ import { illustrationUrlsByTheme } from "./illustrations";
 import "./animations.css";
 
 const STEP_CONFIG = [
-  { nextLabel: "See Opik in action" },
-  { nextLabel: "Let Opik recommend fixes" },
+  { nextLabel: "See 但问智测 in action" },
+  { nextLabel: "Let 但问智测 recommend fixes" },
   { nextLabel: "Start sending traces" },
   { nextLabel: "Explore the platform", nextVariant: "outline" as const },
 ];

@@ -7,14 +7,12 @@ import React, {
 } from "react";
 import { Link } from "@tanstack/react-router";
 import { useQueryClient } from "@tanstack/react-query";
-import { ArrowUpRight, ShieldCheck } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 
-import { Button } from "@/ui/button";
 import { Description } from "@/ui/description";
 import { Separator } from "@/ui/separator";
 import { Tag } from "@/ui/tag";
 import { formatDate } from "@/lib/date";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { useActiveWorkspaceName } from "@/store/AppStore";
 import { usePermissions } from "@/contexts/PermissionsContext";
 import TooltipWrapper from "@/shared/TooltipWrapper/TooltipWrapper";
@@ -41,8 +39,6 @@ import {
   GUARDRAILS_POLICY_PARAM,
   GUARDRAILS_TABS,
 } from "@/v2/constants/guardrails";
-
-const DOCS_URL = buildDocsUrl("/guardrails/guardrails");
 
 type GuardrailModelPanelProps = {
   model: GuardrailModel;
@@ -115,14 +111,7 @@ const GuardrailModelPanel: React.FunctionComponent<
           variant="form"
           title={<span className="comet-body-s-accented">{model.name}</span>}
           onClose={handleClose}
-        >
-          <Button variant="outline" size="2xs" asChild>
-            <a href={DOCS_URL} target="_blank" rel="noopener noreferrer">
-              Docs
-              <ArrowUpRight className="ml-1 size-3 shrink-0" />
-            </a>
-          </Button>
-        </ResizableSidePanelTopBar>
+        />
       }
     >
       <div className="flex size-full flex-col">

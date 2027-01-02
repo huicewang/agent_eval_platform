@@ -60,7 +60,7 @@ vi.mock("@tanstack/react-router", () => ({
 
 const LABEL = "Add a price in the Cost center";
 const ADMIN_TEXT =
-  "An organization admin can add a price in Admin → Organization → Opik cost center.";
+  "An organization admin can add a price in Admin → Organization → 但问智测 cost center.";
 
 const insideComet = (role: ORGANIZATION_ROLE_TYPE) => {
   plugin.CollaboratorsTab = () => null;

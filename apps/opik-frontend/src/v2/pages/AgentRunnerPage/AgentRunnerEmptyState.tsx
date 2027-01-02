@@ -1,7 +1,4 @@
 import React from "react";
-import { ExternalLink } from "lucide-react";
-
-import { buildDocsUrl } from "@/v2/lib/utils";
 import TimelineStep from "@/shared/TimelineStep/TimelineStep";
 import CodeSnippet from "@/shared/CodeSnippet/CodeSnippet";
 import AgentSandboxFlowDiagram from "./AgentSandboxFlowDiagram";
@@ -44,7 +41,7 @@ const AgentRunnerEmptyState: React.FC = () => {
           <h2 className="comet-title-m">Connect your agent</h2>
         </div>
         <p className="comet-body-s mb-8 text-muted-slate">
-          Link your agent to Opik to start using the Agent playground and
+          Link your agent to 但问智测 to start using the Agent playground and
           improve performance.
         </p>
 
@@ -57,10 +54,10 @@ const AgentRunnerEmptyState: React.FC = () => {
               <p className="comet-body-xs text-muted-slate">
                 Add{" "}
                 <code className="font-code">@opik.track(entrypoint=True)</code>{" "}
-                to your agent&apos;s main function so Opik can detect and
+                to your agent&apos;s main function so 但问智测 can detect and
                 register it. You can also run{" "}
-                <code className="font-code">/instrument</code> in the Ollie
-                sidebar to auto-instrument your agent.
+                <code className="font-code">/instrument</code> in the AI
+                assistant sidebar to auto-instrument your agent.
               </p>
               <Tabs defaultValue="python">
                 <TabsList variant="underline">
@@ -93,8 +90,8 @@ const AgentRunnerEmptyState: React.FC = () => {
                 Run the connection command
               </h4>
               <p className="comet-body-xs text-muted-slate">
-                Install and run the Opik connector in your terminal (works with
-                Claude Code, Codex, Cursor, Windsurf, and more):
+                Install and run the 但问智测 connector in your terminal (works
+                with Claude Code, Codex, Cursor, Windsurf, and more):
               </p>
               <CodeSnippet title="Terminal" code={command} />
             </div>
@@ -108,21 +105,6 @@ const AgentRunnerEmptyState: React.FC = () => {
               <p className="comet-body-xs text-muted-slate">
                 We&apos;ll automatically detect your agent once it&apos;s
                 connected.
-              </p>
-              <p className="comet-body-xs text-muted-slate">
-                Trouble connecting?{" "}
-                <a
-                  href={buildDocsUrl(
-                    "/development/agent-playground",
-                    "#troubleshooting",
-                  )}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1 underline hover:text-foreground"
-                >
-                  Check troubleshooting
-                  <ExternalLink className="size-3" />
-                </a>
               </p>
             </div>
           </TimelineStep>

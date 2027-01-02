@@ -15,7 +15,6 @@ import { Separator } from "@/ui/separator";
 import useAppStore from "@/store/AppStore";
 import NoData from "@/shared/NoData/NoData";
 import PageEmptyState from "@/shared/PageEmptyState/PageEmptyState";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import emptyAlertsLightUrl from "/images/empty-alerts-light.svg";
 import emptyAlertsDarkUrl from "/images/empty-alerts-dark.svg";
 import DataTable from "@/shared/DataTable/DataTable";
@@ -57,8 +56,6 @@ import GuardrailPolicyRowActionsCell from "@/v2/pages/GuardrailsPage/GuardrailPo
 import useOpenedEntityFromUrl from "@/v2/pages/GuardrailsPage/useOpenedEntityFromUrl";
 import GuardrailPolicyPanel from "@/v2/pages-shared/guardrails/GuardrailPolicyPanel/GuardrailPolicyPanel";
 import { usePermissions } from "@/contexts/PermissionsContext";
-
-const DOCS_URL = buildDocsUrl("/guardrails/guardrails");
 
 const SELECTED_COLUMNS_KEY = "guardrail-policies-selected-columns";
 const COLUMNS_WIDTH_KEY = "guardrail-policies-columns-width";
@@ -386,7 +383,6 @@ const PoliciesTab: React.FunctionComponent = () => {
             primaryActionLabel: "Create your first policy",
             onPrimaryAction: handleCreateClick,
           })}
-          docsUrl={DOCS_URL}
         />
       ) : (
         <>

@@ -1,5 +1,5 @@
 import React from "react";
-import { ExternalLink, Info, X } from "lucide-react";
+import { Info, X } from "lucide-react";
 
 import { Alert, AlertDescription, AlertTitle } from "@/ui/alert";
 import { Button } from "@/ui/button";
@@ -17,7 +17,6 @@ const ExplainerCallout: React.FC<ExplainerCalloutProps> = ({
   id,
   title,
   description,
-  docLink,
   className,
   Icon = Info,
   isDismissable = true,
@@ -39,17 +38,7 @@ const ExplainerCallout: React.FC<ExplainerCalloutProps> = ({
     >
       <Icon />
       {title && <AlertTitle size="sm">{title}</AlertTitle>}
-      <AlertDescription size="sm">
-        {description}
-        {docLink && (
-          <Button variant="link" size="3xs" asChild>
-            <a href={docLink} target="_blank" rel="noreferrer">
-              Read more
-              <ExternalLink className="ml-0.5 size-3 shrink-0" />
-            </a>
-          </Button>
-        )}
-      </AlertDescription>
+      <AlertDescription size="sm">{description}</AlertDescription>
       {isDismissable && (
         <Button
           variant="minimal"

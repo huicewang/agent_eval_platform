@@ -6,10 +6,8 @@ import { AIProviderFormType } from "@/v2/pages-shared/llm/ManageAIProviderDialog
 import get from "lodash/get";
 import { FormControl, FormField, FormItem, FormMessage } from "@/ui/form";
 import { cn } from "@/lib/utils";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { Input } from "@/ui/input";
 import { Description } from "@/ui/description";
-import { Button } from "@/ui/button";
 import { Switch } from "@/ui/switch";
 import { PROVIDERS } from "@/constants/providers";
 import { PROVIDER_TYPE } from "@/types/providers";
@@ -86,7 +84,7 @@ const CustomProviderDetails: React.FC<CustomProviderDetailsProps> = ({
               <FormMessage />
               <Description>
                 {
-                  "Use `{model}` as a placeholder in the URL if your gateway expects the model name in the path — Opik substitutes the selected model at request time. The model name is interpolated raw, so values containing `/` (e.g. HuggingFace-style names) will become extra path segments."
+                  "Use `{model}` as a placeholder in the URL if your gateway expects the model name in the path — 但问智测 substitutes the selected model at request time. The model name is interpolated raw, so values containing `/` (e.g. HuggingFace-style names) will become extra path segments."
                 }
               </Description>
             </FormItem>
@@ -165,22 +163,7 @@ const CustomProviderDetails: React.FC<CustomProviderDetailsProps> = ({
                     <FormMessage />
                     <Description>
                       Custom providers may not require an API key, depending on
-                      your server setup. Learn more in the{" "}
-                      <Button
-                        variant="link"
-                        size="sm"
-                        asChild
-                        className="inline px-0"
-                      >
-                        <a
-                          href={buildDocsUrl("/development/playground")}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          documentation
-                        </a>
-                      </Button>
-                      .
+                      your server setup.
                     </Description>
                   </FormItem>
                 );

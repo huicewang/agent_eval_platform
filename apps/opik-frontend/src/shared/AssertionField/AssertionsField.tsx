@@ -1,10 +1,6 @@
 import React, { useEffect, useRef } from "react";
-import { Plus } from "lucide-react";
+import { Leaf, Plus } from "lucide-react";
 
-import OpikLeaf from "@/icons/opik-leaf.svg?react";
-import OpikLeafDark from "@/icons/opik-leaf-dark.svg?react";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
 import { Button } from "@/ui/button";
 import AssertionField from "./AssertionField";
 
@@ -46,9 +42,6 @@ const AssertionsField: React.FC<AssertionsFieldProps> = ({
   onAdd,
   placeholder = "e.g. Response should be factually accurate",
 }) => {
-  const { themeMode } = useTheme();
-  const LeafIcon = themeMode === THEME_MODE.DARK ? OpikLeafDark : OpikLeaf;
-
   const prevCountRef = useRef(editableAssertions.length);
   const firstFieldRef = useRef<HTMLTextAreaElement>(null);
 
@@ -85,7 +78,7 @@ const AssertionsField: React.FC<AssertionsFieldProps> = ({
       <div className="flex flex-col gap-2 pt-1.5">
         {!hasEditable && (
           <div className="flex flex-col items-center justify-center gap-1.5 rounded-lg border border-border bg-background p-4">
-            <LeafIcon className="size-8" />
+            <Leaf className="size-8" />
             <span className="comet-body-xs text-muted-slate">
               No assertions added yet
             </span>

@@ -1,8 +1,6 @@
 import React from "react";
-import { useTheme } from "@/contexts/theme-provider";
-import { THEME_MODE } from "@/constants/theme";
-import opikLogoUrl from "/images/opik-logo.png";
-import opikLogoInvertedUrl from "/images/opik-logo-inverted.png";
+import logoUrl from "/images/logo-danwen.png";
+import { PRODUCT_NAME } from "@/constants/brand";
 
 export type PairingStatus = "loading" | "success" | "error";
 export type RunnerVariant = "connect" | "endpoint";
@@ -48,8 +46,8 @@ function getCopy(props: PairingStatusScreenProps): {
   if (props.status === "success") {
     const headline =
       props.runnerVariant === "endpoint"
-        ? "Your agent is connected to Opik"
-        : "Opik is connected to your codebase";
+        ? `Your agent is connected to ${PRODUCT_NAME}`
+        : `${PRODUCT_NAME} is connected to your codebase`;
     return {
       headline,
       subtitle: "Pairing successful — you can safely close this tab.",
@@ -76,7 +74,7 @@ function getCopy(props: PairingStatusScreenProps): {
       };
     case "unreachable":
       return {
-        headline: "Couldn't reach Opik",
+        headline: `Couldn't reach ${PRODUCT_NAME}`,
         subtitle: "Check your connection and try again.",
       };
     case "insecure_context":
@@ -87,8 +85,7 @@ function getCopy(props: PairingStatusScreenProps): {
     case "v1_workspace":
       return {
         headline: "Workspace upgrade required",
-        subtitle:
-          "Opik Connect requires Opik 2.0. Please upgrade your workspace to continue.",
+        subtitle: `${PRODUCT_NAME} Connect requires ${PRODUCT_NAME} 2.0. Please upgrade your workspace to continue.`,
       };
     default:
       return {
@@ -117,7 +114,6 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
   props,
 ) => {
   const { headline, subtitle } = getCopy(props);
-  const { themeMode } = useTheme();
 
   const showWorkspaceContext =
     props.status === "error" &&
@@ -133,18 +129,14 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
       aria-label="Pairing status"
       className="flex min-h-screen flex-col items-center justify-center p-6"
     >
-      <img
-        src={themeMode === THEME_MODE.DARK ? opikLogoInvertedUrl : opikLogoUrl}
-        alt="Opik"
-        className="mb-10 h-10"
-      />
+      <img src={logoUrl} alt={PRODUCT_NAME} className="mb-10 h-10" />
       <div className="flex flex-col items-center gap-2">
         <h1 className="comet-title-s text-center">{headline}</h1>
         <p className="comet-body text-center text-muted-slate">{subtitle}</p>
         {showWorkspaceContext && (
           <div className="mt-6 flex flex-col items-center gap-2">
             <p className="comet-body-s text-muted-slate">
-              The CLI tried to pair using these Opik settings:
+              The CLI tried to pair using these {PRODUCT_NAME} settings:
             </p>
             <dl
               aria-label="Pairing context"
@@ -152,7 +144,7 @@ export const PairingStatusScreen: React.FC<PairingStatusScreenProps> = (
             >
               {props.expectedBaseUrl ? (
                 <>
-                  <dt className="text-muted-slate">Opik URL</dt>
+                  <dt className="text-muted-slate">{PRODUCT_NAME} URL</dt>
                   <dd className="break-all font-medium">
                     {safeBaseUrlHref ? (
                       <a

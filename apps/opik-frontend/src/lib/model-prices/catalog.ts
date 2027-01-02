@@ -44,7 +44,7 @@ export const isCatalogType = (type: string): type is CatalogType =>
 export const CUSTOM_LABEL = "Custom";
 
 export const PRICE_FROM_LABELS: Record<CatalogType, string> = {
-  default: "Opik",
+  default: "但问智测",
   override: CUSTOM_LABEL,
   custom: CUSTOM_LABEL,
   alias: CUSTOM_LABEL,
@@ -401,6 +401,7 @@ export interface CatalogFilter {
 // Filters saved in a link or a browser can name a type by any label it has had, and the names the page shows now.
 const TYPE_BY_LABEL: Record<string, string> = {
   default: "default",
+  但问智测: "default",
   opik: "default",
   override: "override",
   "your price": "override",

@@ -11,15 +11,14 @@ export const MCP_BANNER_DISMISSED_KEY = "mcp-announcement-dismissed-v1";
 
 export const MCP_BANNER_SHOWN_SESSION_KEY = "mcp-announcement-shown-v1";
 
-export const MCP_BANNER_DOCS_PATH = "/mcp-server";
-
 // Matches the h-8 in the markup; the layout is told this before the bar is measured.
 export const MCP_BANNER_HEIGHT = 32;
 
 export const MCP_BANNER_COPY =
-  "Opik MCP: debug traces and fix failing evals from Claude Code or Codex.";
+  "但问智测 MCP: debug traces and fix failing evals from Claude Code or Codex.";
 
-export const MCP_BANNER_COPY_SHORT = "Opik MCP: debug traces with your agent.";
+export const MCP_BANNER_COPY_SHORT =
+  "但问智测 MCP: debug traces with your agent.";
 
 export const MCP_BANNER_COPY_VARIANT = {
   FULL: "full",

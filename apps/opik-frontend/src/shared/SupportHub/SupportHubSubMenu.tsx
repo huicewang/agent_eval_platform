@@ -1,10 +1,4 @@
-import {
-  Book,
-  GraduationCap,
-  LifeBuoy,
-  MessageCircleQuestion,
-} from "lucide-react";
-import SlackIcon from "@/icons/slack.svg?react";
+import { GraduationCap, LifeBuoy, MessageCircleQuestion } from "lucide-react";
 
 import {
   DropdownMenu,
@@ -14,14 +8,10 @@ import {
   DropdownMenuSubContent,
   DropdownMenuSubTrigger,
   DropdownMenuItem,
-  DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/ui/dropdown-menu";
 import TooltipWrapper from "@/shared/TooltipWrapper/TooltipWrapper";
-import { buildDocsUrl } from "@/lib/utils";
 import { useLayoutDialog } from "@/hooks/useLayoutDialog";
-
-export const SLACK_LINK = "http://chat.comet.com";
 
 interface SupportHubSubMenuProps {
   variant?: "submenu" | "dropdown";
@@ -40,29 +30,6 @@ const SupportHubSubMenu: React.FC<SupportHubSubMenuProps> = ({
       <DropdownMenuItem onClick={openQuickstart} className="cursor-pointer">
         <GraduationCap className="mr-2 size-4" />
         <span>Quickstart guide</span>
-      </DropdownMenuItem>
-      <DropdownMenuItem asChild>
-        <a
-          href={buildDocsUrl()}
-          target="_blank"
-          rel="noreferrer"
-          className="flex cursor-pointer items-center gap-2"
-        >
-          <Book className="size-4" />
-          <span>Docs</span>
-        </a>
-      </DropdownMenuItem>
-      <DropdownMenuSeparator />
-      <DropdownMenuItem asChild>
-        <a
-          href={SLACK_LINK}
-          target="_blank"
-          rel="noreferrer"
-          className="flex cursor-pointer items-center gap-2"
-        >
-          <SlackIcon className="size-4" />
-          <span>Get help on Slack</span>
-        </a>
       </DropdownMenuItem>
       <DropdownMenuItem onClick={openFeedback} className="cursor-pointer">
         <MessageCircleQuestion className="mr-2 size-4" />

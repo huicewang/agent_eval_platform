@@ -1,9 +1,13 @@
 import { cn } from "@/lib/utils";
 
-import CometIcon from "@/icons/comet.svg?react";
 import { usePingBackend } from "@/api/debug/useIsAlive";
 import useIsNetworkOnline from "@/hooks/useIsNetworkOnline";
-import { WifiOffIcon, WifiIcon, SatelliteDishIcon } from "lucide-react";
+import {
+  WifiOffIcon,
+  WifiIcon,
+  SatelliteDishIcon,
+  ServerIcon,
+} from "lucide-react";
 import TooltipWrapper from "@/shared/TooltipWrapper/TooltipWrapper";
 
 const AppNetworkStatus = () => {
@@ -40,7 +44,7 @@ const AppNetworkStatus = () => {
             }
           >
             <span>
-              <CometIcon className="size-4" />
+              <ServerIcon className="size-4" />
             </span>
           </TooltipWrapper>
         </div>

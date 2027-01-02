@@ -77,7 +77,7 @@ describe("NoPriceChip", () => {
 
     expect(
       screen.getByText(
-        "An organization admin can add a price in Admin → Organization → Opik cost center.",
+        "An organization admin can add a price in Admin → Organization → 但问智测 cost center.",
       ),
     ).toBeTruthy();
     expect(screen.queryByTestId("link")).toBeNull();

@@ -61,7 +61,7 @@ const renderPanel = (widgetId?: string) =>
     </TooltipProvider>,
   );
 
-const ASK_OLLIE = /Ask Ollie/;
+const ASK_AI = /Ask AI/;
 
 describe("AddWidgetPanel", () => {
   beforeEach(() => {
@@ -175,35 +175,35 @@ describe("AddWidgetPanel", () => {
   });
 
   it.each([
-    ["Ollie is off", FeatureToggleKeys.OLLIE_ENABLED],
+    ["the AI assistant is off", FeatureToggleKeys.OLLIE_ENABLED],
     [
       "Custom Charts is disabled",
       FeatureToggleKeys.CUSTOM_CHARTS_ENABLED_FOR_WORKSPACE,
     ],
-  ])("hides Ask Ollie when %s", (_, toggle) => {
+  ])("hides Ask AI when %s", (_, toggle) => {
     enabledToggles.delete(toggle);
 
     renderPanel();
 
-    expect(screen.queryByRole("button", { name: ASK_OLLIE })).toBeNull();
+    expect(screen.queryByRole("button", { name: ASK_AI })).toBeNull();
   });
 
-  it("hides Ask Ollie without the assistant sidebar", () => {
+  it("hides Ask AI without the assistant sidebar", () => {
     usePluginsStore.setState({ AssistantSidebar: null });
 
     renderPanel();
 
-    expect(screen.queryByRole("button", { name: ASK_OLLIE })).toBeNull();
+    expect(screen.queryByRole("button", { name: ASK_AI })).toBeNull();
   });
 
-  it("hands Ollie the section and the entry id it reports", () => {
+  it("hands the AI assistant the section and the entry id it reports", () => {
     const startConversation = vi.fn();
     window.opikBridge = {
       startConversation,
     } as unknown as AssistantSidebarBridge;
 
     renderPanel();
-    fireEvent.click(screen.getByRole("button", { name: ASK_OLLIE }));
+    fireEvent.click(screen.getByRole("button", { name: ASK_AI }));
 
     const [, options] = startConversation.mock.calls[0];
     expect(options).toEqual({

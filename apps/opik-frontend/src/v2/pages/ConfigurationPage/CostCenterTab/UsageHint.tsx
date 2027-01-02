@@ -76,7 +76,7 @@ const UsageHint: React.FC<UsageHintProps> = ({
       contentTestId="usage-hint"
     >
       <p>
-        Opik reads each priced field from the span&apos;s usage, under the
+        但问智测 reads each priced field from the span&apos;s usage, under the
         field&apos;s key.
       </p>
       <div className="overflow-hidden rounded-md border bg-background">

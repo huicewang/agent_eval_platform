@@ -2,7 +2,6 @@ import React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { TooltipProvider } from "@/ui/tooltip";
-import { OpikEvent, trackEvent } from "@/lib/analytics/tracking";
 import { ORGANIZATION_ROLE_TYPE } from "@/plugins/comet/types";
 import OpikCostCenterLink from "@/plugins/comet/OpikCostCenterLink";
 import CostBreakdownHoverCard from "./CostBreakdownHoverCard";
@@ -100,8 +99,7 @@ const TARGETS: Record<CostBreakdownTarget["kind"], CostBreakdownTarget> = {
 };
 
 const ADMIN_TEXT =
-  "An organization admin can manage prices in Admin → Organization → Opik cost center.";
-const DOCS_LINK_NAME = "How costs are computed";
+  "An organization admin can manage prices in Admin → Organization → 但问智测 cost center.";
 
 const renderCost = (
   target: CostBreakdownTarget = TARGETS.span,
@@ -198,43 +196,6 @@ describe("CostBreakdownContent Cost center footer", () => {
     hoverCost();
 
     expect(await screen.findByText(ADMIN_TEXT)).toBeTruthy();
-    expect(screen.getAllByRole("link").map((link) => link.textContent)).toEqual(
-      [DOCS_LINK_NAME],
-    );
+    expect(screen.queryAllByRole("link")).toEqual([]);
   });
-
-  it("links how a span's cost is computed in the Cost center docs, in a new tab", async () => {
-    renderCost();
-
-    hoverCost();
-
-    const docsLink = await screen.findByRole("link", { name: DOCS_LINK_NAME });
-    expect(docsLink.getAttribute("href")).toBe(
-      "https://www.comet.com/docs/opik/tracing/advanced/cost-center?from=llm#how-costs-are-computed",
-    );
-    expect(docsLink.getAttribute("target")).toBe("_blank");
-  });
-
-  it.each(Object.keys(TARGETS) as CostBreakdownTarget["kind"][])(
-    "counts a click on how a %s cost is computed",
-    async (kind) => {
-      vi.mocked(trackEvent).mockClear();
-      renderCost(TARGETS[kind]);
-
-      hoverCost();
-      fireEvent.click(
-        await screen.findByRole("link", { name: DOCS_LINK_NAME }),
-      );
-
-      // The card's own open count can land in the same window.
-      const docsClicks = vi
-        .mocked(trackEvent)
-        .mock.calls.filter(
-          ([event]) => event === OpikEvent.COST_BREAKDOWN_DOCS_CLICKED,
-        );
-      expect(docsClicks).toEqual([
-        [OpikEvent.COST_BREAKDOWN_DOCS_CLICKED, { entity_type: kind }],
-      ]);
-    },
-  );
 });

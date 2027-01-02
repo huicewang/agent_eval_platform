@@ -1,5 +1,4 @@
 import React, { useCallback, useId } from "react";
-import { ArrowUpRight } from "lucide-react";
 
 import { Button } from "@/ui/button";
 import { Description } from "@/ui/description";
@@ -24,7 +23,6 @@ import WarningCallout from "@/shared/WarningCallout/WarningCallout";
 import { usePermissions } from "@/contexts/PermissionsContext";
 import useGuardrailsFineTuningEnabled from "@/api/guardrail-policies/useGuardrailsFineTuningEnabled";
 import { formatDate } from "@/lib/date";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import ResizableSidePanel from "@/shared/ResizableSidePanel/ResizableSidePanel";
 import ResizableSidePanelTopBar from "@/shared/ResizableSidePanel/ResizableSidePanelTopBar";
 import RuleConfig from "@/v2/pages-shared/guardrails/RuleConfig/RuleConfig";
@@ -45,8 +43,6 @@ import {
   GuardrailExecutionScopeDescriptionMap,
   GuardrailExecutionScopeLabelMap,
 } from "@/constants/guardrails";
-
-const DOCS_URL = buildDocsUrl("/guardrails/guardrails");
 
 const EXECUTION_SCOPES = [
   GUARDRAIL_EXECUTION_SCOPE.ON_REQUEST,
@@ -128,14 +124,7 @@ const GuardrailPolicyPanel: React.FunctionComponent<
             </span>
           }
           onClose={handleClose}
-        >
-          <Button variant="outline" size="2xs" asChild>
-            <a href={DOCS_URL} target="_blank" rel="noopener noreferrer">
-              Docs
-              <ArrowUpRight className="ml-1 size-3 shrink-0" />
-            </a>
-          </Button>
-        </ResizableSidePanelTopBar>
+        />
       }
     >
       <Form {...form}>

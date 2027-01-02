@@ -67,7 +67,6 @@ import guardrailsaiCode from "@/integrations/integration-scripts/GuardrailsAI.py
 import predibaseCode from "@/integrations/integration-scripts/Predibase.py?raw";
 // import pydanticaiCode from "@/integration-scripts/PydanticAI.py?raw";
 // import smolagentsCode from "@/integration-scripts/Smolagents.py?raw";
-import { buildDocsUrl } from "@/lib/utils";
 import { SUPPORTED_LANGUAGE } from "@/constants/codeLanguage";
 // import strandsAgentsCode from "@/integration-scripts/StrandsAgents.py?raw";
 // import vercelAiCode from "@/integration-scripts/VercelAI.py?raw";
@@ -100,7 +99,6 @@ export type Integration = {
   // CLI/config flow (e.g. OpenClaw) where one big code block doesn't
   // map cleanly to the underlying README structure.
   additionalSteps?: IntegrationStepConfig[];
-  docsLink: string;
   exampleRun?: ExampleRun;
 };
 
@@ -119,7 +117,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: pythonLogoUrl,
     code: functionDecoratorsCode,
     installCommand: "pip install -U opik",
-    docsLink: buildDocsUrl("/tracing/advanced/log_traces"),
   },
   {
     id: "openai",
@@ -130,7 +127,6 @@ export const INTEGRATIONS: Integration[] = [
     whiteIcon: openAIWhiteLogoUrl,
     code: openAiCode,
     installCommand: "pip install -U opik openai",
-    docsLink: buildDocsUrl("/integrations/openai"),
     exampleRun: EXAMPLE_RUNS.openai,
   },
   // TODO: Code snippet required
@@ -152,7 +148,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: anthropicLogoUrl,
     code: anthropicCode,
     installCommand: "pip install -U opik anthropic",
-    docsLink: buildDocsUrl("/integrations/anthropic"),
     exampleRun: EXAMPLE_RUNS.anthropic,
   },
 
@@ -166,7 +161,7 @@ export const INTEGRATIONS: Integration[] = [
     installCommand: "openclaw plugins install clawhub:@opik/opik-openclaw",
     installTitle: "1. Install the OpenClaw plugin",
     installDescription:
-      "Run this in your OpenClaw Gateway environment to install the Opik plugin.",
+      "Run this in your OpenClaw Gateway environment to install the 但问智测 plugin.",
     additionalSteps: [
       {
         title: "2. Configure the plugin",
@@ -177,19 +172,19 @@ export const INTEGRATIONS: Integration[] = [
       },
       {
         title: "3. Check effective settings",
-        description: "Print the active Opik configuration to verify the setup.",
+        description:
+          "Print the active 但问智测 configuration to verify the setup.",
         code: "openclaw opik status",
         language: SUPPORTED_LANGUAGE.bash,
       },
       {
         title: "4. Start the gateway and send a test message",
         description:
-          'Traces will stream into your "PROJECT_NAME_PLACEHOLDER" Opik project.',
+          'Traces will stream into your "PROJECT_NAME_PLACEHOLDER" 但问智测 project.',
         code: 'openclaw gateway run\nopenclaw message send "hello from openclaw"',
         language: SUPPORTED_LANGUAGE.bash,
       },
     ],
-    docsLink: buildDocsUrl("/integrations/openclaw"),
   },
   {
     id: "bedrock",
@@ -200,7 +195,6 @@ export const INTEGRATIONS: Integration[] = [
     whiteIcon: bedrockWhiteLogoUrl,
     code: bedrockCode,
     installCommand: "pip install -U opik boto3",
-    docsLink: buildDocsUrl("/integrations/bedrock"),
   },
   {
     id: "gemini",
@@ -210,7 +204,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: geminiLogoUrl,
     code: geminiCode,
     installCommand: "pip install -U opik google-genai",
-    docsLink: buildDocsUrl("/integrations/gemini"),
   },
   {
     id: "ollama",
@@ -221,7 +214,6 @@ export const INTEGRATIONS: Integration[] = [
     whiteIcon: ollamaWhiteLogoUrl,
     code: ollamaCode,
     installCommand: "pip install -U opik ollama",
-    docsLink: buildDocsUrl("/integrations/ollama"),
   },
   {
     id: "langchain",
@@ -231,7 +223,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: langChainLogoUrl,
     code: langChainCode,
     installCommand: "pip install -U opik langchain langchain_openai",
-    docsLink: buildDocsUrl("/integrations/langchain"),
   },
 
   {
@@ -242,7 +233,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: langGraphLogoUrl,
     code: langGraphCode,
     installCommand: "pip install -U opik langgraph langchain",
-    docsLink: buildDocsUrl("/integrations/langgraph"),
   },
   {
     id: "llamaindex",
@@ -253,8 +243,6 @@ export const INTEGRATIONS: Integration[] = [
     code: llamaIndexCode,
     installCommand:
       "pip install -U opik llama-index llama-index-agent-openai llama-index-llms-openai llama-index-callbacks-opik",
-
-    docsLink: buildDocsUrl("/integrations/llama_index"),
   },
   {
     id: "haystack",
@@ -264,7 +252,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: haystackLogoUrl,
     code: haystackCode,
     installCommand: "pip install -U opik haystack-ai",
-    docsLink: buildDocsUrl("/integrations/haystack"),
   },
   {
     id: "litellm",
@@ -274,7 +261,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: liteLLMLogoUrl,
     code: liteLLMCode,
     installCommand: 'pip install -U "opik[evaluation]"',
-    docsLink: buildDocsUrl("/integrations/litellm"),
   },
 
   {
@@ -285,7 +271,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: crewaiLogoUrl,
     code: crewaiCode,
     installCommand: "pip install -U opik crewai crewai-tools",
-    docsLink: buildDocsUrl("/integrations/crewai"),
   },
   {
     id: "dspy",
@@ -295,7 +280,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: dspyLogoUrl,
     code: dspyCode,
     installCommand: "pip install -U opik dspy",
-    docsLink: buildDocsUrl("/integrations/dspy"),
   },
   {
     id: "ragas",
@@ -305,7 +289,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: ragasLogoUrl,
     code: ragasCode,
     installCommand: "pip install -U opik ragas",
-    docsLink: buildDocsUrl("/integrations/ragas"),
   },
   {
     id: "groq",
@@ -315,7 +298,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: groqLogoUrl,
     code: groqCode,
     installCommand: 'pip install -U "opik[evaluation]"',
-    docsLink: buildDocsUrl("/integrations/groq"),
   },
 
   {
@@ -326,7 +308,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: googleAdkLogoUrl,
     code: adkCode,
     installCommand: 'pip install -U "opik[evaluation]" google-adk',
-    docsLink: buildDocsUrl("/integrations/adk"),
   },
   // TODO: Code snippet required
   // {
@@ -348,7 +329,6 @@ export const INTEGRATIONS: Integration[] = [
     whiteIcon: openrouterWhiteLogoUrl,
     code: openrouterCode,
     installCommand: "pip install -U opik openai",
-    docsLink: buildDocsUrl("/integrations/openrouter"),
   },
   {
     id: "autogen",
@@ -359,7 +339,6 @@ export const INTEGRATIONS: Integration[] = [
     code: autogenCode,
     installCommand:
       'pip install -U "autogen-agentchat" "autogen-ext[openai]" opik opentelemetry-sdk opentelemetry-instrumentation-openai opentelemetry-exporter-otlp',
-    docsLink: buildDocsUrl("/integrations/autogen"),
   },
   {
     id: "agentspec",
@@ -370,7 +349,6 @@ export const INTEGRATIONS: Integration[] = [
     code: agentspecCode,
     installCommand:
       'pip install -U opik "pyagentspec[langgraph]" opentelemetry-sdk opentelemetry-instrumentation',
-    docsLink: buildDocsUrl("/integrations/agentspec"),
   },
   {
     id: "agno",
@@ -381,7 +359,6 @@ export const INTEGRATIONS: Integration[] = [
     code: agnoCode,
     installCommand:
       "pip install -U opik agno openai opentelemetry-sdk opentelemetry-exporter-otlp openinference-instrumentation-agno yfinance",
-    docsLink: buildDocsUrl("/integrations/agno"),
   },
   {
     id: "deepseek",
@@ -391,7 +368,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: deepseekLogoUrl,
     code: deepseekCode,
     installCommand: "pip install -U opik openai",
-    docsLink: buildDocsUrl("/integrations/deepseek"),
   },
   // TODO: custom UI required
   // {
@@ -413,8 +389,6 @@ export const INTEGRATIONS: Integration[] = [
     code: guardrailsaiCode,
     installCommand:
       "pip install -U opik guardrails-ai \nguardrails configure \nguardrails hub install hub://guardrails/politeness_check",
-
-    docsLink: buildDocsUrl("/integrations/guardrails-ai"),
   },
 
   {
@@ -425,7 +399,6 @@ export const INTEGRATIONS: Integration[] = [
     icon: predibaseLogoUrl,
     code: predibaseCode,
     installCommand: "pip install -U opik predibase langchain",
-    docsLink: buildDocsUrl("/integrations/predibase"),
   },
   // TODO: Not working, error
   // {
@@ -448,7 +421,6 @@ export const INTEGRATIONS: Integration[] = [
   //   icon: smolagentsLogoUrl,
   //   code: smolagentsCode,
   //   installCommand: "pip install -U opik 'smolagents[telemetry,toolkit]'",
-  //   docsLink: buildDocsUrl("/integrations/smolagents"),
   // },
   // TODO: Outdated code
   // {
@@ -486,7 +458,7 @@ export const INTEGRATIONS: Integration[] = [
 ];
 
 const TYPESCRIPT_INSTALL_COPY = {
-  installTitle: "1. Install and configure Opik",
+  installTitle: "1. Install and configure 但问智测",
   installDescription: "Run this in the folder of your app.",
 };
 
@@ -501,7 +473,6 @@ export const TYPESCRIPT_INTEGRATIONS: Integration[] = [
     codeLanguage: SUPPORTED_LANGUAGE.typescript,
     installCommand: "npx opik-ts configure",
     ...TYPESCRIPT_INSTALL_COPY,
-    docsLink: buildDocsUrl("/reference/typescript-sdk/overview"),
   },
   {
     id: "vercel-ai-sdk",
@@ -516,7 +487,6 @@ export const TYPESCRIPT_INTEGRATIONS: Integration[] = [
     installCommand:
       "npm install opik-vercel ai @ai-sdk/openai @ai-sdk/otel @opentelemetry/sdk-node\nnpx opik-ts configure",
     ...TYPESCRIPT_INSTALL_COPY,
-    docsLink: buildDocsUrl("/integrations/vercel-ai-sdk"),
   },
 ];
 

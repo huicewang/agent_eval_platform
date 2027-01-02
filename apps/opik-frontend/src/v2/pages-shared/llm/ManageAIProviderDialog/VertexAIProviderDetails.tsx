@@ -9,7 +9,6 @@ import { AIProviderFormType } from "@/v2/pages-shared/llm/ManageAIProviderDialog
 import get from "lodash/get";
 import { FormControl, FormField, FormItem, FormMessage } from "@/ui/form";
 import { cn } from "@/lib/utils";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { Input } from "@/ui/input";
 
 type VertexAIProviderDetailsProps = {
@@ -79,10 +78,7 @@ const VertexAIProviderDetails: React.FC<VertexAIProviderDetailsProps> = ({
       <span className="comet-body-s mt-1 text-light-slate">
         <Button variant="link" size="sm" asChild className="px-0">
           <a
-            href={buildDocsUrl(
-              "/administration/workspace-settings/ai_providers",
-              "#vertex-ai",
-            )}
+            href="https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference"
             target="_blank"
             rel="noreferrer"
           >

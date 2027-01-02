@@ -1,4 +1,4 @@
-const DEFAULT_TITLE = "Ollie chart";
+const DEFAULT_TITLE = "AI chart";
 
 export const widgetHelpers = {
   getDefaultConfig: () => ({}),

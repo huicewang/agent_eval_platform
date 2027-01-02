@@ -4,8 +4,7 @@ import isArray from "lodash/isArray";
 import isObject from "lodash/isObject";
 import isString from "lodash/isString";
 import { useShallow } from "zustand/react/shallow";
-import { RefreshCw } from "lucide-react";
-import OllieOwl from "@/icons/ollie-owl.svg?react";
+import { RefreshCw, Sparkles } from "lucide-react";
 
 import DashboardWidget from "@/shared/Dashboard/DashboardWidget/DashboardWidget";
 import VegaChart from "@/shared/VegaChart/VegaChart";
@@ -49,11 +48,11 @@ const QUERY_ERRORS: Record<number, { title: string; message: string }> = {
   404: {
     title: "Query not found",
     message:
-      "The saved query for this chart no longer exists. Ask Ollie to create it again",
+      "The saved query for this chart no longer exists. Ask the AI assistant to create it again",
   },
   501: {
     title: "Charts unavailable",
-    message: "Ollie charts are turned off for this workspace",
+    message: "AI charts are turned off for this workspace",
   },
 };
 
@@ -84,9 +83,9 @@ const ComputedAgo: React.FC<{ timestamp: number }> = ({ timestamp }) => {
 };
 
 const OllieBadge = () => (
-  <TooltipWrapper content="Created with Ollie">
+  <TooltipWrapper content="Created with AI">
     <span className="flex size-4 shrink-0 items-center justify-center rounded bg-[color-mix(in_srgb,var(--color-ollie)_12%,transparent)]">
-      <OllieOwl className="size-3 text-[var(--color-ollie)]" />
+      <Sparkles className="size-3 text-[var(--color-ollie)]" />
     </span>
   </TooltipWrapper>
 );
@@ -229,7 +228,7 @@ const OllieChartWidget: React.FunctionComponent<
     return null;
   }
 
-  const title = widget.title || widget.generatedTitle || "Ollie chart";
+  const title = widget.title || widget.generatedTitle || "AI chart";
 
   // Editing goes through Ollie when it is on; without it the JSON editor stays as the fallback. The bridge is read
   // at click time: the sidebar attaches it after this widget first renders.
@@ -278,7 +277,7 @@ const OllieChartWidget: React.FunctionComponent<
       return (
         <DashboardWidget.EmptyState
           title="No chart"
-          message="Ask Ollie to create a chart and add it to this dashboard"
+          message="Ask the AI assistant to create a chart and add it to this dashboard"
         />
       );
     }

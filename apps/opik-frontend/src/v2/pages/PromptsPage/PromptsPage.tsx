@@ -6,10 +6,9 @@ import {
   ColumnSort,
   RowSelectionState,
 } from "@tanstack/react-table";
-import { ExternalLink, FileText, MessagesSquare } from "lucide-react";
+import { FileText, MessagesSquare } from "lucide-react";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import emptyPromptLibraryLightUrl from "/images/empty-prompt-library-light.svg";
 import emptyPromptLibraryDarkUrl from "/images/empty-prompt-library-dark.svg";
 import useLocalStorageState from "use-local-storage-state";
@@ -433,19 +432,6 @@ const PromptsPage: React.FunctionComponent = () => {
                 </button>
               </div>
             )}
-
-            <div>
-              <Button variant="outline" size="sm" asChild>
-                <a
-                  href={buildDocsUrl("/development/prompt-library/overview")}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  View docs
-                  <ExternalLink className="ml-1.5 size-3.5" />
-                </a>
-              </Button>
-            </div>
           </div>
 
           <img

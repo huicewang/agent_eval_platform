@@ -7,7 +7,7 @@ import {
   ROW_HEIGHT,
 } from "@/types/shared";
 
-export const DEMO_PROJECT_NAME = "Opik Demo Agent Observability";
+export const DEMO_PROJECT_NAME = "但问智测 Demo Agent Observability";
 
 /**
  * Every project name that counts as a seeded demo project.
@@ -28,12 +28,12 @@ export const PIP_INSTALL_OPIK_COMMAND = "pip install opik";
 export const PIP_INSTALL_OPIK_EVALUATION_COMMAND =
   'pip install "opik[evaluation]"';
 export const INSTALL_OPIK_SECTION_TITLE =
-  "1. Install Opik using pip from the command line";
+  "1. Install 但问智测 using pip from the command line";
 // Default copy for the install step in onboarding integration dialogs.
 // Integrations can override via `installTitle` / `installDescription`.
 export const INSTALL_OPIK_DEFAULT_TITLE = `${INSTALL_OPIK_SECTION_TITLE}.`;
 export const INSTALL_OPIK_DEFAULT_DESCRIPTION =
-  "Install Opik from the command line using pip.";
+  "Install 但问智测 from the command line using pip.";
 export const INSTALL_SDK_SECTION_TITLE = "2. Install the SDK";
 
 export const TRUNCATION_DISABLED_MAX_PAGE_SIZE = 10;

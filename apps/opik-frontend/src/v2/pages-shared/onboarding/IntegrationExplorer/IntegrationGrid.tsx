@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Button } from "@/ui/button";
-import { BookOpen, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
 import IntegrationCard from "@/v2/pages-shared/onboarding/IntegrationExplorer/components/IntegrationCard";
@@ -11,7 +11,6 @@ import { getIntegrationsByCategory } from "@/constants/integrations";
 import { cn } from "@/lib/utils";
 import { OpikEvent } from "@/lib/analytics/tracking";
 import { useTrackOnboardingEvent } from "@/v2/pages-shared/onboarding/useOnboardingFlow";
-import { buildDocsUrl } from "@/v2/lib/utils";
 type IntegrationGridProps = {
   className?: string;
   isFirstTraceTest?: boolean;
@@ -136,26 +135,6 @@ const IntegrationGrid: React.FunctionComponent<IntegrationGridProps> = ({
             />
           );
         })}
-
-        <a
-          href={buildDocsUrl("/integrations/overview")}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <IntegrationCard
-            title="View all integrations"
-            description="Discover 60+ ways to integrate"
-            icon={
-              <div className="flex size-[40px] items-center justify-center rounded-lg bg-primary/10">
-                <BookOpen className="size-5 text-primary" />
-              </div>
-            }
-            id={`integrations-overview-docs-link${source ? `-${source}` : ""}`}
-            data-fs-element={`IntegrationsOverviewDocsLink${
-              source ? `-${source}` : ""
-            }`}
-          />
-        </a>
 
         <IntegrationCard
           title="Request integration"

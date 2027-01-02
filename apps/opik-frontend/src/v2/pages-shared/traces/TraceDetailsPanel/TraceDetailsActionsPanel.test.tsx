@@ -119,11 +119,11 @@ describe("TraceDetailsActionsPanel with a missing trace", () => {
     vi.clearAllMocks();
   });
 
-  it("titles the panel Missing trace and hides OpikAssist", () => {
+  it("titles the panel Missing trace and hides the AI assistant", () => {
     renderPanel({ isTraceMissing: true });
 
     expect(screen.getByText("Missing trace")).toBeTruthy();
-    expect(screen.queryByText("Improve with Ollie")).toBeNull();
+    expect(screen.queryByText("Improve with AI")).toBeNull();
   });
 
   it("keeps span export but drops delete trace when a span is selected", () => {

@@ -12,7 +12,6 @@ import {
   ColumnSort,
   RowSelectionState,
 } from "@tanstack/react-table";
-import { ExternalLink } from "lucide-react";
 import findIndex from "lodash/findIndex";
 import isNumber from "lodash/isNumber";
 import get from "lodash/get";
@@ -51,7 +50,6 @@ import {
   PAGE_BODY_SELECT_COLUMN_SIZE,
 } from "@/shared/DataTable/utils";
 import DataTableEmptyContent from "@/shared/DataTableNoData/DataTableEmptyContent";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import { useOpenQuickStartDialog } from "@/v2/pages-shared/onboarding/QuickstartDialog/QuickstartDialog";
 import emptyLogsLightUrl from "/images/empty-logs-light.svg";
 import emptyLogsDarkUrl from "/images/empty-logs-dark.svg";
@@ -900,15 +898,6 @@ export const ThreadsTab: React.FC<ThreadsTabProps> = ({
               >
                 Quickstart guide
               </button>
-              <a
-                href={buildDocsUrl("/tracing/advanced/log_chat_conversations")}
-                target="_blank"
-                rel="noreferrer"
-                className="comet-body-s inline-flex items-center gap-1 underline underline-offset-4 hover:text-primary"
-              >
-                View docs
-                <ExternalLink className="size-3" />
-              </a>
             </div>
           </DataTableEmptyContent>
         }

@@ -306,7 +306,7 @@ describe("IssueDetail status actions", () => {
     ).toBeInTheDocument();
     expect(screen.getByText("Olesya, 6 Oct 2026, 14:37")).toBeInTheDocument();
     expect(screen.getByText("This is expected behavior")).toBeInTheDocument();
-    expect(screen.queryByText("Ollie fix")).not.toBeInTheDocument();
+    expect(screen.queryByText("AI fix")).not.toBeInTheDocument();
 
     fireEvent.click(screen.getByRole("button", { name: "Reopen" }));
 

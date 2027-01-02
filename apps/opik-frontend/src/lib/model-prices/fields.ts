@@ -168,7 +168,7 @@ export const validateFieldKey = (
     return problem(
       "field_key",
       "reserved_key",
-      "Opik already bills this key as tokens, so a field on it would bill them twice",
+      "但问智测 already bills this key as tokens, so a field on it would bill them twice",
     );
   }
   return undefined;

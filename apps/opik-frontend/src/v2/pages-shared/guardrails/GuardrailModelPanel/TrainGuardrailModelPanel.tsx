@@ -3,7 +3,6 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { HttpStatusCode } from "axios";
 import get from "lodash/get";
-import { ArrowUpRight } from "lucide-react";
 
 import { Button } from "@/ui/button";
 import { Input } from "@/ui/input";
@@ -23,7 +22,6 @@ import { useToast } from "@/ui/use-toast";
 import { cn } from "@/lib/utils";
 import { FORM_ERROR_FIELD_CLASS } from "@/constants/forms";
 import { getApiErrorMessage } from "@/lib/api-error";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import ConfirmDialog from "@/shared/ConfirmDialog/ConfirmDialog";
 import { useConfirmAction } from "@/shared/ConfirmDialog/useConfirmAction";
 import ResizableSidePanel from "@/shared/ResizableSidePanel/ResizableSidePanel";
@@ -42,8 +40,6 @@ import {
   GuardrailModelFormValues,
   guardrailModelFormSchema,
 } from "@/v2/pages-shared/guardrails/GuardrailModelPanel/guardrailModelFormSchema";
-
-const DOCS_URL = buildDocsUrl("/guardrails/guardrails");
 
 const MODEL_NAME_TAKEN_MESSAGE = "A model with this name already exists";
 
@@ -174,14 +170,7 @@ const TrainGuardrailModelPanel: React.FunctionComponent<
           title={<span className="comet-body-s-accented">New model</span>}
           onClose={handleClose}
           closeDisabled={isSubmitting}
-        >
-          <Button variant="outline" size="2xs" asChild>
-            <a href={DOCS_URL} target="_blank" rel="noopener noreferrer">
-              Docs
-              <ArrowUpRight className="ml-1 size-3 shrink-0" />
-            </a>
-          </Button>
-        </ResizableSidePanelTopBar>
+        />
       }
     >
       <Form {...form}>

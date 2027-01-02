@@ -45,7 +45,9 @@ describe("ExplainPopover", () => {
   it("shows the 'waking up' hint for a waking entry", () => {
     seed(entry({ phase: "waking", text: "" }));
     renderPopover();
-    expect(screen.getByText("Ollie is waking up…")).toBeInTheDocument();
+    expect(
+      screen.getByText("The AI assistant is waking up…"),
+    ).toBeInTheDocument();
   });
 
   it("shows the error message and a Retry button on error", () => {

@@ -1,9 +1,6 @@
 import React from "react";
-import { ExternalLink } from "lucide-react";
-
 import { useTheme } from "@/contexts/theme-provider";
 import { THEME_MODE } from "@/constants/theme";
-import { Button } from "@/ui/button";
 import { CreateDatasetMode } from "@/v2/pages-shared/datasets/CreateDatasetSidebar/CreateDatasetSidebar";
 import { useCreateEntityOptions } from "@/v2/pages-shared/datasets/CreateEntityMenu";
 
@@ -12,7 +9,6 @@ type DatasetEmptyStateProps = {
   description: string;
   lightImageUrl: string;
   darkImageUrl: string;
-  docsUrl: string;
   canCreate: boolean;
   onSelect: (mode: CreateDatasetMode) => void;
 };
@@ -22,7 +18,6 @@ const DatasetEmptyState: React.FC<DatasetEmptyStateProps> = ({
   description,
   lightImageUrl,
   darkImageUrl,
-  docsUrl,
   canCreate,
   onSelect,
 }) => {
@@ -67,12 +62,6 @@ const DatasetEmptyState: React.FC<DatasetEmptyStateProps> = ({
             )}
           </div>
         )}
-        <Button variant="outline" size="sm" className="self-start" asChild>
-          <a href={docsUrl} target="_blank" rel="noreferrer">
-            View docs
-            <ExternalLink className="ml-1.5 size-3.5" />
-          </a>
-        </Button>
       </div>
       <img
         src={imageUrl}

@@ -86,7 +86,7 @@ const ViewWidgetActionsMenu: React.FunctionComponent<
           {onEditInOllie && (
             <DropdownMenuItem onClick={run(onEditInOllie)}>
               <Pencil className="mr-2 size-4" />
-              Edit in Ollie
+              Edit with AI
             </DropdownMenuItem>
           )}
           <DropdownMenuItem

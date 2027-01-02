@@ -8,7 +8,6 @@ import useProjectDatasetsList from "@/api/datasets/useProjectDatasetsList";
 import SideDialog from "@/shared/SideDialog/SideDialog";
 import { SheetTopBar } from "@/ui/sheet";
 import ApiKeyCard from "@/v2/pages-shared/onboarding/ApiKeyCard/ApiKeyCard";
-import GoogleColabCard from "@/v2/pages-shared/onboarding/GoogleColabCard/GoogleColabCard";
 import ConfiguredCodeHighlighter from "@/v2/pages-shared/onboarding/ConfiguredCodeHighlighter/ConfiguredCodeHighlighter";
 import useProjectById from "@/api/projects/useProjectById";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/ui/tooltip";
@@ -412,7 +411,6 @@ const AddOptimizationDialog: React.FunctionComponent<
 
           <div className="flex w-[250px] shrink-0 flex-col gap-6 self-start">
             <ApiKeyCard />
-            <GoogleColabCard link="https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/optimizer_notebook.ipynb" />
           </div>
         </div>
       </div>

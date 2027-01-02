@@ -1,4 +1,3 @@
-import { buildDocsUrl } from "@/v2/lib/utils";
 import pythonLogoUrl from "/images/integrations/python.png";
 import langChainLogoUrl from "/images/integrations/langchain.png";
 import liteLLMLogoUrl from "/images/integrations/litellm.png";
@@ -33,8 +32,6 @@ export type FrameworkIntegration = {
   label: string;
   logo: string;
   logoWhite?: string;
-  colab: string;
-  documentation: string;
   code: string;
 };
 
@@ -42,110 +39,68 @@ export const QUICKSTART_INTEGRATIONS: FrameworkIntegration[] = [
   {
     label: "Function decorators",
     logo: pythonLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/quickstart_notebook.ipynb",
-    documentation: buildDocsUrl(
-      "/tracing/advanced/log_traces",
-      "#using-function-decorators",
-    ),
     code: functionDecoratorsCode,
   },
   {
     label: "OpenAI",
     logo: openAILogoUrl,
     logoWhite: openAIWhiteLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/openai.ipynb",
-    documentation: buildDocsUrl("/integrations/openai"),
     code: openAiCode,
   },
   {
     label: "Anthropic",
     logo: anthropicLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/anthropic.ipynb",
-    documentation: buildDocsUrl("/integrations/openai"),
     code: anthropicCode,
   },
   {
     label: "Bedrock",
     logo: bedrockLogoUrl,
     logoWhite: bedrockWhiteLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/bedrock.ipynb",
-    documentation: buildDocsUrl("/integrations/openai"),
     code: bedrockCode,
   },
   {
     label: "Gemini",
     logo: geminiLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/gemini.ipynb",
-    documentation: buildDocsUrl("/integrations/openai"),
     code: geminiCode,
   },
   {
     label: "LangChain",
     logo: langChainLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/langchain.ipynb",
-    documentation: buildDocsUrl("/integrations/langchain"),
     code: langChainCode,
   },
   {
     label: "LangGraph",
     logo: langGraphLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/langgraph.ipynb",
-    documentation: buildDocsUrl("/integrations/langchain"),
     code: langGraphCode,
   },
   {
     label: "LlamaIndex",
     logo: llamaIndexLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/llama-index.ipynb",
-    documentation: buildDocsUrl("/integrations/langchain"),
     code: llamaIndexCode,
   },
   {
     label: "Haystack",
     logo: haystackLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/haystack.ipynb",
-    documentation: buildDocsUrl("/integrations/langchain"),
     code: haystackCode,
   },
   {
     label: "LiteLLM",
     logo: liteLLMLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/litellm.ipynb",
-    documentation: buildDocsUrl("/integrations/litellm"),
     code: liteLLMCode,
   },
   {
     label: "Ragas",
     logo: ragasLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/ragas.ipynb",
-    documentation: buildDocsUrl("/integrations/ragas"),
     code: ragasCode,
   },
   {
     label: "Groq",
     logo: groqLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/groq.ipynb",
-    documentation: buildDocsUrl("/integrations/ragas"),
     code: groqCode,
   },
   {
     label: "DSPy",
     logo: dspyLogoUrl,
-    colab:
-      "https://colab.research.google.com/github/comet-ml/opik/blob/main/apps/opik-documentation/documentation/docs/cookbook/dspy.ipynb",
-    documentation: buildDocsUrl("/integrations/ragas"),
     code: dspyCode,
   },
 ];

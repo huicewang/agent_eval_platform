@@ -37,9 +37,7 @@ describe("GuidanceChangedCallout", () => {
     render(<GuidanceChangedCallout onRun={vi.fn()} outOfCredits />);
 
     expect(
-      screen.getByText(
-        /There aren’t enough Ollie credits for a new diagnostic\./,
-      ),
+      screen.getByText(/There aren’t enough AI credits for a new diagnostic\./),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: "View billing" }),
@@ -53,9 +51,7 @@ describe("GuidanceChangedCallout", () => {
     render(<GuidanceChangedCallout outOfCredits />);
 
     expect(
-      screen.getByText(
-        /There aren’t enough Ollie credits for a new diagnostic\./,
-      ),
+      screen.getByText(/There aren’t enough AI credits for a new diagnostic\./),
     ).toBeInTheDocument();
     expect(screen.queryByRole("link")).not.toBeInTheDocument();
   });

@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
-import { ArrowUpRight, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 
 import { Button } from "@/ui/button";
 import { Input } from "@/ui/input";
@@ -7,7 +7,6 @@ import { Label } from "@/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/ui/tabs";
 import { Textarea } from "@/ui/textarea";
 import { escapeJsString } from "@/lib/utils";
-import { buildDocsUrl } from "@/v2/lib/utils";
 import {
   Accordion,
   AccordionContent,
@@ -31,8 +30,6 @@ import { useActiveProjectId } from "@/store/AppStore";
 import { Dataset, DATASET_TYPE, DatasetListType } from "@/types/datasets";
 
 export type CreateDatasetMode = "upload" | "sdk";
-
-const DOCS_URL = buildDocsUrl("/evaluation/advanced/manage_datasets");
 
 const TYPE_CONFIG = {
   dataset: {
@@ -386,14 +383,7 @@ const CreateDatasetSidebar: React.FunctionComponent<
             <span className="comet-body-s-accented">{`Create ${entityLabel}`}</span>
           }
           onClose={handleClose}
-        >
-          <Button variant="outline" size="2xs" asChild>
-            <a href={DOCS_URL} target="_blank" rel="noopener noreferrer">
-              Docs
-              <ArrowUpRight className="ml-1 size-3 shrink-0" />
-            </a>
-          </Button>
-        </ResizableSidePanelTopBar>
+        />
       }
     >
       <div className="flex size-full flex-col">

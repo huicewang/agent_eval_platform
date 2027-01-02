@@ -5,7 +5,7 @@ import GeminiIcon from "@/icons/integrations/gemini.svg?react";
 import VertexAIIcon from "@/icons/integrations/vertex_ai.svg?react";
 import BedrockIcon from "@/icons/integrations/bedrock.svg?react";
 import CustomIcon from "@/icons/integrations/custom.svg?react";
-import OpikIcon from "@/icons/integrations/opik.svg?react";
+import BrandIcon from "@/icons/integrations/danwenzhice.svg?react";
 import OllamaIcon from "@/icons/integrations/ollama.svg?react";
 
 import { PROVIDER_MODEL_TYPE, PROVIDER_TYPE } from "@/types/providers";
@@ -33,12 +33,12 @@ type PROVIDERS_TYPE = {
 
 export const PROVIDERS: PROVIDERS_TYPE = {
   [PROVIDER_TYPE.OPIK_FREE]: {
-    label: "Opik",
+    label: "但问智测",
     value: PROVIDER_TYPE.OPIK_FREE,
-    icon: OpikIcon,
+    icon: BrandIcon,
     apiKeyName: "OPIK_FREE_MODEL_API_KEY",
     defaultModel: PROVIDER_MODEL_TYPE.OPIK_FREE_MODEL,
-    description: "Free model provided by Opik - no API key required",
+    description: "Free model provided by 但问智测 - no API key required",
     readOnly: true,
   },
   [PROVIDER_TYPE.OPEN_AI]: {

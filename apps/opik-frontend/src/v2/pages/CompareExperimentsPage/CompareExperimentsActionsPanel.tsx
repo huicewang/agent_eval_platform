@@ -7,7 +7,6 @@ import first from "lodash/first";
 import EvaluateExperimentTracesButton from "@/v2/pages/CompareExperimentsPage/EvaluateExperimentTracesButton/EvaluateExperimentTracesButton";
 import ExportToButton from "@/shared/ExportToButton/ExportToButton";
 import { EXPORT_ROW_LIMIT } from "@/api/datasets/getAllCompareExperimentsItems";
-import { buildDocsUrl } from "@/lib/utils";
 import { useIsFeatureEnabled } from "@/contexts/feature-toggles-provider";
 import { FeatureToggleKeys } from "@/types/feature-toggles";
 import {
@@ -122,16 +121,7 @@ const CompareExperimentsActionsPanel: React.FC<
     "Export functionality is disabled for this installation"
   ) : exceedsExportLimit ? (
     <span>
-      {`This view contains ${totalRows.toLocaleString()} rows. The limit that can be exported is ${EXPORT_ROW_LIMIT.toLocaleString()}. Filter it down or `}
-      <a
-        href={buildDocsUrl("/evaluation/advanced/export_experiment_results")}
-        target="_blank"
-        rel="noreferrer"
-        className="underline"
-      >
-        export with the SDK
-      </a>
-      .
+      {`This view contains ${totalRows.toLocaleString()} rows. The limit that can be exported is ${EXPORT_ROW_LIMIT.toLocaleString()}. Filter it down or export with the SDK.`}
     </span>
   ) : undefined;
 

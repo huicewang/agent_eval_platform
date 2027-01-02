@@ -54,9 +54,9 @@ const TIMEOUT_MS = 30_000; // still no chunk → give up with a retryable error
 // Friendly, contextual copy per error code. The console may send a `code` with
 // explain:error; the watchdog/pod-loss paths set their own.
 const ERROR_COPY = {
-  waking: "Ollie is waking up — give it a moment and retry.",
-  timeout: "Ollie took too long to respond. Try again.",
-  unavailable: "Ollie is unavailable right now. Try again shortly.",
+  waking: "The AI assistant is waking up — give it a moment and retry.",
+  timeout: "The AI assistant took too long to respond. Try again.",
+  unavailable: "The AI assistant is unavailable right now. Try again shortly.",
   rate_limited: "Too many requests right now. Try again in a moment.",
   out_of_credits: "You're out of LLM credits. Add credits and try again.",
 } as const;
