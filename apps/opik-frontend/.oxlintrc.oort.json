@@ -1,0 +1,39 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [],
+  "categories": {
+    "correctness": "off"
+  },
+  "jsPlugins": ["./scripts/oort-lint/plugin.mjs"],
+  "ignorePatterns": [
+    "src/ui/**",
+    "**/__tests__/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "**/*.stories.*"
+  ],
+  "rules": {
+    "oort/hex-color": "error",
+    "oort/arbitrary-value": "error",
+    "oort/raw-element": "error",
+    "oort/removed-component": "error",
+    "oort/outgoing-component": "error",
+    "oort/browser-dialog": "error",
+    "oort/vague-error": "error",
+    "oort/light-slate-text": "error",
+    "oort/wrong-term": "error"
+  },
+  "overrides": [
+    {
+      "files": [
+        "src/constants/colorVariants.ts",
+        "src/lib/charts/chartTokens.ts",
+        "src/lib/terminalOutput.ts",
+        "src/shared/EnvironmentLabel/helpers.ts"
+      ],
+      "rules": {
+        "oort/hex-color": "off"
+      }
+    }
+  ]
+}
